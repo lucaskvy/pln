@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anotação manual de entidades legislativas</title>
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 1100px; margin: 2rem auto; padding: 0 1rem; color: #17212b; }
+    h1 { margin-bottom: .2rem; }
+    .hint { color: #526171; }
+    .toolbar, .fields, .row { display: flex; flex-wrap: wrap; gap: .65rem; align-items: center; margin: 1rem 0; }
+    label { display: grid; gap: .2rem; }
+    input, select, textarea, button { font: inherit; padding: .4rem .5rem; }
+    button { cursor: pointer; }
+    button:disabled { cursor: not-allowed; opacity: .5; }
+    #text { white-space: pre-wrap; overflow-wrap: anywhere; background: #f3f6f8; padding: 1.2rem; border: 1px solid #bfcbd4; border-radius: .4rem; user-select: text; }
+    #message { min-height: 1.5rem; color: #8a260f; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #cbd5dc; padding: .35rem; text-align: left; vertical-align: top; }
+    code { background: #eef2f5; padding: .1rem .25rem; }
+  </style>
+</head>
+<body>
+  <h1>Anotação manual de entidades</h1>
+  <p class="hint">Abra <code>ner_gold_desenvolvimento.json</code>. Os 12 primeiros registros são a primeira rodada. Selecione no texto cada menção, escolha o tipo e confira os offsets. Salve o JSON ao terminar.</p>
+  <div class="toolbar">
+    <label>Arquivo JSON <input id="file" type="file" accept=".json,application/json"></label>
+    <label>Chunk <select id="record"></select></label>
+    <button id="previous" disabled>Anterior</button>
+    <button id="next" disabled>Próximo</button>
+    <button id="download" disabled>Baixar JSON anotado</button>
+  </div>
+  <p id="meta"></p>
+  <pre id="text">Selecione um arquivo para começar.</pre>
+  <div class="fields">
+    <label>Início <input id="start" type="number" min="0"></label>
+    <label>Fim exclusivo <input id="end" type="number" min="1"></label>
+    <label>Tipo <select id="type"><option value="">Escolha um tipo</option></select></label>
+    <label>Zona <select id="zone"><option value="corpo">Corpo</option><option value="cabecalho">Cabeçalho</option><option value="rodape">Rodapé</option><option value="assinatura">Assinatura</option></select></label>
+    <button id="add" disabled>Adicionar menção</button>
+  </div>
+  <p id="selection" class="hint">Selecione um trecho do texto ou informe os offsets.</p>
+  <p id="message" role="status"></p>
+  <h2>Menções deste chunk</h2>
+  <table><thead><tr><th>Texto</th><th>Tipo</th><th>Offsets</th><th>Zona</th><th>Ação</th></tr></thead><tbody id="entities"></tbody></table>
+  <div class="row">
+    <label>Estado <select id="status"><option value="pendente">Pendente</option><option value="em_anotacao">Em anotação</option><option value="revisao_necessaria">Revisão necessária</option><option value="concluido">Concluído</option></select></label>
+    <label style="flex:1">Observações <textarea id="notes" rows="2" style="width:100%"></textarea></label>
+  </div>
+  <p class="hint">Um chunk sem entidades também pode ser marcado como concluído. O navegador não altera o arquivo de origem: use “Baixar JSON anotado” e guarde o arquivo baixado. Não carregue predições dos modelos como referência.</p>
+  <script>
+    const TYPES = [
+      "PESSOA", "ORGANIZACAO", "ORGAO_PUBLICO", "LOCALIDADE", "PROGRAMA_PUBLICO",
+      "FUNDO_PUBLICO", "NORMA_JURIDICA", "PROPOSICAO_LEGISLATIVA", "SISTEMA_PUBLICO",
+      "EXAME_PUBLICO", "INICIATIVA_PUBLICA", "PROJETO_INFRAESTRUTURA"
+    ];
+    const $ = id => document.getElementById(id);
+    let data = [], current = 0, filename = "ner_gold_anotado.json", dirty = false;
+    for (const type of TYPES) {
+      const option = document.createElement("option"); option.value = type; option.textContent = type; $("type").append(option);
+    }
+    function message(text) { $("message").textContent = text; }
+    function draw() {
+      const item = data[current]; if (!item) return;
+      $("record").value = String(current);
+      $("record").options[current].textContent = `${item.annotation_id} · ${item.tema_coleta} · ${item.annotation_status}`;
+      $("meta").textContent = `${item.annotation_id} · ${item.tema_coleta} · ${item.proposicao} · documento ${item.document_id} · página ${item.page_number} · chunk ${item.chunk_index} · ${item.text.length} caracteres`;
+      $("text").textContent = item.text;
+      $("status").value = item.annotation_status;
+      $("notes").value = item.notes || "";
+      $("entities").replaceChildren();
+      for (const [index, entity] of item.entities.entries()) {
+        const row = document.createElement("tr");
+        for (const value of [entity.text, entity.type, `${entity.start}:${entity.end}`, entity.zone]) {
+          const cell = document.createElement("td"); cell.textContent = value; row.append(cell);
+        }
+        const cell = document.createElement("td"), button = document.createElement("button");
+        button.textContent = "Remover";
+        button.onclick = () => { item.entities.splice(index, 1); dirty = true; draw(); };
+        cell.append(button); row.append(cell); $("entities").append(row);
+      }
+      $("previous").disabled = current === 0;
+      $("next").disabled = current === data.length - 1;
+      $("start").value = ""; $("end").value = ""; $("zone").value = "corpo";
+      $("selection").textContent = "Selecione um trecho do texto ou informe os offsets.";
+      message("");
+    }
+    $("file").onchange = async event => {
+      const file = event.target.files[0]; if (!file) return;
+      if (dirty && !window.confirm("Há alterações não baixadas. Abrir outro arquivo mesmo assim?")) { event.target.value = ""; return; }
+      try {
+        const parsed = JSON.parse(await file.text());
+        if (!Array.isArray(parsed) || !parsed.length || parsed.some(x => !x.annotation_id || typeof x.text !== "string" || !Array.isArray(x.entities))) throw Error("Formato inesperado");
+        data = parsed; filename = file.name.replace(/(?:_anotado)?\.json$/i, "") + "_anotado.json"; current = 0; dirty = false;
+        $("record").replaceChildren();
+        data.forEach((item, i) => { const option = document.createElement("option"); option.value = String(i); option.textContent = `${item.annotation_id} · ${item.tema_coleta} · ${item.annotation_status}`; $("record").append(option); });
+        $("add").disabled = false; $("download").disabled = false; draw();
+      } catch (error) { message(`Não foi possível abrir o arquivo: ${error.message}`); }
+    };
+    $("record").onchange = event => { current = Number(event.target.value); draw(); };
+    $("previous").onclick = () => { current--; draw(); };
+    $("next").onclick = () => { current++; draw(); };
+    $("text").onmouseup = () => {
+      const selection = window.getSelection(); if (!selection || selection.isCollapsed || !data.length) return;
+      const range = selection.getRangeAt(0);
+      if (!$("text").contains(range.commonAncestorContainer)) return;
+      const before = range.cloneRange(); before.selectNodeContents($("text")); before.setEnd(range.startContainer, range.startOffset);
+      const start = before.toString().length, end = start + range.toString().length;
+      if (data[current].text.slice(start, end) !== range.toString()) { message("Seleção inconsistente; informe os offsets manualmente."); return; }
+      $("start").value = start; $("end").value = end; $("selection").textContent = `Trecho: “${data[current].text.slice(start, end)}”`;
+    };
+    $("add").onclick = () => {
+      const item = data[current], start = Number($("start").value), end = Number($("end").value), type = $("type").value;
+      if (!Number.isInteger(start) || !Number.isInteger(end) || start < 0 || end <= start || end > item.text.length || !type) { message("Confira início, fim e tipo."); return; }
+      if (item.entities.some(x => start < x.end && x.start < end)) { message("Há sobreposição com outra menção; revise os limites."); return; }
+      const text = item.text.slice(start, end);
+      if (!text.trim()) { message("O trecho selecionado contém apenas espaços."); return; }
+      item.entities.push({text, type, start, end, zone: $("zone").value});
+      item.entities.sort((a, b) => a.start - b.start);
+      if (item.annotation_status === "pendente") item.annotation_status = "em_anotacao";
+      dirty = true; draw();
+    };
+    $("status").onchange = event => { data[current].annotation_status = event.target.value; dirty = true; $("record").options[current].textContent = `${data[current].annotation_id} · ${data[current].tema_coleta} · ${event.target.value}`; };
+    $("notes").oninput = event => { data[current].notes = event.target.value; dirty = true; };
+    $("download").onclick = () => {
+      const blob = new Blob([JSON.stringify(data, null, 2) + "\n"], {type: "application/json"});
+      const url = URL.createObjectURL(blob), link = document.createElement("a");
+      link.href = url; link.download = filename; link.click(); URL.revokeObjectURL(url); dirty = false;
+      message("Cópia anotada baixada. Guarde-a e reabra-a na próxima sessão.");
+    };
+    window.addEventListener("beforeunload", event => { if (dirty) { event.preventDefault(); event.returnValue = ""; } });
+  </script>
+</body>
+</html>

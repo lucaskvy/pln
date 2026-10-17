@@ -1,0 +1,44 @@
+indice,document_id,page_number,chunk_index,point_id,start_original,end_original,texto_original,tipo_original,avaliacao_original,texto_iteracao2,tipo_iteracao2,fonte_iteracao2,avaliacao_iteracao2,justificativa_iteracao2
+1,2396626,1,2,009a59b6-de4e-5e8f-9cf1-e15e0e98227f,442,446,Mesa,INSTITUICAO,cabecalho_ou_rodape,,,,removido,Removido por regra auditável.
+2,2308179,1,0,e38aea5c-d8f7-503a-ac1f-5c2139f6c98f,891,937,instituições  credenciadas pelo poder  público,INSTITUICAO,termo_generico,,,,removido,Removido por regra auditável.
+3,2347288,3,5,e2a3dc43-3e41-5c5a-aad6-b7f1052ebbed,910,923,Poder Público,INSTITUICAO,termo_generico,,,,removido,Removido por regra auditável.
+4,2482384,1,0,fc78b44e-cc91-505b-8d56-10ab211d3d3b,394,449,"Programa Nacional de Saúde e Bem-Estar da
+Atleta Mulher",INSTITUICAO,tipo_inadequado,"Programa Nacional de Saúde e Bem-Estar da
+Atleta Mulher",PROGRAMA,gliner,corrigido,Programa nomeado passou de INSTITUICAO para PROGRAMA.
+5,2482580,2,3,80813b24-e2d7-5bc7-85b6-1c3012d5f842,586,616,Exame Nacional do Ensino Médio,INSTITUICAO,tipo_inadequado,Exame Nacional do Ensino Médio,PROGRAMA,gliner,erro_remanescente,Exame ainda rotulado como PROGRAMA; falta EXAME_PUBLICO.
+6,2396626,6,16,873de38b-0238-5d9d-83cf-fe4b506e93cf,236,244,Floresta,LOC,fragmento_ou_ruido,"Florestas Nacionais de Itaituba I,",LOC,bertimbau_first,revisao_necessaria,Span mais longo inclui lista de florestas e vírgula final; revisar limites.
+7,2396626,6,16,873de38b-0238-5d9d-83cf-fe4b506e93cf,802,834,Parque Nacional do Jamanxim (PA),LOC,correta_relevante,Parque Nacional do Jamanxim (PA),LOC,bertimbau_first,retido_correto,Entidade correta preservada.
+8,2396626,6,16,873de38b-0238-5d9d-83cf-fe4b506e93cf,900,901,T,LOC,fragmento_ou_ruido,TI Sawré Muybu,LOC,bertimbau_first,corrigido,"Letra isolada virou TI Sawré Muybu, localidade nomeada."
+9,2396626,6,16,873de38b-0238-5d9d-83cf-fe4b506e93cf,511,538,Parque Nacional do Jamanxim,LOC,correta_relevante,Parque Nacional do Jamanxim,LOC,bertimbau_first,retido_correto,Entidade correta preservada.
+10,2548441,1,0,884ec7cd-468c-5bb5-82b0-d6ca2e029794,270,293,terminais de transporte,LOC,termo_generico,,,,removido,Removido por regra auditável.
+11,2279544,3,6,3bf345bc-2c19-520d-b813-32e446ef8d54,406,414,cascalho,MATERIAL,termo_generico,,,,removido,Removido por regra auditável.
+12,2347288,2,4,9b5c7702-7043-5811-b4d6-7a0b87a84dc1,466,487,cartazes informativos,MATERIAL,termo_generico,,,,removido,Removido por regra auditável.
+13,2279544,2,4,f14e6b0f-a7a5-5926-9705-b1b82e732ac6,371,379,cascalho,MATERIAL,termo_generico,,,,removido,Removido por regra auditável.
+14,2279544,1,0,94c57676-b482-51d1-8bc8-dddfc7ea9f98,760,772,cascalheiras,MATERIAL,termo_generico,,,,removido,Removido por regra auditável.
+15,2279544,1,0,94c57676-b482-51d1-8bc8-dddfc7ea9f98,926,934,minerais,MATERIAL,termo_generico,,,,removido,Removido por regra auditável.
+16,2396626,6,18,24c11c38-3997-5b39-abcd-910a058b01c2,622,623,3,MISC,data_ou_numero,,,,removido,Removido por regra auditável.
+17,2396626,2,5,b461e240-9fc9-5098-9ae4-8e87bbdff792,227,231,1998,MISC,data_ou_numero,,,,removido,Removido por regra auditável.
+18,2396626,9,26,b43f0ea8-6054-512c-8d67-4201a562b971,230,231,/,MISC,fragmento_ou_ruido,,,,removido,Removido por regra auditável.
+19,2533214,1,1,2b9d4d97-a188-5101-ac98-417e341ba241,234,237,202,MISC,data_ou_numero,,,,removido,Removido por regra auditável.
+20,2347068,2,2,b995ed49-9f33-5545-95f1-7c9262dbf956,672,673,1,MISC,data_ou_numero,,,,removido,Removido por regra auditável.
+21,2412553,1,0,921a096a-24ad-5e66-a959-6620095e29eb,2,3,O,NORMA,fragmento_ou_ruido,,,,removido,Removido por regra auditável.
+22,2412553,1,0,921a096a-24ad-5e66-a959-6620095e29eb,6,7,O,NORMA,fragmento_ou_ruido,,,,removido,Removido por regra auditável.
+23,2309232,1,1,fa139bd6-b75f-59ad-b273-3821ee72d99a,850,851,P,NORMA,fragmento_ou_ruido,PL n.4202/2021,PROPOSICAO,bertimbau_first,corrigido,"Letra virou PL n.4202/2021, proposição identificada."
+24,2482384,2,7,acbceaca-893a-5a7a-9ab7-0ee41d0b92bd,0,7,Art. 9º,NORMA,tipo_inadequado,,,,removido,Removido por regra auditável.
+25,2279544,3,7,f37ff7cb-9bfb-5bbc-ae07-ce8e7aecd52b,293,294,P,NORMA,fragmento_ou_ruido,PL n.1574/2021,PROPOSICAO,gliner,corrigido,"Letra virou PL n.1574/2021, proposição identificada."
+26,2277798,1,1,c452d420-cfe4-521d-ba18-2028ba578a98,709,711,SP,ORG,tipo_inadequado,,,,removido,Removido por regra auditável.
+27,2548441,4,6,e10711bd-60ea-51e6-9983-f1e26ac83e89,1,2,Â,ORG,fragmento_ou_ruido,,,,removido,Removido por regra auditável.
+28,2482580,2,4,bac2869f-6f32-5598-9bcc-ee26915fad05,369,389,Câmara dos Deputados,ORG,cabecalho_ou_rodape,,,,removido,Removido por regra auditável.
+29,2308179,2,2,4f066bbc-2f04-5d30-ac4d-42339c4ceea9,484,490,Centro,ORG,fragmento_ou_ruido,"Centros
+Familiares de Formação por Alternância (CEFFAs)",INSTITUICAO,gliner,revisao_necessaria,Span completo de CEFFAs; decidir se rede/classe conta como instituição única.
+30,2396626,1,1,66ac5319-da10-5ff5-9b63-3852ef1ba8eb,191,217,Grupo de Proteção Integral,ORG,termo_generico,,,,removido,Removido por regra auditável.
+31,2412553,4,8,55285d6a-014b-5efd-a9ff-544aae479bf8,732,744,Allan Garcês,PER,correta_relevante,Allan Garcês,PER,bertimbau_first,retido_correto,Entidade correta preservada.
+32,2308179,1,1,86b20377-308d-5802-98b7-5464198666ae,661,678,Leonardo Monteiro,PER,correta_relevante,Leonardo Monteiro,PER,bertimbau_first,retido_correto,Entidade correta preservada.
+33,2482580,1,1,2e07d527-b313-5489-ace1-a6e858cf3021,567,576,a Ventura,PER,fragmento_ou_ruido,Adriana Ventura,PER,bertimbau_first,corrigido,Nome fragmentado virou Adriana Ventura.
+34,2277798,1,1,c452d420-cfe4-521d-ba18-2028ba578a98,694,703,IA SASTRE,PER,fragmento_ou_ruido,KATIA SASTRE,PER,bertimbau_first,corrigido,Nome fragmentado virou KATIA SASTRE.
+35,2533214,1,1,2b9d4d97-a188-5101-ac98-417e341ba241,153,154,b,PER,fragmento_ou_ruido,,,,removido,Removido por regra auditável.
+36,2396626,4,10,02cf408b-5a4b-5564-bfc4-a8aad9dcbf0c,192,215,licenciamento ambiental,PROCESSO,termo_generico,,,,removido,Removido por regra auditável.
+37,2533214,3,5,cffa4489-b6c5-5f49-85af-92b185f14434,547,567,processo burocrático,PROCESSO,termo_generico,,,,removido,Removido por regra auditável.
+38,2279544,2,5,b49e8182-2102-5d45-b7be-485e4fef9ff3,52,61,escavação,PROCESSO,termo_generico,,,,removido,Removido por regra auditável.
+39,2412553,3,5,af80550f-6161-520d-abff-d79605cb551e,0,10,reativação,PROCESSO,termo_generico,,,,removido,Removido por regra auditável.
+40,2309232,2,2,cc45deb8-0fff-55c5-ad88-42d4a58c2a7c,406,424,metas de vacinação,PROCESSO,termo_generico,,,,removido,Removido por regra auditável.

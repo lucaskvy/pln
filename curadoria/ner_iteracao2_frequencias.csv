@@ -1,0 +1,274 @@
+label,forma_normalizada,exemplo,mencoes_totais,frequencia_documental,mencoes_por_documento
+LOC,brasil,Brasil,19,10,2277798:2;2309232:2;2347068:2;2347288:3;2396626:1;2412553:3;2482384:1;2482580:2;2533214:2;2548441:1
+LOC,praça dos três poderes,Praça dos Três Poderes,5,2,2277798:3;2309232:2
+ORGAO_PUBLICO,ministério da saúde,Ministério da Saúde,5,2,2412553:3;2482384:2
+ORG,oms,OMS,3,2,2309232:2;2412553:1
+PER,josé medeiros,José Medeiros,16,1,2396626:16
+PER,amanda gentil,AMANDA GENTIL,14,1,2548441:14
+PER,adriana ventura,ADRIANA VENTURA,11,1,2482580:11
+PER,raimundo costa,Raimundo Costa,9,1,2533214:9
+PROPOSICAO,pl n.5031/2023,PL n.5031/2023,9,1,2396626:9
+PER,katia sastre,Katia Sastre,8,1,2277798:8
+PER,luciano ducci,Luciano Ducci,8,1,2309232:8
+PER,allan garcês,Allan Garcês,7,1,2412553:7
+PER,darci de matos,Darci de Matos,7,1,2279544:7
+PER,leonardo monteiro,Leonardo Monteiro,7,1,2308179:7
+PROPOSICAO,pl n.4053/2025,PL n.4053/2025,7,1,2548441:7
+NORMA,lei nº 14.818,Lei nº 14.818,5,1,2482580:5
+PROGRAMA,programa nacional de imunizações,"Programa Nacional 
+de Imunizações",5,1,2412553:5
+PER,ione,Dep. Delegada Ione,4,1,2347288:4
+PER,silvye alves,Silvye Alves,4,1,2482384:4
+PROGRAMA,programa nacional de saúde e bem-estar da atleta mulher,"Programa Nacional de Saúde e Bem-Estar da
+Atleta Mulher",4,1,2482384:4
+PROPOSICAO,pl n.163/2025,PL n.163/2025,4,1,2482580:4
+PROPOSICAO,pl n.4126/2021,PL n.4126/2021,4,1,2308179:4
+PROPOSICAO,pl n.5980/2023,PL n.5980/2023,4,1,2412553:4
+LOC,brasília-df,Brasília-DF,3,1,2482580:3
+LOC,brasília/df,Brasília/DF,3,1,2277798:3
+NORMA,lei dos crimes hediondos,"Lei  dos  Crimes
+Hediondos",3,1,2277798:3
+NORMA,lei nº 9.985,Lei nº 9.985,3,1,2396626:3
+ORG,organização mundial de saúde,Organização Mundial de Saúde,3,1,2309232:3
+ORG,serasa,Serasa,3,1,2347068:3
+ORGAO_PUBLICO,icmbio,icmbio,3,1,2396626:3
+ORGAO_PUBLICO,ministério do esporte,"Ministério  do
+Esporte",3,1,2482384:3
+PROPOSICAO,pl n.1352/2021,PL n.1352/2021,3,1,2277798:3
+PROPOSICAO,pl n.1574/2021,PL n.1574/2021,3,1,2279544:3
+PROPOSICAO,pl n.3293/2025,PL n.3293/2025,3,1,2533214:3
+PROPOSICAO,pl n.97/2025,PL n.97/2025,3,1,2482384:3
+INSTITUICAO,ferrogrão,Ferrogrão,2,1,2396626:2
+LOC,br-101,BR-101,2,1,2396626:2
+LOC,ef,EF,2,1,2396626:2
+LOC,parque nacional do jamanxim,Parque Nacional do Jamanxim,2,1,2396626:2
+LOC,parque nacional do jamanxim (pa),Parque Nacional do Jamanxim (PA),2,1,2396626:2
+LOC,pimental,Pimental,2,1,2396626:2
+LOC,rodovia br-101,rodovia BR-101,2,1,2396626:2
+LOC,ti sawré muybu,TI Sawré Muybu,2,1,2396626:2
+NORMA,art. 8º da lei nº 9.394,art. 8º da Lei nº 9.394,2,1,2308179:2
+NORMA,lei nº 8.072,Lei nº 8.072,2,1,2277798:2
+NORMA,mp 758/2016,MP 758/2016,2,1,2396626:2
+ORG,direitos humanos,Direitos Humanos,2,1,2548441:2
+ORG,icmbio,ICMBio,2,1,2396626:2
+ORG,instituto dom josé luis azcona,Instituto Dom José Luis Azcona,2,1,2548441:2
+ORG,instituto luiza brunet,Instituto Luiza Brunet,2,1,2548441:2
+ORG,rebio união,Rebio União,2,1,2396626:2
+ORG,rede mondó,"Rede
+Mondó",2,1,2548441:2
+ORG,sus,SUS,2,1,2412553:2
+ORG,turismo,Turismo,2,1,2548441:2
+ORGAO_PUBLICO,conselho nacional de educação,Conselho Nacional de Educação,2,1,2308179:2
+ORGAO_PUBLICO,ministérios da justiça e segurança pública,Ministérios da Justiça e Segurança Pública,2,1,2548441:2
+ORGAO_PUBLICO,senado federal,Senado  Federal,2,1,2396626:2
+ORGAO_PUBLICO,união,União,2,1,2308179:2
+PER,amom mandel,Amom Mandel,2,1,2347068:2
+PER,estudantes,estudantes,2,1,2482580:2
+PER,padrasto,padrasto,2,1,2277798:2
+PROGRAMA,exame nacional do ensino médio,"Exame Nacional do Ensino
+Médio",2,1,2482580:2
+PROGRAMA,fundeb,FUNDEB,2,1,2308179:2
+PROGRAMA,programa pé de meia,Programa Pé de Meia,2,1,2482580:2
+PROPOSICAO,pl n.268/2023,PL n.268/2023,2,1,2347068:2
+PROPOSICAO,pl n.4202/2021,PL n.4202/2021,2,1,2309232:2
+INSTITUICAO,anup,ANUP,1,1,2548441:1
+INSTITUICAO,casa legislativa,Casa Legislativa,1,1,2533214:1
+INSTITUICAO,casas familiares rurais,Casas Familiares Rurais,1,1,2308179:1
+INSTITUICAO,ceffa,CEFFA,1,1,2308179:1
+INSTITUICAO,ceffas,CEFFAs,1,1,2308179:1
+INSTITUICAO,centros de referência em saúde para atletas mulheres,Centros de Referência em Saúde para Atletas Mulheres,1,1,2482384:1
+INSTITUICAO,centros educativos familiares de formação por alternância – ceffas,"Centros Educativos Familiares de Formação
+por  Alternância  –  CEFFAs",1,1,2308179:1
+INSTITUICAO,centros familiares de formação por alternância (ceffas),"Centros
+Familiares de Formação por Alternância (CEFFAs)",1,1,2308179:1
+INSTITUICAO,ensino médio público,ensino  médio  público,1,1,2482580:1
+INSTITUICAO,icmbio,ICMBio,1,1,2396626:1
+INSTITUICAO,organismos internacionais,organismos internacionais,1,1,2548441:1
+INSTITUICAO,palácio do congresso nacional,Palácio do Congresso Nacional,1,1,2309232:1
+INSTITUICAO,pode,PODE,1,1,2533214:1
+INSTITUICAO,psd/sc,PSD/SC,1,1,2279544:1
+INSTITUICAO,reserva biológica (rebio) união,Reserva  Biológica  (Rebio)  União,1,1,2396626:1
+LOC,1.382 municípios,"1.382
+municípios",1,1,2308179:1
+LOC,21 estados,21 estados,1,1,2308179:1
+LOC,ba,BA,1,1,2533214:1
+LOC,brasília,Brasília,1,1,2309232:1
+LOC,brasília - df,Brasília - DF,1,1,2309232:1
+LOC,campos amazônicos e mapinguari,"Campos Amazônicos e
+Mapinguari",1,1,2396626:1
+LOC,centros logísticos,centros logísticos,1,1,2548441:1
+LOC,crepori,Crepori,1,1,2396626:1
+LOC,df,DF,1,1,2309232:1
+LOC,estado do pará,estado do Pará,1,1,2548441:1
+LOC,estado do rio de janeiro,Estado  do  Rio  de  Janeiro,1,1,2396626:1
+LOC,estados,Estados,1,1,2308179:1
+LOC,estação ecológica do castanhão,Estação Ecológica do Castanhão,1,1,2396626:1
+LOC,estação ecológica do taim,Estação Ecológica do Taim,1,1,2396626:1
+LOC,floresta atlântica,Floresta Atlântica,1,1,2396626:1
+LOC,"florestas nacionais de itaituba i,","Florestas Nacionais de Itaituba I,",1,1,2396626:1
+LOC,itaituba,Itaituba,1,1,2396626:1
+LOC,itaituba ii,Itaituba II,1,1,2396626:1
+LOC,jatobá,Jatobá,1,1,2396626:1
+LOC,local seguro,local seguro,1,1,2347288:1
+LOC,meios de hospedagem,meios de hospedagem,1,1,2548441:1
+LOC,monumento natural do rio são francisco,Monumento Natural do Rio São Francisco,1,1,2396626:1
+LOC,municípios,Municípios,1,1,2308179:1
+LOC,palácio do congresso nacional,Palácio do Congresso Nacional,1,1,2309232:1
+LOC,parna) do jamanxim,Parna) do Jamanxim,1,1,2396626:1
+LOC,parque nacional cavernas do peruaçu,Parque Nacional Cavernas do Peruaçu,1,1,2396626:1
+LOC,parque nacional da amazônia,Parque Nacional da Amazônia,1,1,2396626:1
+LOC,parque nacional da serra da bocaina,Parque Nacional da Serra da Bocaina,1,1,2396626:1
+LOC,parque nacional da serra da capivara,Parque Nacional da Serra da Capivara,1,1,2396626:1
+LOC,parque nacional da serra itabaiana,Parque Nacional da Serra Itabaiana,1,1,2396626:1
+LOC,parque nacional de ilha grande,Parque Nacional de Ilha Grande,1,1,2396626:1
+LOC,parque nacional de itatiaia,Parque Nacional de Itatiaia,1,1,2396626:1
+LOC,parque nacional do pico da neblina,Parque Nacional do Pico da Neblina,1,1,2396626:1
+LOC,parque nacional mapinguari,Parque Nacional Mapinguari,1,1,2396626:1
+LOC,parques nacionais da amazônia,Parques Nacionais da Amazônia,1,1,2396626:1
+LOC,pequenos municípios,pequenos municípios,1,1,2279544:1
+LOC,rebio,Rebio,1,1,2396626:1
+LOC,rebio.,Rebio.,1,1,2396626:1
+LOC,refúgio de vida silvestre de boa nova,Refúgio de Vida Silvestre de Boa Nova,1,1,2396626:1
+LOC,regiões distantes dos grandes centros urbanos,"regiões distantes
+dos grandes centros urbanos",1,1,2482384:1
+LOC,reserva biológica de sooretama,Reserva Biológica de Sooretama,1,1,2396626:1
+LOC,reserva biológica do tinguá,Reserva Biológica do Tinguá,1,1,2396626:1
+LOC,reserva biológica união.,Reserva Biológica União.,1,1,2396626:1
+LOC,reserva indígena praia do mangue,Reserva Indígena Praia do Mangue,1,1,2396626:1
+LOC,reserva indígena praia do índio,Reserva Indígena Praia do Índio,1,1,2396626:1
+LOC,rio tapajós,Rio Tapajós,1,1,2396626:1
+LOC,rodovia br-163,rodovia  BR-163,1,1,2396626:1
+LOC,rodovia estadual rj 162,rodovia estadual RJ 162,1,1,2396626:1
+LOC,são luiz do tapajós,São Luiz do Tapajós,1,1,2396626:1
+LOC,tabajara,Tabajara,1,1,2396626:1
+LOC,território brasileiro,território brasileiro,1,1,2309232:1
+LOC,trairão,Trairão,1,1,2396626:1
+LOC,área de proteção ambiental do tapajós.,Área de Proteção Ambiental do Tapajós.,1,1,2396626:1
+LOC,áreas periféricas,áreas periféricas,1,1,2482384:1
+LOC,áreas previamente autorizadas,áreas previamente autorizadas,1,1,2533214:1
+NORMA,art. 26 da lei nº 9.394,art. 26 da Lei nº 9.394,1,1,2347068:1
+NORMA,art. 27 da lei nº 9.394,art. 27 da Lei nº 9.394,1,1,2347068:1
+NORMA,art. 2º da lei nº 8.072,art. 2º da Lei nº 8.072,1,1,2277798:1
+NORMA,"art. 3º , da lei nº 6.259","art. 3º , da Lei nº 6.259",1,1,2412553:1
+NORMA,"art. 8º, § 1º, inciso ii, da lei nº 11.494","art. 8º, §
+1º, inciso II, da Lei nº 11.494",1,1,2308179:1
+NORMA,"artigos 1º-a, 1º- b e 1º-c","artigos 1º-A, 1º- B e 1º-C",1,1,2279544:1
+NORMA,constituição federal,Constituição Federal,1,1,2308179:1
+NORMA,de lei nº de 2025,DE LEI Nº   DE 2025,1,1,2533214:1
+NORMA,decreto s/nº de 22 de abril de 1998,Decreto  s/nº  de  22  de  abril  de  1998,1,1,2396626:1
+NORMA,ibama nº 02001.004285/2011-34,Ibama nº 02001.004285/2011-34,1,1,2396626:1
+NORMA,lei 13.452/2017,Lei  13.452/2017,1,1,2396626:1
+NORMA,lei de diretrizes e bases da educação nacional,"Lei de Diretrizes e 
+Bases da Educação Nacional",1,1,2347068:1
+NORMA,lei n° 6.567,Lei n° 6.567,1,1,2279544:1
+NORMA,lei nº 6.259 /75,Lei nº 6.259 /75,1,1,2412553:1
+NORMA,lei nº 6.567,Lei  nº  6.567,1,1,2279544:1
+NORMA,"lei nº 9.394, de 20 de dezembro de 1996","Lei nº 9.394, de 20 de 
+dezembro de 1996",1,1,2347068:1
+NORMA,lei nº de 2023,LEI Nº DE 2023,1,1,2412553:1
+NORMA,maria da penha,Maria da Penha,1,1,2347288:1
+NORMA,medida provisória 758/2016,Medida  Provisória  758/2016,1,1,2396626:1
+NORMA,medida provisória nº 558,Medida Provisória nº 558,1,1,2396626:1
+NORMA,mp 558,MP 558,1,1,2396626:1
+NORMA,"parecer nº 1/2006,","Parecer nº 1/2006,",1,1,2308179:1
+NORMA,"parecer nº 1/2006, da","Parecer nº 1/2006,
+da",1,1,2308179:1
+NORMA,"parágrafos §2º e § 3º ao art. 3º, da lei nº 6.259","parágrafos  
+§2º e § 3º ao art. 3º, da Lei nº 6.259",1,1,2412553:1
+NORMA,"§2º ao art. 3º, da lei nº 6.259","§2º ao art. 3º, da Lei nº 6.259",1,1,2412553:1
+NORMA,"§2º e § 3º ao art. 3º, da lei nº 6.259","§2º e § 3º ao art. 3º, da Lei nº 6.259",1,1,2412553:1
+ORG,anup,ANUP,1,1,2548441:1
+ORG,anuário brasileiro de segurança pública,Anuário Brasileiro de Segurança Pública,1,1,2548441:1
+ORG,bares,bares,1,1,2347288:1
+ORG,boates,boates,1,1,2347288:1
+ORG,casas de shows,"casas de 
+shows",1,1,2347288:1
+ORG,ceffas,CEFFAs,1,1,2308179:1
+ORG,cfrs,CFRs,1,1,2308179:1
+ORG,comunidades tradicionais,comunidades tradicionais,1,1,2533214:1
+ORG,cooperativas,cooperativas,1,1,2533214:1
+ORG,cultura,Cultura,1,1,2548441:1
+ORG,da cultura,da Cultura,1,1,2548441:1
+ORG,distrito federal,Distrito  Federal,1,1,2308179:1
+ORG,dos,DOS,1,1,2309232:1
+ORG,ecors,ECORs,1,1,2308179:1
+ORG,efas,EFAs,1,1,2308179:1
+ORG,enem,Enem,1,1,2482580:1
+ORG,estabelecimentos e empresas,"estabelecimentos e
+empresas",1,1,2548441:1
+ORG,ferrogrão,Ferrogrão,1,1,2396626:1
+ORG,funai,Funai,1,1,2396626:1
+ORG,fundo de manutenção e desenvolvimento da educação básica e de valorização dos profissionais da educação,"Fundo  de  Manutenção  e  Desenvolvimento  da  Educação  Básica  e  de
+Valorização  dos  Profissionais  da  Educação",1,1,2308179:1
+ORG,ibama,Ibama,1,1,2396626:1
+ORG,motéis,motéis,1,1,2347288:1
+ORG,observatório nacional da criança,Observatório Nacional da Criança,1,1,2548441:1
+ORG,organização mundial da saúde,Organização Mundial da Saúde,1,1,2412553:1
+ORG,organizações da sociedade civil,"organizações
+da  sociedade
+civil",1,1,2548441:1
+ORG,pequenos produtores,pequenos  produtores,1,1,2533214:1
+ORG,restaurantes,restaurantes,1,1,2347288:1
+ORG,sbim,SBIM,1,1,2412553:1
+ORG,sei,SEI,1,1,2396626:1
+ORG,sistema único de saúde,Sistema Único de Saúde,1,1,2412553:1
+ORG,sociedade brasileira de imunização,Sociedade  Brasileira de Imunização,1,1,2412553:1
+ORGAO_PUBLICO,agentes de segurança pública,agentes de segurança pública,1,1,2347288:1
+ORGAO_PUBLICO,coim,COIM,1,1,2396626:1
+ORGAO_PUBLICO,conselhos tutelares,conselhos  tutelares,1,1,2548441:1
+ORGAO_PUBLICO,câmara de educação básica,Câmara de Educação Básica,1,1,2308179:1
+ORGAO_PUBLICO,dibio,DIBIO,1,1,2396626:1
+ORGAO_PUBLICO,estado,Estado,1,1,2347288:1
+ORGAO_PUBLICO,estado brasileiro,Estado brasileiro,1,1,2347068:1
+ORGAO_PUBLICO,funai,Funai,1,1,2396626:1
+ORGAO_PUBLICO,governo federal,Governo Federal,1,1,2396626:1
+ORGAO_PUBLICO,ibama,Ibama,1,1,2396626:1
+ORGAO_PUBLICO,ministérios da saúde,Ministérios  da  Saúde,1,1,2482384:1
+ORGAO_PUBLICO,ministérios da saúde e do esporte,Ministérios  da  Saúde  e  do  Esporte,1,1,2482384:1
+ORGAO_PUBLICO,organizações da sociedade civil,"organizações
+da  sociedade
+civil",1,1,2548441:1
+ORGAO_PUBLICO,plenário,Plenário,1,1,2396626:1
+ORGAO_PUBLICO,prefeituras,prefeituras,1,1,2279544:1
+ORGAO_PUBLICO,psd/sc,PSD/SC,1,1,2279544:1
+ORGAO_PUBLICO,secretarias de turismo e cultura,secretarias de  turismo  e  cultura,1,1,2548441:1
+ORGAO_PUBLICO,sus,SUS,1,1,2412553:1
+ORGAO_PUBLICO,vigilância sanitária,vigilância sanitária,1,1,2548441:1
+PER,amo,Amo,1,1,2347068:1
+PER,amo m mandel,Deputado Amo m Mandel,1,1,2347068:1
+PER,atletas mulheres,atletas mulheres,1,1,2482384:1
+PER,carolina dieckmann”,Carolina Dieckmann”,1,1,2347288:1
+PER,da deputada delegada ione,Da Deputada Delegada Ione,1,1,2347288:1
+PER,empreendedores,empreendedores,1,1,2533214:1
+PER,federal,Deputada Federal,1,1,2482384:1
+PER,"ferreira, vanessa","FERREIRA, Vanessa",1,1,2347068:1
+PER,henry,Henry,1,1,2277798:1
+PER,infrator,infrator,1,1,2548441:1
+PER,ione avante/mg,"Ione  
+Avante/MG",1,1,2347288:1
+PER,leonthopitecus,Leonthopitecus,1,1,2396626:1
+PER,m mandel,m Mandel,1,1,2347068:1
+PER,mãe do menino,"mãe do
+menino",1,1,2277798:1
+PER,pessoa menor de 12 (doze) anos,pessoa menor de 12 (doze) anos,1,1,2277798:1
+PER,profissionais de saúde,profissionais de saúde,1,1,2482384:1
+PER,ricardo salles,Ricardo Salles,1,1,2482580:1
+PER,silvye alves união/go,"SILVYE ALVES
+                                                       UNIÃO/GO",1,1,2482384:1
+PER,treinadores,treinadores,1,1,2482384:1
+PROGRAMA,apoio à atenção básica,Apoio à Atenção Básica,1,1,2482384:1
+PROGRAMA,monitoramento da saúde,Monitoramento da Saúde,1,1,2482384:1
+PROGRAMA,ordenamento territorial e gestão ambiental,Ordenamento  Territorial  e  Gestão  Ambiental,1,1,2396626:1
+PROGRAMA,plano br-163 sustentável,"Plano  BR-163
+Sustentável",1,1,2396626:1
+PROGRAMA,plano de desenvolvimento sustentável para a região de influência da rodovia br-163,"Plano  de  Desenvolvimento  Sustentável  para  a  Região  de
+Influência  da  Rodovia  BR-163",1,1,2396626:1
+PROGRAMA,política nacional de educação,política nacional de educação,1,1,2308179:1
+PROGRAMA,políticas públicas,"políticas
+públicas",1,1,2308179:1
+PROGRAMA,programa n acional de imunização,Programa N acional de Imunização,1,1,2412553:1
+PROGRAMA,programa nacional de saúde e bem- estar da atleta mulher,"Programa Nacional de Saúde e Bem-
+Estar da Atleta Mulher",1,1,2482384:1
+PROGRAMA,valorização dos profissionais da educação,Valorização  dos  Profissionais  da  Educação,1,1,2308179:1
+PROPOSICAO,adi 6553,ADI 6553,1,1,2396626:1
+PROPOSICAO,art. 2º,Art. 2º,1,1,2279544:1

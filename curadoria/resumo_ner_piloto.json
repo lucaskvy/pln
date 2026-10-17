@@ -1,0 +1,61 @@
+{
+  "collection": "pln_legislacao_corpus",
+  "document_ids": [
+    "2308179",
+    "2347068",
+    "2482580",
+    "2309232",
+    "2412553",
+    "2482384",
+    "2279544",
+    "2396626",
+    "2533214",
+    "2277798",
+    "2347288",
+    "2548441"
+  ],
+  "documents": 12,
+  "pages": 47,
+  "chunks": 114,
+  "spans": 1599,
+  "labels_requested": [
+    "pessoa",
+    "organização",
+    "local",
+    "norma",
+    "instituição",
+    "material",
+    "processo"
+  ],
+  "model_health": {
+    "bertimbau_model": "pierreguillou/ner-bert-base-cased-pt-lenerbr",
+    "gliner_model": "urchade/gliner_multi-v2.1",
+    "device": "cpu",
+    "trained_only": false,
+    "models_loaded": true
+  },
+  "by_label": {
+    "INSTITUICAO": 71,
+    "LOC": 202,
+    "MATERIAL": 11,
+    "MISC": 384,
+    "NORMA": 327,
+    "ORG": 326,
+    "PER": 260,
+    "PROCESSO": 18
+  },
+  "by_source": {
+    "bertimbau": 1323,
+    "gliner": 276
+  },
+  "by_theme": {
+    "educacao": 398,
+    "meio_ambiente": 531,
+    "saude": 276,
+    "seguranca": 394
+  },
+  "documents_with_spans": 12,
+  "chunks_with_spans": 113,
+  "missing_scores": 0,
+  "offset_text_mismatches": 0
+}

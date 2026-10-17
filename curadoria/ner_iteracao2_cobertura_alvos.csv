@@ -1,0 +1,232 @@
+grupo,document_id,chunk_index,page_number,start,end,alvo,tipo_esperado,observacao,mode,superficie_detectada,tipo_correto,limites_exatos,tipo_e_limites_exatos,texto_detectado,tipo_detectado,origem
+autor,2308179,0,1,63,80,Leonardo Monteiro,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,True,True,True,True,Leonardo Monteiro,PER,bertimbau
+autor,2308179,0,1,63,80,Leonardo Monteiro,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,Leonardo Monteiro,PER,bertimbau_first
+autor,2308179,0,1,63,80,Leonardo Monteiro,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,True,True,True,True,Leonardo Monteiro,PER,gliner
+autor,2308179,0,1,63,80,Leonardo Monteiro,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,True,True,Leonardo Monteiro,PER,gliner
+autor,2308179,0,1,63,80,Leonardo Monteiro,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,True,True,True,True,Leonardo Monteiro,PER,bertimbau
+autor,2308179,0,1,63,80,Leonardo Monteiro,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,True,True,True,True,Leonardo Monteiro,PER,bertimbau
+autor,2308179,0,1,63,80,Leonardo Monteiro,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,True,True,Leonardo Monteiro,PER,bertimbau_first
+autor,2347068,1,1,777,788,Amom Mandel,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,False,False,False,False,,,
+autor,2347068,1,1,777,788,Amom Mandel,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,Amom Mandel,PER,bertimbau_first
+autor,2347068,1,1,777,788,Amom Mandel,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,True,True,False,False,Dep. Amom Mandel,PER,gliner
+autor,2347068,1,1,777,788,Amom Mandel,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,False,False,Dep. Amom Mandel,PER,gliner
+autor,2347068,1,1,777,788,Amom Mandel,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,False,False,False,False,,,
+autor,2347068,1,1,777,788,Amom Mandel,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,False,False,False,False,,,
+autor,2347068,1,1,777,788,Amom Mandel,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,True,True,Amom Mandel,PER,bertimbau_first
+autor,2482580,0,1,42,57,ADRIANA VENTURA,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,False,False,False,False,,,
+autor,2482580,0,1,42,57,ADRIANA VENTURA,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,ADRIANA VENTURA,PER,bertimbau_first
+autor,2482580,0,1,42,57,ADRIANA VENTURA,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,True,True,True,True,ADRIANA VENTURA,PER,gliner
+autor,2482580,0,1,42,57,ADRIANA VENTURA,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,True,True,ADRIANA VENTURA,PER,gliner
+autor,2482580,0,1,42,57,ADRIANA VENTURA,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,False,False,False,False,,,
+autor,2482580,0,1,42,57,ADRIANA VENTURA,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,False,False,False,False,,,
+autor,2482580,0,1,42,57,ADRIANA VENTURA,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,True,True,ADRIANA VENTURA,PER,bertimbau_first
+autor,2309232,0,1,45,58,Luciano Ducci,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,True,True,True,True,Luciano Ducci,PER,bertimbau
+autor,2309232,0,1,45,58,Luciano Ducci,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,Luciano Ducci,PER,bertimbau_first
+autor,2309232,0,1,45,58,Luciano Ducci,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,False,False,False,False,,,
+autor,2309232,0,1,45,58,Luciano Ducci,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,True,True,Luciano Ducci,PER,gliner
+autor,2309232,0,1,45,58,Luciano Ducci,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,True,True,True,True,Luciano Ducci,PER,bertimbau
+autor,2309232,0,1,45,58,Luciano Ducci,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,True,True,True,True,Luciano Ducci,PER,bertimbau
+autor,2309232,0,1,45,58,Luciano Ducci,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,True,True,Luciano Ducci,PER,bertimbau_first
+autor,2412553,0,1,36,48,Allan Garcês,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,True,True,True,True,Allan Garcês,PER,bertimbau
+autor,2412553,0,1,36,48,Allan Garcês,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,Allan Garcês,PER,bertimbau_first
+autor,2412553,0,1,36,48,Allan Garcês,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,True,True,True,True,Allan Garcês,PER,gliner
+autor,2412553,0,1,36,48,Allan Garcês,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,True,True,Allan Garcês,PER,gliner
+autor,2412553,0,1,36,48,Allan Garcês,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,True,True,True,True,Allan Garcês,PER,bertimbau
+autor,2412553,0,1,36,48,Allan Garcês,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,True,True,True,True,Allan Garcês,PER,bertimbau
+autor,2412553,0,1,36,48,Allan Garcês,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,True,True,Allan Garcês,PER,bertimbau_first
+autor,2482384,0,1,92,104,Silvye Alves,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,False,False,False,False,,,
+autor,2482384,0,1,92,104,Silvye Alves,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,Silvye Alves,PER,bertimbau_first
+autor,2482384,0,1,92,104,Silvye Alves,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,True,True,False,False,Da Sra. Silvye Alves,PER,gliner
+autor,2482384,0,1,92,104,Silvye Alves,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,False,False,Da Sra. Silvye Alves,PER,gliner
+autor,2482384,0,1,92,104,Silvye Alves,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,False,False,False,False,,,
+autor,2482384,0,1,92,104,Silvye Alves,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,False,False,False,False,,,
+autor,2482384,0,1,92,104,Silvye Alves,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,True,True,Silvye Alves,PER,bertimbau_first
+autor,2279544,0,1,70,84,Darci de Matos,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,False,False,False,False,,,
+autor,2279544,0,1,70,84,Darci de Matos,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,Darci de Matos,PER,bertimbau_first
+autor,2279544,0,1,70,84,Darci de Matos,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,True,True,False,False,Do Sr. Darci de Matos,PER,gliner
+autor,2279544,0,1,70,84,Darci de Matos,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,False,False,Do Sr. Darci de Matos,PER,gliner
+autor,2279544,0,1,70,84,Darci de Matos,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,False,False,False,False,,,
+autor,2279544,0,1,70,84,Darci de Matos,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,False,False,False,False,,,
+autor,2279544,0,1,70,84,Darci de Matos,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,True,True,Darci de Matos,PER,bertimbau_first
+autor,2396626,0,1,50,63,José Medeiros,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,True,True,True,True,José Medeiros,PER,bertimbau
+autor,2396626,0,1,50,63,José Medeiros,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,José Medeiros,PER,bertimbau_first
+autor,2396626,0,1,50,63,José Medeiros,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,True,True,True,True,José Medeiros,PER,gliner
+autor,2396626,0,1,50,63,José Medeiros,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,True,True,José Medeiros,PER,gliner
+autor,2396626,0,1,50,63,José Medeiros,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,True,True,True,True,José Medeiros,PER,bertimbau
+autor,2396626,0,1,50,63,José Medeiros,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,True,True,True,True,José Medeiros,PER,bertimbau
+autor,2396626,0,1,50,63,José Medeiros,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,True,True,José Medeiros,PER,bertimbau_first
+autor,2533214,0,1,57,71,Raimundo Costa,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,True,True,True,True,Raimundo Costa,PER,bertimbau
+autor,2533214,0,1,57,71,Raimundo Costa,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,Raimundo Costa,PER,bertimbau_first
+autor,2533214,0,1,57,71,Raimundo Costa,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,True,True,True,True,Raimundo Costa,PER,gliner
+autor,2533214,0,1,57,71,Raimundo Costa,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,True,True,Raimundo Costa,PER,gliner
+autor,2533214,0,1,57,71,Raimundo Costa,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,True,True,True,True,Raimundo Costa,PER,bertimbau
+autor,2533214,0,1,57,71,Raimundo Costa,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,True,True,True,True,Raimundo Costa,PER,bertimbau
+autor,2533214,0,1,57,71,Raimundo Costa,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,True,True,Raimundo Costa,PER,bertimbau_first
+autor,2277798,0,1,50,62,Katia Sastre,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,False,False,False,False,,,
+autor,2277798,0,1,50,62,Katia Sastre,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,Katia Sastre,PER,bertimbau_first
+autor,2277798,0,1,50,62,Katia Sastre,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,False,False,False,False,,,
+autor,2277798,0,1,50,62,Katia Sastre,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,False,False,Da Deputada Policial Katia Sastre,PER,gliner
+autor,2277798,0,1,50,62,Katia Sastre,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,False,False,False,False,,,
+autor,2277798,0,1,50,62,Katia Sastre,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,False,False,False,False,,,
+autor,2277798,0,1,50,62,Katia Sastre,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,True,True,Katia Sastre,PER,bertimbau_first
+autor,2347288,0,1,75,79,Ione,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,False,False,False,False,,,
+autor,2347288,0,1,75,79,Ione,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,Ione,PER,bertimbau_first
+autor,2347288,0,1,75,79,Ione,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,True,True,False,False,Da Deputada Delegada Ione,PER,gliner
+autor,2347288,0,1,75,79,Ione,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,False,False,Da Deputada Delegada Ione,PER,gliner
+autor,2347288,0,1,75,79,Ione,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,False,False,False,False,,,
+autor,2347288,0,1,75,79,Ione,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,False,False,False,False,,,
+autor,2347288,0,1,75,79,Ione,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,False,False,Da Deputada Delegada Ione,PER,gliner
+autor,2548441,0,1,42,55,AMANDA GENTIL,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau,False,False,False,False,,,
+autor,2548441,0,1,42,55,AMANDA GENTIL,PER,Primeiro autor nomeado no texto; também consta do manifesto.,bertimbau_first,True,True,True,True,AMANDA GENTIL,PER,bertimbau_first
+autor,2548441,0,1,42,55,AMANDA GENTIL,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_base,True,True,True,True,AMANDA GENTIL,PER,gliner
+autor,2548441,0,1,42,55,AMANDA GENTIL,PER,Primeiro autor nomeado no texto; também consta do manifesto.,gliner_refinado,True,True,False,False,GABINETE DA DEPUTADA AMANDA GENTIL,PER,gliner
+autor,2548441,0,1,42,55,AMANDA GENTIL,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_base,False,False,False,False,,,
+autor,2548441,0,1,42,55,AMANDA GENTIL,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_refinado_template,False,False,False,False,,,
+autor,2548441,0,1,42,55,AMANDA GENTIL,PER,Primeiro autor nomeado no texto; também consta do manifesto.,hibrido_curado,True,True,True,True,AMANDA GENTIL,PER,bertimbau_first
+entidade_dominio,2308179,6,3,850,856,FUNDEB,FUNDO_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau,False,False,False,False,,,
+entidade_dominio,2308179,6,3,850,856,FUNDEB,FUNDO_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,False,True,False,FUNDEB,ORG,bertimbau_first
+entidade_dominio,2308179,6,3,850,856,FUNDEB,FUNDO_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_base,True,False,True,False,FUNDEB,INSTITUICAO,gliner
+entidade_dominio,2308179,6,3,850,856,FUNDEB,FUNDO_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,False,True,False,FUNDEB,PROGRAMA,gliner
+entidade_dominio,2308179,6,3,850,856,FUNDEB,FUNDO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_base,False,False,False,False,,,
+entidade_dominio,2308179,6,3,850,856,FUNDEB,FUNDO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,False,False,False,False,,,
+entidade_dominio,2308179,6,3,850,856,FUNDEB,FUNDO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,False,True,False,FUNDEB,PROGRAMA,gliner
+entidade_dominio,2308179,6,3,479,499,Constituição Federal,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau,True,True,True,True,Constituição Federal,NORMA,bertimbau
+entidade_dominio,2308179,6,3,479,499,Constituição Federal,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,True,True,True,Constituição Federal,NORMA,bertimbau_first
+entidade_dominio,2308179,6,3,479,499,Constituição Federal,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_base,True,True,True,True,Constituição Federal,NORMA,gliner
+entidade_dominio,2308179,6,3,479,499,Constituição Federal,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,True,True,True,Constituição Federal,NORMA,gliner
+entidade_dominio,2308179,6,3,479,499,Constituição Federal,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,True,True,True,Constituição Federal,NORMA,bertimbau
+entidade_dominio,2308179,6,3,479,499,Constituição Federal,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,True,True,True,Constituição Federal,NORMA,bertimbau
+entidade_dominio,2308179,6,3,479,499,Constituição Federal,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Constituição Federal,NORMA,bertimbau_first
+entidade_dominio,2347068,2,2,632,638,Serasa,ORG,Alvo verificado diretamente no texto do chunk.,bertimbau,False,False,False,False,,,
+entidade_dominio,2347068,2,2,632,638,Serasa,ORG,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,True,True,True,Serasa,ORG,bertimbau_first
+entidade_dominio,2347068,2,2,632,638,Serasa,ORG,Alvo verificado diretamente no texto do chunk.,gliner_base,False,False,False,False,,,
+entidade_dominio,2347068,2,2,632,638,Serasa,ORG,Alvo verificado diretamente no texto do chunk.,gliner_refinado,False,False,False,False,,,
+entidade_dominio,2347068,2,2,632,638,Serasa,ORG,Alvo verificado diretamente no texto do chunk.,hibrido_base,False,False,False,False,,,
+entidade_dominio,2347068,2,2,632,638,Serasa,ORG,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,False,False,False,False,,,
+entidade_dominio,2347068,2,2,632,638,Serasa,ORG,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Serasa,ORG,bertimbau_first
+entidade_dominio,2347068,0,1,75,87,Lei nº 9.394,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau,True,True,True,True,Lei nº 9.394,NORMA,bertimbau
+entidade_dominio,2347068,0,1,75,87,Lei nº 9.394,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,True,True,True,Lei nº 9.394,NORMA,bertimbau_first
+entidade_dominio,2347068,0,1,75,87,Lei nº 9.394,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_base,True,True,False,False,"Lei nº 9.394, de 20 de 
+dezembro de 1996",NORMA,gliner
+entidade_dominio,2347068,0,1,75,87,Lei nº 9.394,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,True,False,False,"Lei nº 9.394, de 20 de 
+dezembro de 1996",NORMA,gliner
+entidade_dominio,2347068,0,1,75,87,Lei nº 9.394,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,True,True,True,"Lei nº 9.394, de 20 de 
+dezembro de 1996",NORMA,gliner
+entidade_dominio,2347068,0,1,75,87,Lei nº 9.394,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,True,True,True,"Lei nº 9.394, de 20 de 
+dezembro de 1996",NORMA,gliner
+entidade_dominio,2347068,0,1,75,87,Lei nº 9.394,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,False,False,"Lei nº 9.394, de 20 de 
+dezembro de 1996",NORMA,gliner
+entidade_dominio,2482580,0,1,135,148,Lei nº 14.818,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau,True,True,True,True,Lei nº 14.818,NORMA,bertimbau
+entidade_dominio,2482580,0,1,135,148,Lei nº 14.818,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,True,True,True,Lei nº 14.818,NORMA,bertimbau_first
+entidade_dominio,2482580,0,1,135,148,Lei nº 14.818,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_base,False,False,False,False,,,
+entidade_dominio,2482580,0,1,135,148,Lei nº 14.818,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,True,True,True,Lei nº 14.818,NORMA,gliner
+entidade_dominio,2482580,0,1,135,148,Lei nº 14.818,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,True,True,True,Lei nº 14.818,NORMA,bertimbau
+entidade_dominio,2482580,0,1,135,148,Lei nº 14.818,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,True,True,True,Lei nº 14.818,NORMA,bertimbau
+entidade_dominio,2482580,0,1,135,148,Lei nº 14.818,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Lei nº 14.818,NORMA,bertimbau_first
+entidade_dominio,2482580,3,2,586,616,Exame Nacional do Ensino Médio,EXAME_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau,False,False,False,False,,,
+entidade_dominio,2482580,3,2,586,616,Exame Nacional do Ensino Médio,EXAME_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau_first,False,False,False,False,,,
+entidade_dominio,2482580,3,2,586,616,Exame Nacional do Ensino Médio,EXAME_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_base,True,False,True,False,Exame Nacional do Ensino Médio,INSTITUICAO,gliner
+entidade_dominio,2482580,3,2,586,616,Exame Nacional do Ensino Médio,EXAME_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,False,True,False,Exame Nacional do Ensino Médio,PROGRAMA,gliner
+entidade_dominio,2482580,3,2,586,616,Exame Nacional do Ensino Médio,EXAME_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,False,True,False,Exame Nacional do Ensino Médio,INSTITUICAO,gliner
+entidade_dominio,2482580,3,2,586,616,Exame Nacional do Ensino Médio,EXAME_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,False,True,False,Exame Nacional do Ensino Médio,PROGRAMA,gliner
+entidade_dominio,2482580,3,2,586,616,Exame Nacional do Ensino Médio,EXAME_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,False,True,False,Exame Nacional do Ensino Médio,PROGRAMA,gliner
+entidade_dominio,2309232,0,1,278,306,Organização Mundial de Saúde,ORG,Alvo verificado diretamente no texto do chunk.,bertimbau,True,True,True,True,Organização Mundial de Saúde,ORG,bertimbau
+entidade_dominio,2309232,0,1,278,306,Organização Mundial de Saúde,ORG,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,True,True,True,Organização Mundial de Saúde,ORG,bertimbau_first
+entidade_dominio,2309232,0,1,278,306,Organização Mundial de Saúde,ORG,Alvo verificado diretamente no texto do chunk.,gliner_base,True,True,True,True,Organização Mundial de Saúde,ORG,gliner
+entidade_dominio,2309232,0,1,278,306,Organização Mundial de Saúde,ORG,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,True,True,True,Organização Mundial de Saúde,ORG,gliner
+entidade_dominio,2309232,0,1,278,306,Organização Mundial de Saúde,ORG,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,True,True,True,Organização Mundial de Saúde,ORG,bertimbau
+entidade_dominio,2309232,0,1,278,306,Organização Mundial de Saúde,ORG,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,True,True,True,Organização Mundial de Saúde,ORG,bertimbau
+entidade_dominio,2309232,0,1,278,306,Organização Mundial de Saúde,ORG,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Organização Mundial de Saúde,ORG,bertimbau_first
+entidade_dominio,2412553,2,2,161,180,Ministério da Saúde,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau,True,False,True,False,Ministério da Saúde,ORG,bertimbau
+entidade_dominio,2412553,2,2,161,180,Ministério da Saúde,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,False,True,False,Ministério da Saúde,ORG,bertimbau_first
+entidade_dominio,2412553,2,2,161,180,Ministério da Saúde,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_base,True,False,True,False,Ministério da Saúde,INSTITUICAO,gliner
+entidade_dominio,2412553,2,2,161,180,Ministério da Saúde,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,True,True,True,Ministério da Saúde,ORGAO_PUBLICO,gliner
+entidade_dominio,2412553,2,2,161,180,Ministério da Saúde,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,False,True,False,Ministério da Saúde,ORG,bertimbau
+entidade_dominio,2412553,2,2,161,180,Ministério da Saúde,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,False,True,False,Ministério da Saúde,ORG,bertimbau
+entidade_dominio,2412553,2,2,161,180,Ministério da Saúde,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Ministério da Saúde,ORGAO_PUBLICO,gliner
+entidade_dominio,2412553,0,1,399,431,Programa Nacional de Imunizações,PROGRAMA,Alvo verificado diretamente no texto do chunk.,bertimbau,False,False,False,False,,,
+entidade_dominio,2412553,0,1,399,431,Programa Nacional de Imunizações,PROGRAMA,Alvo verificado diretamente no texto do chunk.,bertimbau_first,False,False,False,False,,,
+entidade_dominio,2412553,0,1,399,431,Programa Nacional de Imunizações,PROGRAMA,Alvo verificado diretamente no texto do chunk.,gliner_base,False,False,False,False,,,
+entidade_dominio,2412553,0,1,399,431,Programa Nacional de Imunizações,PROGRAMA,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,True,True,True,Programa Nacional de Imunizações,PROGRAMA,gliner
+entidade_dominio,2412553,0,1,399,431,Programa Nacional de Imunizações,PROGRAMA,Alvo verificado diretamente no texto do chunk.,hibrido_base,False,False,False,False,,,
+entidade_dominio,2412553,0,1,399,431,Programa Nacional de Imunizações,PROGRAMA,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,True,True,True,Programa Nacional de Imunizações,PROGRAMA,gliner
+entidade_dominio,2412553,0,1,399,431,Programa Nacional de Imunizações,PROGRAMA,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Programa Nacional de Imunizações,PROGRAMA,gliner
+entidade_dominio,2482384,9,3,806,861,Programa Nacional de Saúde e Bem-Estar da Atleta Mulher,PROGRAMA,Alvo verificado diretamente no texto do chunk.,bertimbau,False,False,False,False,,,
+entidade_dominio,2482384,9,3,806,861,Programa Nacional de Saúde e Bem-Estar da Atleta Mulher,PROGRAMA,Alvo verificado diretamente no texto do chunk.,bertimbau_first,False,False,False,False,,,
+entidade_dominio,2482384,9,3,806,861,Programa Nacional de Saúde e Bem-Estar da Atleta Mulher,PROGRAMA,Alvo verificado diretamente no texto do chunk.,gliner_base,False,False,False,False,,,
+entidade_dominio,2482384,9,3,806,861,Programa Nacional de Saúde e Bem-Estar da Atleta Mulher,PROGRAMA,Alvo verificado diretamente no texto do chunk.,gliner_refinado,False,False,False,False,,,
+entidade_dominio,2482384,9,3,806,861,Programa Nacional de Saúde e Bem-Estar da Atleta Mulher,PROGRAMA,Alvo verificado diretamente no texto do chunk.,hibrido_base,False,False,False,False,,,
+entidade_dominio,2482384,9,3,806,861,Programa Nacional de Saúde e Bem-Estar da Atleta Mulher,PROGRAMA,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,False,False,False,False,,,
+entidade_dominio,2482384,9,3,806,861,Programa Nacional de Saúde e Bem-Estar da Atleta Mulher,PROGRAMA,Alvo verificado diretamente no texto do chunk.,hibrido_curado,False,False,False,False,,,
+entidade_dominio,2482384,5,2,754,775,Ministério do Esporte,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau,True,False,True,False,Ministério do Esporte,ORG,bertimbau
+entidade_dominio,2482384,5,2,754,775,Ministério do Esporte,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,False,True,False,Ministério do Esporte,ORG,bertimbau_first
+entidade_dominio,2482384,5,2,754,775,Ministério do Esporte,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_base,True,False,True,False,Ministério do Esporte,INSTITUICAO,gliner
+entidade_dominio,2482384,5,2,754,775,Ministério do Esporte,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,True,True,True,Ministério do Esporte,ORGAO_PUBLICO,gliner
+entidade_dominio,2482384,5,2,754,775,Ministério do Esporte,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,False,True,False,Ministério do Esporte,ORG,bertimbau
+entidade_dominio,2482384,5,2,754,775,Ministério do Esporte,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,False,True,False,Ministério do Esporte,ORG,bertimbau
+entidade_dominio,2482384,5,2,754,775,Ministério do Esporte,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Ministério do Esporte,ORGAO_PUBLICO,gliner
+entidade_dominio,2279544,0,1,96,110,Lei  nº  6.567,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau,True,True,True,True,Lei  nº  6.567,NORMA,bertimbau
+entidade_dominio,2279544,0,1,96,110,Lei  nº  6.567,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,True,True,True,Lei  nº  6.567,NORMA,bertimbau_first
+entidade_dominio,2279544,0,1,96,110,Lei  nº  6.567,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_base,True,True,True,True,Lei  nº  6.567,NORMA,gliner
+entidade_dominio,2279544,0,1,96,110,Lei  nº  6.567,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,True,True,True,Lei  nº  6.567,NORMA,gliner
+entidade_dominio,2279544,0,1,96,110,Lei  nº  6.567,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,True,True,True,Lei  nº  6.567,NORMA,bertimbau
+entidade_dominio,2279544,0,1,96,110,Lei  nº  6.567,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,True,True,True,Lei  nº  6.567,NORMA,bertimbau
+entidade_dominio,2279544,0,1,96,110,Lei  nº  6.567,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Lei  nº  6.567,NORMA,bertimbau_first
+entidade_dominio,2396626,10,4,489,494,Ibama,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau,False,False,False,False,,,
+entidade_dominio,2396626,10,4,489,494,Ibama,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,False,True,False,Ibama,ORG,bertimbau_first
+entidade_dominio,2396626,10,4,489,494,Ibama,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_base,True,False,True,False,Ibama,INSTITUICAO,gliner
+entidade_dominio,2396626,10,4,489,494,Ibama,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_refinado,False,False,False,False,,,
+entidade_dominio,2396626,10,4,489,494,Ibama,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_base,False,False,False,False,,,
+entidade_dominio,2396626,10,4,489,494,Ibama,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,False,False,False,False,,,
+entidade_dominio,2396626,10,4,489,494,Ibama,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,False,True,False,Ibama,ORG,bertimbau_first
+entidade_dominio,2396626,10,4,498,504,ICMBio,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau,False,False,False,False,,,
+entidade_dominio,2396626,10,4,498,504,ICMBio,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,False,True,False,ICMBio,ORG,bertimbau_first
+entidade_dominio,2396626,10,4,498,504,ICMBio,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_base,True,False,True,False,ICMBio,INSTITUICAO,gliner
+entidade_dominio,2396626,10,4,498,504,ICMBio,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,False,True,False,ICMBio,ORG,gliner
+entidade_dominio,2396626,10,4,498,504,ICMBio,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_base,False,False,False,False,,,
+entidade_dominio,2396626,10,4,498,504,ICMBio,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,False,False,False,False,,,
+entidade_dominio,2396626,10,4,498,504,ICMBio,ORGAO_PUBLICO,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,False,True,False,ICMBio,ORG,bertimbau_first
+entidade_dominio,2396626,10,4,571,598,Parque Nacional do Jamanxim,LOC,Alvo verificado diretamente no texto do chunk.,bertimbau,True,True,True,True,Parque Nacional do Jamanxim,LOC,bertimbau
+entidade_dominio,2396626,10,4,571,598,Parque Nacional do Jamanxim,LOC,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,True,True,True,Parque Nacional do Jamanxim,LOC,bertimbau_first
+entidade_dominio,2396626,10,4,571,598,Parque Nacional do Jamanxim,LOC,Alvo verificado diretamente no texto do chunk.,gliner_base,True,True,True,True,Parque Nacional do Jamanxim,LOC,gliner
+entidade_dominio,2396626,10,4,571,598,Parque Nacional do Jamanxim,LOC,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,True,True,True,Parque Nacional do Jamanxim,LOC,gliner
+entidade_dominio,2396626,10,4,571,598,Parque Nacional do Jamanxim,LOC,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,True,True,True,Parque Nacional do Jamanxim,LOC,bertimbau
+entidade_dominio,2396626,10,4,571,598,Parque Nacional do Jamanxim,LOC,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,True,True,True,Parque Nacional do Jamanxim,LOC,bertimbau
+entidade_dominio,2396626,10,4,571,598,Parque Nacional do Jamanxim,LOC,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Parque Nacional do Jamanxim,LOC,bertimbau_first
+entidade_dominio,2533214,2,2,612,618,Brasil,LOC,Alvo verificado diretamente no texto do chunk.,bertimbau,True,True,True,True,Brasil,LOC,bertimbau
+entidade_dominio,2533214,2,2,612,618,Brasil,LOC,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,True,True,True,Brasil,LOC,bertimbau_first
+entidade_dominio,2533214,2,2,612,618,Brasil,LOC,Alvo verificado diretamente no texto do chunk.,gliner_base,False,False,False,False,,,
+entidade_dominio,2533214,2,2,612,618,Brasil,LOC,Alvo verificado diretamente no texto do chunk.,gliner_refinado,False,False,False,False,,,
+entidade_dominio,2533214,2,2,612,618,Brasil,LOC,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,True,True,True,Brasil,LOC,bertimbau
+entidade_dominio,2533214,2,2,612,618,Brasil,LOC,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,True,True,True,Brasil,LOC,bertimbau
+entidade_dominio,2533214,2,2,612,618,Brasil,LOC,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Brasil,LOC,bertimbau_first
+entidade_dominio,2277798,0,1,73,85,Lei nº 8.072,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau,True,True,True,True,Lei nº 8.072,NORMA,bertimbau
+entidade_dominio,2277798,0,1,73,85,Lei nº 8.072,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,True,True,True,Lei nº 8.072,NORMA,bertimbau_first
+entidade_dominio,2277798,0,1,73,85,Lei nº 8.072,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_base,True,True,True,True,Lei nº 8.072,NORMA,gliner
+entidade_dominio,2277798,0,1,73,85,Lei nº 8.072,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,True,True,True,Lei nº 8.072,NORMA,gliner
+entidade_dominio,2277798,0,1,73,85,Lei nº 8.072,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,True,True,True,Lei nº 8.072,NORMA,bertimbau
+entidade_dominio,2277798,0,1,73,85,Lei nº 8.072,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,True,True,True,Lei nº 8.072,NORMA,bertimbau
+entidade_dominio,2277798,0,1,73,85,Lei nº 8.072,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Lei nº 8.072,NORMA,bertimbau_first
+entidade_dominio,2347288,7,3,153,167,Maria da Penha,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau,True,True,True,True,Maria da Penha,NORMA,bertimbau
+entidade_dominio,2347288,7,3,153,167,Maria da Penha,NORMA,Alvo verificado diretamente no texto do chunk.,bertimbau_first,True,True,True,True,Maria da Penha,NORMA,bertimbau_first
+entidade_dominio,2347288,7,3,153,167,Maria da Penha,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_base,True,True,True,True,Maria da Penha,NORMA,gliner
+entidade_dominio,2347288,7,3,153,167,Maria da Penha,NORMA,Alvo verificado diretamente no texto do chunk.,gliner_refinado,True,True,True,True,Maria da Penha,NORMA,gliner
+entidade_dominio,2347288,7,3,153,167,Maria da Penha,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,True,True,True,Maria da Penha,NORMA,bertimbau
+entidade_dominio,2347288,7,3,153,167,Maria da Penha,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,True,True,True,True,Maria da Penha,NORMA,bertimbau
+entidade_dominio,2347288,7,3,153,167,Maria da Penha,NORMA,Alvo verificado diretamente no texto do chunk.,hibrido_curado,True,True,True,True,Maria da Penha,NORMA,bertimbau_first
+entidade_dominio,2548441,3,3,234,277,"Portas  Fechadas  para  a  Violência
+Sexual",INICIATIVA_PUBLICA,Alvo verificado diretamente no texto do chunk.,bertimbau,False,False,False,False,,,
+entidade_dominio,2548441,3,3,234,277,"Portas  Fechadas  para  a  Violência
+Sexual",INICIATIVA_PUBLICA,Alvo verificado diretamente no texto do chunk.,bertimbau_first,False,False,False,False,,,
+entidade_dominio,2548441,3,3,234,277,"Portas  Fechadas  para  a  Violência
+Sexual",INICIATIVA_PUBLICA,Alvo verificado diretamente no texto do chunk.,gliner_base,True,False,False,False,"Selo  “Portas  Fechadas  para  a  Violência
+Sexual",NORMA,gliner
+entidade_dominio,2548441,3,3,234,277,"Portas  Fechadas  para  a  Violência
+Sexual",INICIATIVA_PUBLICA,Alvo verificado diretamente no texto do chunk.,gliner_refinado,False,False,False,False,,,
+entidade_dominio,2548441,3,3,234,277,"Portas  Fechadas  para  a  Violência
+Sexual",INICIATIVA_PUBLICA,Alvo verificado diretamente no texto do chunk.,hibrido_base,True,False,False,False,"Selo  “Portas  Fechadas  para  a  Violência
+Sexual",NORMA,gliner
+entidade_dominio,2548441,3,3,234,277,"Portas  Fechadas  para  a  Violência
+Sexual",INICIATIVA_PUBLICA,Alvo verificado diretamente no texto do chunk.,hibrido_refinado_template,False,False,False,False,,,
+entidade_dominio,2548441,3,3,234,277,"Portas  Fechadas  para  a  Violência
+Sexual",INICIATIVA_PUBLICA,Alvo verificado diretamente no texto do chunk.,hibrido_curado,False,False,False,False,,,

@@ -1,0 +1,51 @@
+{
+  "version": "ner-piloto-v2-2026-10-17",
+  "documents": 12,
+  "chunks": 114,
+  "counts_by_mode": {
+    "bertimbau": 1323,
+    "bertimbau_first": 869,
+    "gliner_base": 556,
+    "gliner_refinado": 680,
+    "hibrido_base": 1599,
+    "hibrido_refinado_template": 1715
+  },
+  "candidate_mentions": 1549,
+  "curated_mentions": 444,
+  "unique_normalized_forms_with_type": 243,
+  "documents_with_curated_mentions": 12,
+  "decisions_by_reason": {
+    "norma_sem_identificador_ou_nome_proprio": 75,
+    "tipo_fora_do_escopo_de_entidades_nomeadas": 309,
+    "formula_ou_cabecalho_legislativo": 87,
+    "sobreposicao_com_mencao_prioritaria": 318,
+    "classe_institucional_generica": 23,
+    "termo_generico": 70,
+    "codigo_de_assinatura": 59,
+    "sigla_partido_uf_no_cabecalho": 51,
+    "sem_letras": 43,
+    "inicio_dentro_de_palavra": 2,
+    "fragmento_de_email": 10,
+    "artigo_sem_norma_identificada": 16,
+    "endereco_de_rodape": 3,
+    "proposicao_sem_identificador": 20,
+    "fim_dentro_de_palavra": 7,
+    "campo_de_assinatura_colado": 7,
+    "sigla_de_uf_com_tipo_incompativel": 2,
+    "fragmento_de_cabecalho": 3
+  },
+  "curated_by_label": {
+    "PER": 120,
+    "NORMA": 43,
+    "INSTITUICAO": 17,
+    "PROGRAMA": 25,
+    "PROPOSICAO": 46,
+    "ORG": 56,
+    "LOC": 99,
+    "ORGAO_PUBLICO": 38
+  },
+  "curated_by_source": {
+    "bertimbau_first": 304,
+    "gliner": 140
+  }
+}

@@ -1,0 +1,599 @@
+label,entity_normalizada,entity_exemplo,frequencia_mencoes,frequencia_spans_unicos,n_documentos,document_ids
+MISC,/,/,88,88,11,2277798;2279544;2308179;2309232;2347068;2396626;2412553;2482384;2482580;2533214;2548441
+MISC,202,202,72,72,12,2277798;2279544;2308179;2309232;2347068;2347288;2396626;2412553;2482384;2482580;2533214;2548441
+NORMA,p,P,45,45,11,2277798;2279544;2308179;2309232;2347068;2396626;2412553;2482384;2482580;2533214;2548441
+ORG,ma,MA,27,27,7,2277798;2279544;2309232;2412553;2482580;2533214;2548441
+MISC,1,1,24,24,7,2277798;2279544;2308179;2309232;2347068;2396626;2412553
+MISC,5,5,24,24,5,2396626;2482384;2482580;2533214;2548441
+MISC,3,3,23,23,5,2347068;2347288;2396626;2412553;2548441
+ORG,c,C,20,20,7,2277798;2279544;2308179;2309232;2482580;2533214;2548441
+LOC,brasil,Brasil,19,19,10,2277798;2309232;2347068;2347288;2396626;2412553;2482384;2482580;2533214;2548441
+ORG,â,Â,19,19,6,2277798;2279544;2309232;2482580;2533214;2548441
+ORG,/,/,18,18,5,2277798;2279544;2309232;2412553;2548441
+ORG,ra dos deputados,RA DOS DEPUTADOS,17,17,5,2277798;2279544;2482580;2533214;2548441
+ORG,câmara dos deputados,Câmara dos Deputados,15,15,5,2277798;2308179;2396626;2482580;2533214
+PER,josé medeiros,José Medeiros,13,13,1,2396626
+LOC,f,F,11,11,4,2277798;2309232;2396626;2482580
+MISC,12,12,11,11,2,2277798;2412553
+PER,vítima,vítima,11,11,1,2347288
+MISC,03,03,10,10,4,2347068;2396626;2482384;2482580
+MISC,08,08,10,10,2,2533214;2548441
+NORMA,o,O,10,10,7,2309232;2347068;2347288;2412553;2482384;2533214;2548441
+PER,am,Am,10,10,2,2347068;2548441
+MISC,02,02,9,9,3,2347068;2482384;2482580
+MISC,10,10,9,9,1,2396626
+MISC,17,17,9,9,1,2396626
+NORMA,et,ET,9,9,9,2277798;2308179;2309232;2347068;2347288;2412553;2482384;2533214;2548441
+NORMA,j,J,9,9,9,2277798;2308179;2309232;2347068;2347288;2412553;2482384;2533214;2548441
+ORG,congresso nacional,Congresso Nacional,9,9,9,2308179;2309232;2347068;2347288;2396626;2412553;2482580;2533214;2548441
+PER,raimundo costa,Raimundo Costa,9,9,1,2533214
+LOC,/,/,8,8,2,2277798;2482580
+LOC,brasília,Brasília,8,8,3,2277798;2309232;2482580
+LOC,d,D,8,8,3,2277798;2309232;2482580
+NORMA,pr,PR,8,8,8,2277798;2308179;2309232;2347288;2412553;2482384;2533214;2548441
+ORG,pp,PP,8,8,2,2412553;2548441
+ORG,s,s,8,8,2,2308179;2412553
+PER,ia sastre,ia Sastre,8,8,1,2277798
+PER,luciano ducci,Luciano Ducci,8,8,1,2309232
+MISC,04,04,7,7,3,2277798;2279544;2396626
+MISC,18,18,7,7,1,2548441
+NORMA,l,L,7,7,7,2277798;2279544;2347068;2412553;2482580;2533214;2548441
+NORMA,l n.4053/2025,L n.4053/2025,7,7,1,2548441
+ORG,f,F,7,7,1,2308179
+PER,a ventura,a Ventura,7,7,1,2482580
+PER,adrian,Adrian,7,7,1,2482580
+PER,allan garcês,Allan Garcês,7,7,1,2412553
+PER,amanda gentil,Amanda Gentil,7,7,1,2548441
+PER,an,AN,7,7,1,2548441
+PER,ci de matos,ci de Matos,7,7,1,2279544
+PER,da gentil,DA GENTIL,7,7,1,2548441
+LOC,-,-,6,6,3,2309232;2396626;2482580
+MISC,11,11,6,6,2,2308179;2309232
+NORMA,lei dos crimes hediondos,"Lei  dos  Crimes
+Hediondos",6,3,1,2277798
+NORMA,lei nº 9.985,Lei nº 9.985,6,3,1,2396626
+NORMA,nr,NR,6,6,5,2277798;2279544;2347068;2412553;2482580
+ORG,b,B,6,6,2,2308179;2309232
+ORG,p,P,6,6,2,2277798;2548441
+PER,io,Io,6,6,1,2347288
+LOC,no,NO,5,5,1,2482580
+LOC,o,O,5,5,1,2482580
+LOC,praça dos três poderes,Praça dos Três Poderes,5,5,2,2277798;2309232
+LOC,sp,SP,5,5,1,2482580
+LOC,v,V,5,5,1,2482580
+MISC,16 de janeiro de 2024,"16 de janeiro de
+2024",5,5,1,2482580
+MISC,20 de dezembro de 1996,20  de  dezembro  de  1996,5,5,2,2308179;2347068
+NORMA,1,1,5,5,3,2277798;2279544;2308179
+NORMA,cd235555489200,CD235555489200,5,5,1,2396626
+NORMA,l n.5031/2023,L n.5031/2023,5,5,1,2396626
+NORMA,lei nº 14.818,Lei nº 14.818,5,5,1,2482580
+NORMA,lei nº 8.072,Lei nº 8.072,5,3,1,2277798
+NORMA,licenciamento ambiental,"licenciamento
+ambiental",5,5,2,2279544;2533214
+ORG,ministério da saúde,Ministério da Saúde,5,5,2,2412553;2482384
+PER,dar,Dar,5,5,1,2279544
+PER,kat,Kat,5,5,1,2277798
+PER,leonardo monteiro,Leonardo Monteiro,5,5,1,2308179
+PER,ne,ne,5,5,1,2347288
+INSTITUICAO,escolas,escolas,4,4,1,2347068
+INSTITUICAO,poder executivo,Poder Executivo,4,4,1,2548441
+INSTITUICAO,poder público,poder público,4,4,3,2308179;2347288;2396626
+INSTITUICAO,programa nacional de saúde e bem-estar da atleta mulher,"Programa Nacional de Saúde e Bem-Estar da
+Atleta Mulher",4,4,1,2482384
+MISC,23,23,4,4,1,2308179
+MISC,30 de outubro de 1975,30 de outubro de 1975,4,4,1,2412553
+NORMA,3,3,4,4,2,2347068;2396626
+NORMA,l n.5980/2023,L n.5980/2023,4,4,1,2412553
+NORMA,lei,Lei,4,4,1,2548441
+NORMA,lei nº 9.394,Lei nº 9.394,4,4,2,2308179;2347068
+ORG,ce,CE,4,4,1,2308179
+ORG,fa,FA,4,4,1,2308179
+ORG,io,io,4,4,1,2396626
+ORG,l,L,4,4,1,2277798
+ORG,ministério,Ministério,4,4,2,2482384;2548441
+ORG,pr,PR,4,4,1,2309232
+ORG,ps,PS,4,4,1,2309232
+ORG,sp,SP,4,4,1,2277798
+PER,a,A,4,4,1,2482580
+PER,ar,AR,4,4,2,2279544;2308179
+PER,dr,DR,4,4,1,2482580
+PER,empreendedor,empreendedor,4,4,2,2396626;2533214
+PER,ia,IA,4,4,1,2482580
+PER,silv,Silv,4,4,1,2482384
+PER,ye alves,ye Alves,4,4,1,2482384
+INSTITUICAO,congresso nacional,CONGRESSO NACIONAL,3,3,3,2277798;2279544;2482384
+INSTITUICAO,icmbio,icmbio,3,3,1,2396626
+INSTITUICAO,instituições credenciadas pelo poder público,"instituições  credenciadas  pelo  poder
+público",3,3,1,2308179
+INSTITUICAO,mesa,Mesa,3,3,1,2396626
+LOC,ba,ba,3,3,2,2396626;2533214
+LOC,campo,campo,3,3,1,2308179
+LOC,meio rural,meio  rural,3,3,2,2279544;2308179
+LOC,portos,portos,3,3,1,2548441
+MATERIAL,cascalho,cascalho,3,3,1,2279544
+MISC,.,.,3,3,2,2347068;2396626
+MISC,07,07,3,3,1,2533214
+MISC,1998,1998,3,3,1,2396626
+MISC,25 de julho de 1990,"25 de julho
+de  1990",3,3,1,2277798
+MISC,28,28,3,3,1,2279544
+MISC,de,de,3,3,3,2279544;2396626;2548441
+MISC,de de,de                     de,3,3,3,2279544;2309232;2396626
+NORMA,/,/,3,3,2,2279544;2482384
+NORMA,2021,2021,3,3,2,2279544;2309232
+NORMA,art,Art,3,3,2,2396626;2482580
+NORMA,art. 36-a,Art.  36-A,3,3,1,2396626
+NORMA,art. 3º,art. 3º,3,3,2,2347288;2412553
+NORMA,l n.163/2025,L n.163/2025,3,3,1,2482580
+NORMA,l n.4126/202,L n.4126/202,3,3,1,2308179
+NORMA,l n.5031/202,L n.5031/202,3,3,1,2396626
+NORMA,mp 758/2016,MP 758/2016,3,2,1,2396626
+NORMA,nº,Nº,3,3,3,2277798;2308179;2347068
+ORG,asa,asa,3,3,1,2347068
+ORG,ferro,Ferro,3,3,1,2396626
+ORG,gr,gr,3,3,1,2396626
+ORG,ic,IC,3,3,1,2396626
+ORG,mb,MB,3,3,1,2396626
+ORG,ministério do esporte,"Ministério  do
+Esporte",3,3,1,2482384
+ORG,ms,MS,3,3,2,2309232;2412553
+ORG,o,O,3,3,2,2309232;2412553
+ORG,organização mundial de saúde,Organização Mundial de Saúde,3,3,1,2309232
+ORG,reb,Reb,3,3,1,2396626
+ORG,ser,Ser,3,3,1,2347068
+ORG,união,União,3,3,2,2308179;2396626
+ORG,us,US,3,3,1,2412553
+PER,ad,ad,3,3,1,2482580
+PER,at,AT,3,3,1,2277798
+PER,b,b,3,3,1,2533214
+PER,ga,ga,3,3,1,2533214
+PER,j,J,3,3,1,2396626
+PER,k,K,3,3,1,2277798
+PER,mulher,mulher,3,3,1,2347288
+PER,mulheres atletas,mulheres atletas,3,3,1,2482384
+PER,na ventura,NA VENTURA,3,3,1,2482580
+PER,os,OS,3,3,1,2396626
+PER,riana,riana,3,3,1,2482580
+PER,ventura,ventura,3,3,1,2482580
+PER,é medeiros,É MEDEIROS,3,3,1,2396626
+PROCESSO,pedagogia da alternância,pedagogia da alternância,3,3,1,2308179
+INSTITUICAO,instituições oficiais dos sistemas de ensino,instituições oficiais dos sistemas de ensino,2,2,1,2308179
+INSTITUICAO,órgãos de segurança pública,"órgãos de 
+segurança pública",2,2,2,2347288;2548441
+LOC,aeroportos,aeroportos,2,2,1,2548441
+LOC,br-101,BR-101,2,2,1,2396626
+LOC,e,E,2,2,1,2396626
+LOC,i,i,2,2,1,2396626
+LOC,i sawré muybu,I Sawré Muybu,2,2,1,2396626
+LOC,ita,Ita,2,2,1,2396626
+LOC,itu,itu,2,2,1,2396626
+LOC,mental,mental,2,2,1,2396626
+LOC,mundo,mundo,2,2,2,2309232;2396626
+LOC,palácio do congresso nacional,Palácio do Congresso Nacional,2,2,1,2309232
+LOC,parque,Parque,2,2,1,2396626
+LOC,parque nacional do jamanxim,Parque Nacional do Jamanxim,2,2,1,2396626
+LOC,parque nacional do jamanxim (pa),Parque Nacional do Jamanxim (PA),2,2,1,2396626
+LOC,pi,Pi,2,2,1,2396626
+LOC,reb,Reb,2,2,1,2396626
+LOC,rodovia br-101,rodovia BR-101,2,2,1,2396626
+LOC,sala das sessões,Sala das Sessões,2,2,2,2396626;2482384
+LOC,t,T,2,2,1,2396626
+LOC,terminais de transporte,terminais de transporte,2,2,1,2548441
+MATERIAL,cascalheiras,cascalheiras,2,2,1,2279544
+MATERIAL,mineral típico,mineral  típico,2,2,1,2279544
+MISC,18 de julho de 2000,"18 de julho de
+2000",2,2,1,2396626
+MISC,2017,2017,2,2,1,2396626
+MISC,23 de novembro de 2021,23 de novembro de 2021,2,2,1,2308179
+MISC,24 de setembro de 1978,"24 de  setembro de
+1978",2,2,1,2279544
+MISC,29,29,2,2,1,2309232
+NORMA,. 3º ……………………………………………………………………,. 3º ……………………………………………………………………,2,2,1,2482580
+NORMA,5,5,2,2,2,2482384;2482580
+NORMA,art. 1º,art. 1º,2,2,2,2279544;2533214
+NORMA,art. 1º-b,Art. 1º-B,2,2,1,2279544
+NORMA,art. 8º,art. 8º,2,2,1,2308179
+NORMA,art. 8º da lei nº 9.394,art. 8º da Lei nº 9.394,2,2,1,2308179
+NORMA,art. 9º,Art. 9º,2,2,2,2482384;2548441
+NORMA,artigo 1º,artigo  1º,2,2,1,2277798
+NORMA,cd210986948200,CD210986948200,2,2,1,2308179
+NORMA,cd218059500200,CD218059500200,2,2,1,2309232
+NORMA,cd251252210200,CD251252210200,2,2,1,2482384
+NORMA,constituição federal,Constituição Federal,2,1,1,2308179
+NORMA,de,DE,2,2,2,2412553;2548441
+NORMA,diretrizes e bases da educação nacional,"diretrizes  e  bases  da
+educação  nacional",2,2,1,2308179
+NORMA,l n.,L n.,2,2,2,2279544;2482384
+NORMA,l n.1352/2021,L n.1352/2021,2,2,1,2277798
+NORMA,l n.3293/2025,L n.3293/2025,2,2,1,2533214
+NORMA,l n.97/202,L n.97/202,2,2,1,2482384
+NORMA,lavra a céu aberto,lavra a céu aberto,2,2,1,2279544
+NORMA,lei 13.452/2017,Lei  13.452/2017,2,1,1,2396626
+NORMA,lei de diretrizes e bases da educação nacional,"Lei de Diretrizes e 
+Bases da Educação Nacional",2,1,1,2347068
+NORMA,lei do snuc,"Lei do
+SNUC",2,1,1,2396626
+NORMA,lei nº 6.259,Lei nº 6.259,2,2,1,2412553
+NORMA,lei nº 6.567,Lei  nº  6.567,2,1,1,2279544
+NORMA,"lei nº 9.394, de 20 de dezembro de 1996","Lei nº 9.394, de 20 de dezembro de 1996",2,2,2,2308179;2347068
+NORMA,maria da penha,Maria da Penha,2,1,1,2347288
+NORMA,med,Med,2,2,1,2396626
+NORMA,o de lei nº,O DE LEI Nº,2,2,2,2309232;2347288
+NORMA,pare,Pare,2,2,1,2308179
+ORG,ai,ai,2,2,1,2396626
+ORG,ama,ama,2,2,1,2396626
+ORG,an,AN,2,2,1,2548441
+ORG,de,DE,2,2,1,2308179
+ORG,direitos humanos,Direitos Humanos,2,2,1,2548441
+ORG,fun,Fun,2,2,1,2396626
+ORG,ib,Ib,2,2,1,2396626
+ORG,instituto dom josé luis azcona,Instituto Dom José Luis Azcona,2,2,1,2548441
+ORG,instituto luiza brunet,Instituto Luiza Brunet,2,2,1,2548441
+ORG,io união,io União,2,2,1,2396626
+ORG,organizações especializadas na saúde da mulher,"organizações
+especializadas na saúde da mulher",2,2,1,2482384
+ORG,psd,PSD,2,2,1,2279544
+ORG,rede mondó,"Rede
+Mondó",2,2,1,2548441
+ORG,sc,SC,2,2,1,2279544
+ORG,segurança pública,Segurança Pública,2,2,1,2548441
+ORG,senado federal,Senado  Federal,2,2,1,2396626
+ORG,turismo,Turismo,2,2,1,2548441
+ORG,u,U,2,2,1,2548441
+ORG,un,UN,2,2,1,2308179
+ORG,ão,ão,2,2,1,2396626
+PER,agressor,agressor,2,2,1,2347288
+PER,atletas,atletas,2,2,1,2482384
+PER,d,D,2,2,1,2279544
+PER,do monteiro,DO MONTEIRO,2,2,1,2308179
+PER,e,E,2,2,1,2308179
+PER,estudantes,estudantes,2,2,1,2482580
+PER,l,L,2,2,1,2308179
+PER,om mandel,om Mandel,2,2,1,2347068
+PER,on,ON,2,2,1,2308179
+PER,padrasto,padrasto,2,2,1,2277798
+PER,pessoa menor de 12 (doze) anos,pessoa menor de 12 (doze) anos,2,2,1,2277798
+PER,pessoas,pessoas,2,2,1,2309232
+PROCESSO,escavação,escavação,2,2,1,2279544
+PROCESSO,formação por alternância,formação por alternância,2,2,1,2308179
+INSTITUICAO,agentes de segurança pública,agentes de segurança pública,1,1,1,2347288
+INSTITUICAO,apoio à atenção básica,Apoio à Atenção Básica,1,1,1,2482384
+INSTITUICAO,casa legislativa,Casa Legislativa,1,1,1,2533214
+INSTITUICAO,casas de shows de qualquer natureza,"casas de 
+shows de qualquer natureza",1,1,1,2347288
+INSTITUICAO,ceffas,CEFFAs,1,1,1,2308179
+INSTITUICAO,centros de referência em saúde para atletas mulheres,Centros de Referência em Saúde para Atletas Mulheres,1,1,1,2482384
+INSTITUICAO,clubes e federações esportivas,"clubes e federações
+esportivas",1,1,1,2482384
+INSTITUICAO,coim,COIM,1,1,1,2396626
+INSTITUICAO,conselhos tutelares,conselhos  tutelares,1,1,1,2548441
+INSTITUICAO,dibio,DIBIO,1,1,1,2396626
+INSTITUICAO,escolas públicas,escolas públicas,1,1,1,2347068
+INSTITUICAO,estabelecimentos,estabelecimentos,1,1,1,2347288
+INSTITUICAO,estado,Estado,1,1,1,2347288
+INSTITUICAO,exame nacional do ensino médio,Exame Nacional do Ensino Médio,1,1,1,2482580
+INSTITUICAO,executivo,Executivo,1,1,1,2347068
+INSTITUICAO,infoleg,Infoleg,1,1,1,2482580
+INSTITUICAO,instituições hospitalares,instituições hospitalares,1,1,1,2412553
+INSTITUICAO,instituições privadas,"instituições
+privadas",1,1,1,2548441
+INSTITUICAO,judiciário,Judiciário,1,1,1,2347068
+INSTITUICAO,mp,MP,1,1,1,2396626
+INSTITUICAO,organismos internacionais,organismos internacionais,1,1,1,2548441
+INSTITUICAO,organizações da sociedade civil,"organizações
+da  sociedade
+civil",1,1,1,2548441
+INSTITUICAO,pode,PODE,1,1,1,2533214
+INSTITUICAO,poderes legislativo,Poderes  Legislativo,1,1,1,2347068
+INSTITUICAO,prefeituras,prefeituras,1,1,1,2279544
+INSTITUICAO,programa n acional de imunização,Programa N acional de Imunização,1,1,1,2412553
+INSTITUICAO,programa nacional de imunizações,"Programa Nacional de 
+Imunizações",1,1,1,2412553
+INSTITUICAO,programa nacional de saúde e bem- estar da atleta mulher,"Programa Nacional de Saúde e Bem-
+Estar da Atleta Mulher",1,1,1,2482384
+INSTITUICAO,república,República,1,1,1,2396626
+INSTITUICAO,sala das sessões,Sala das Sessões,1,1,1,2279544
+INSTITUICAO,secretarias de turismo e cultura,secretarias de  turismo  e  cultura,1,1,1,2548441
+INSTITUICAO,universidades e centros de pesquisa,"universidades e
+centros de pesquisa",1,1,1,2482384
+INSTITUICAO,vigilância sanitária,vigilância sanitária,1,1,1,2548441
+INSTITUICAO,órgão ambiental,órgão ambiental,1,1,1,2533214
+INSTITUICAO,órgão ambiental competente,"órgão
+ambiental competente",1,1,1,2533214
+INSTITUICAO,órgão ambiental licenciador,órgão ambiental licenciador,1,1,1,2279544
+INSTITUICAO,órgão gestor da unidade de conservação,órgão gestor da unidade de conservação,1,1,1,2396626
+INSTITUICAO,órgãos ambientais,órgãos  ambientais,1,1,1,2396626
+INSTITUICAO,órgãos e entidades da administração pública,"órgãos e entidades da 
+administração pública",1,1,1,2412553
+LOC,-170,-170,1,1,1,2396626
+LOC,170,170,1,1,1,2396626
+LOC,21 estados,21 estados,1,1,1,2308179
+LOC,ba ii,ba II,1,1,1,2396626
+LOC,biológica,Biológica,1,1,1,2396626
+LOC,br-163,BR-163,1,1,1,2396626
+LOC,bá,bá,1,1,1,2396626
+LOC,campos amazônicos e,Campos Amazônicos e,1,1,1,2396626
+LOC,centros logísticos,centros logísticos,1,1,1,2548441
+LOC,cre,Cre,1,1,1,2396626
+LOC,da rodovia br-163,da  Rodovia  BR-163,1,1,1,2396626
+LOC,estado do pará,estado do Pará,1,1,1,2548441
+LOC,estado do rio de janeiro,Estado  do  Rio  de  Janeiro,1,1,1,2396626
+LOC,estados,Estados,1,1,1,2308179
+LOC,estação ecológica do castanhão,Estação Ecológica do Castanhão,1,1,1,2396626
+LOC,estação ecológica do taim,Estação Ecológica do Taim,1,1,1,2396626
+LOC,europa,Europa,1,1,1,2347288
+LOC,floresta,Floresta,1,1,1,2396626
+LOC,floresta atlântica,Floresta Atlântica,1,1,1,2396626
+LOC,io,io,1,1,1,2396626
+LOC,io.,io.,1,1,1,2396626
+LOC,irão,irão,1,1,1,2396626
+LOC,jara,jara,1,1,1,2396626
+LOC,jato,Jato,1,1,1,2396626
+LOC,lu,lu,1,1,1,2396626
+LOC,ma,Ma,1,1,1,2396626
+LOC,meios de hospedagem,meios de hospedagem,1,1,1,2548441
+LOC,monumento natural do rio são francisco,Monumento Natural do Rio São Francisco,1,1,1,2396626
+LOC,municípios,Municípios,1,1,1,2308179
+LOC,na) do jamanxim,na) do Jamanxim,1,1,1,2396626
+LOC,par,Par,1,1,1,2396626
+LOC,parque nacional (,Parque Nacional (,1,1,1,2396626
+LOC,parque nacional cavernas do peruaçu,Parque Nacional Cavernas do Peruaçu,1,1,1,2396626
+LOC,parque nacional da amazônia,Parque Nacional da Amazônia,1,1,1,2396626
+LOC,parque nacional da serra da bocaina,Parque Nacional da Serra da Bocaina,1,1,1,2396626
+LOC,parque nacional da serra da capivara,Parque Nacional da Serra da Capivara,1,1,1,2396626
+LOC,parque nacional da serra itabaiana,Parque Nacional da Serra Itabaiana,1,1,1,2396626
+LOC,parque nacional de ilha grande,Parque Nacional de Ilha Grande,1,1,1,2396626
+LOC,parque nacional de itatiaia,Parque Nacional de Itatiaia,1,1,1,2396626
+LOC,parque nacional do pico da neblina,Parque Nacional do Pico da Neblina,1,1,1,2396626
+LOC,parque nacional mapinguari,Parque Nacional Mapinguari,1,1,1,2396626
+LOC,país,País,1,1,1,2396626
+LOC,pequenos municípios,pequenos municípios,1,1,1,2279544
+LOC,perímetro rural,perímetro rural,1,1,1,2279544
+LOC,ping,ping,1,1,1,2396626
+LOC,por,por,1,1,1,2396626
+LOC,re,Re,1,1,1,2396626
+LOC,regiões distantes dos grandes centros urbanos,"regiões distantes
+dos grandes centros urbanos",1,1,1,2482384
+LOC,reserva biológica de sooretama,Reserva Biológica de Sooretama,1,1,1,2396626
+LOC,reserva biológica do tinguá,Reserva Biológica do Tinguá,1,1,1,2396626
+LOC,reserva biológica união.,Reserva Biológica União.,1,1,1,2396626
+LOC,reserva indígena praia do mangue,Reserva Indígena Praia do Mangue,1,1,1,2396626
+LOC,reserva indígena praia do índio,Reserva Indígena Praia do Índio,1,1,1,2396626
+LOC,rio tapajós,Rio Tapajós,1,1,1,2396626
+LOC,rodovia br-163,rodovia  BR-163,1,1,1,2396626
+LOC,rodovia estadual rj 162,rodovia estadual RJ 162,1,1,1,2396626
+LOC,s nacionais da amazônia,s Nacionais da Amazônia,1,1,1,2396626
+LOC,"s nacionais de itaituba i,","s Nacionais de Itaituba I,",1,1,1,2396626
+LOC,sala de sessões,Sala de Sessões,1,1,1,2347288
+LOC,são luiz do tapajós,São Luiz do Tapajós,1,1,1,2396626
+LOC,ta,Ta,1,1,1,2396626
+LOC,tra,Tra,1,1,1,2396626
+LOC,uar,uar,1,1,1,2396626
+LOC,área de proteção ambiental do tapajós.,Área de Proteção Ambiental do Tapajós.,1,1,1,2396626
+LOC,áreas periféricas,áreas periféricas,1,1,1,2482384
+LOC,áreas rurais,áreas  rurais,1,1,1,2279544
+LOC,úgio de vida silvestre de boa nova,úgio de Vida Silvestre de Boa Nova,1,1,1,2396626
+MATERIAL,cartazes informativos,cartazes informativos,1,1,1,2347288
+MATERIAL,material,material,1,1,1,2308179
+MATERIAL,material didático-escolar,"material
+didático-escolar",1,1,1,2308179
+MATERIAL,minerais,minerais,1,1,1,2279544
+MISC,", de fevereiro de 202",",      de fevereiro de 202",1,1,1,2347068
+MISC,0,0,1,1,1,2396626
+MISC,03 fev.,03 fev.,1,1,1,2347068
+MISC,05 de junho de 2017,05  de  junho  de  2017,1,1,1,2396626
+MISC,12 de dezembro de 2023,12 de dezembro de 2023,1,1,1,2412553
+MISC,14 de setembro de 2020,14 de setembro de 2020,1,1,1,2396626
+MISC,15,15,1,1,1,2396626
+MISC,19 ou,19 ou,1,1,1,2347068
+MISC,19 out.,19 out.,1,1,1,2347068
+MISC,2,2,1,1,1,2347068
+MISC,20 de junho de 2007,20 de junho de 2007,1,1,1,2308179
+MISC,2006,2006,1,1,1,2396626
+MISC,2011,2011,1,1,1,2396626
+MISC,2012,2012,1,1,1,2396626
+MISC,2016,2016,1,1,1,2396626
+MISC,2019,2019,1,1,1,2308179
+MISC,22,22,1,1,1,2396626
+MISC,22 de abril de 1998,22  de  abril  de  1998,1,1,1,2396626
+MISC,4,4,1,1,1,2548441
+MISC,5 de fevereiro de 2016,5 de fevereiro de 2016,1,1,1,2396626
+MISC,6 de fevereiro de 2023,6 de fevereiro de 2023,1,1,1,2347288
+MISC,de abril de 2021,de abril de 2021,1,1,1,2277798
+MISC,de outubro de 2025,de outubro de 2025,1,1,1,2482580
+MISC,dec,dec,1,1,1,2396626
+MISC,junho,junho,1,1,1,2396626
+MISC,t,t,1,1,1,2347068
+NORMA,-,-,1,1,1,2548441
+NORMA,157,157,1,1,1,2279544
+NORMA,1574,1574,1,1,1,2279544
+NORMA,2023,2023,1,1,1,2396626
+NORMA,2025,2025,1,1,1,2482384
+NORMA,30,30,1,1,1,2548441
+NORMA,4,4,1,1,1,2279544
+NORMA,97,97,1,1,1,2482384
+NORMA,a,A,1,1,1,2396626
+NORMA,advertência,advertência,1,1,1,2548441
+NORMA,ama 02001.001755/2015-,"ama
+02001.001755/2015-",1,1,1,2396626
+NORMA,art. 1º-a,art. 1º-A,1,1,1,2279544
+NORMA,art. 26 da lei nº 9.394,art. 26 da Lei nº 9.394,1,1,1,2347068
+NORMA,art. 27 da lei nº 9.394,art. 27 da Lei nº 9.394,1,1,1,2347068
+NORMA,art. 2º,Art. 2º,1,1,1,2396626
+NORMA,art. 2º da lei nº 8.072,art. 2º da Lei nº 8.072,1,1,1,2277798
+NORMA,art. 36,art. 36,1,1,1,2396626
+NORMA,"art. 3º , da lei nº 6.259","art. 3º , da Lei nº 6.259",1,1,1,2412553
+NORMA,"art. 8º, § 1º, inciso ii, da lei nº 11.494","art. 8º, §
+1º, inciso II, da Lei nº 11.494",1,1,1,2308179
+NORMA,"artigos 1º-a, 1º- b e 1º-c","artigos 1º-A, 1º- B e 1º-C",1,1,1,2279544
+NORMA,autorização ambiental,Autorização Ambiental,1,1,1,2279544
+NORMA,bem-estar animal,bem-estar animal,1,1,1,2533214
+NORMA,cd213931456800,CD213931456800,1,1,1,2279544
+NORMA,cd239077263300,CD239077263300,1,1,1,2347288
+NORMA,"cer nº 1/2006,","cer nº 1/2006,",1,1,1,2308179
+NORMA,"cer nº 1/2006, da","cer nº 1/2006,
+da",1,1,1,2308179
+NORMA,co,CO,1,1,1,2548441
+NORMA,controle de efluentes,controle de efluentes,1,1,1,2533214
+NORMA,de lei nº de 2025,DE LEI Nº   DE 2025,1,1,1,2533214
+NORMA,decreto,Decreto,1,1,1,2396626
+NORMA,decreto legislativo,Decreto  Legislativo,1,1,1,2396626
+NORMA,decreto s/nº,Decreto  s/nº,1,1,1,2396626
+NORMA,decreto sem nº,Decreto  sem  nº,1,1,1,2396626
+NORMA,di 6553,DI 6553,1,1,1,2396626
+NORMA,educação,Educação,1,1,1,2308179
+NORMA,ei n°,EI N°,1,1,1,2482580
+NORMA,ei nº,EI Nº,1,1,1,2548441
+NORMA,ei nº de 2023,EI Nº DE 2023,1,1,1,2412553
+NORMA,"grafos §2º e § 3º ao art. 3º, da lei nº 6.259","grafos  
+§2º e § 3º ao art. 3º, da Lei nº 6.259",1,1,1,2412553
+NORMA,i,I,1,1,1,2396626
+NORMA,ib,Ib,1,1,1,2396626
+NORMA,ibama nº 02001.004285/2011-34,Ibama nº 02001.004285/2011-34,1,1,1,2396626
+NORMA,ida provisória 758/2016,ida  Provisória  758/2016,1,1,1,2396626
+NORMA,ida provisória nº 558,ida Provisória nº 558,1,1,1,2396626
+NORMA,informação,Informação,1,1,1,2396626
+NORMA,l n.1352/202,L n.1352/202,1,1,1,2277798
+NORMA,l n.1574/202,L n.1574/202,1,1,1,2279544
+NORMA,l n.163/202,L n.163/202,1,1,1,2482580
+NORMA,l n.268/202,L n.268/202,1,1,1,2347068
+NORMA,l n.268/2023,L n.268/2023,1,1,1,2347068
+NORMA,l n.4126/2021,L n.4126/2021,1,1,1,2308179
+NORMA,l n.4202/,L n.4202/,1,1,1,2309232
+NORMA,l n.4202/2021,L n.4202/2021,1,1,1,2309232
+NORMA,l n.5031/,L n.5031/,1,1,1,2396626
+NORMA,legislação,legislação,1,1,1,2396626
+NORMA,lei n° 6.567,Lei n° 6.567,1,1,1,2279544
+NORMA,"lei nº 11.494, de 20 de junho de 2007","Lei nº 11.494, de 20 de junho de 2007",1,1,1,2308179
+NORMA,lei nº 6.259 /75,Lei nº 6.259 /75,1,1,1,2412553
+NORMA,licenciamento,licenciamento,1,1,1,2279544
+NORMA,licença ambiental,licença ambiental,1,1,1,2396626
+NORMA,marcos legais,marcos legais,1,1,1,2347288
+NORMA,medida provisória nº 558,Medida Provisória nº 558,1,1,1,2396626
+NORMA,mp 558,MP 558,1,1,1,2396626
+NORMA,n.,n.,1,1,1,2279544
+NORMA,n.3293/2025,n.3293/2025,1,1,1,2533214
+NORMA,normas ambientais vigentes,"normas ambientais
+vigentes",1,1,1,2533214
+NORMA,"o de lei nº ,","O DE LEI Nº ,",1,1,1,2482384
+NORMA,pará,pará,1,1,1,2412553
+NORMA,processo,Processo,1,1,1,2396626
+NORMA,protocolo mulher segura de atuação e de prevenção,"Protocolo Mulher 
+Segura  de atuação e de prevenção",1,1,1,2347288
+NORMA,protocolo mulher segura de atuação e prevenção,"Protocolo Mulher Segura  de 
+atuação e prevenção",1,1,1,2347288
+NORMA,regulamento,Regulamento,1,1,1,2482580
+NORMA,requisitos,requisitos,1,1,1,2279544
+NORMA,selo “portas fechadas para a violência sexual,"Selo  “Portas  Fechadas  para  a  Violência
+Sexual",1,1,1,2548441
+NORMA,técnica nº 157/2020/coim/cgid/dpt-funai,Técnica nº 157/2020/COIM/CGID/DPT-FUNAI,1,1,1,2396626
+NORMA,uso racional dos recursos hídricos,"uso
+racional dos recursos hídricos",1,1,1,2533214
+NORMA,"§2º ao art. 3º, da lei nº 6.259","§2º ao art. 3º, da Lei nº 6.259",1,1,1,2412553
+NORMA,"§2º e § 3º ao art. 3º, da lei nº 6.259","§2º e § 3º ao art. 3º, da Lei nº 6.259",1,1,1,2412553
+NORMA,…………………………,…………………………,1,1,1,2482580
+NORMA,…………………………………………………,…………………………………………………,1,1,1,2482580
+ORG,anuário brasileiro de segurança pública,Anuário Brasileiro de Segurança Pública,1,1,1,2548441
+ORG,bi,BI,1,1,1,2412553
+ORG,casa,Casa,1,1,1,2308179
+ORG,centro,Centro,1,1,1,2308179
+ORG,cgid,CGID,1,1,1,2396626
+ORG,clubes,clubes,1,1,1,2482384
+ORG,comunidades tradicionais,comunidades tradicionais,1,1,1,2533214
+ORG,cooperativas,cooperativas,1,1,1,2533214
+ORG,cultura,Cultura,1,1,1,2548441
+ORG,câmara de educação básica do conselho nacional de,Câmara de Educação Básica do Conselho Nacional de,1,1,1,2308179
+ORG,câmara de educação básica do conselho nacional de educação,Câmara de Educação Básica do Conselho Nacional de Educação,1,1,1,2308179
+ORG,da cultura,da Cultura,1,1,1,2548441
+ORG,da justiça,da Justiça,1,1,1,2548441
+ORG,da saúde,da  Saúde,1,1,1,2482384
+ORG,distrito federal,Distrito  Federal,1,1,1,2308179
+ORG,do esporte,do  Esporte,1,1,1,2482384
+ORG,e,E,1,1,1,2308179
+ORG,ec,EC,1,1,1,2308179
+ORG,em,em,1,1,1,2482580
+ORG,en,En,1,1,1,2482580
+ORG,escolas comunitárias rurais,Escolas  Comunitárias  Rurais,1,1,1,2308179
+ORG,escolas famílias agrícolas,Escolas Famílias Agrícolas,1,1,1,2308179
+ORG,federações,federações,1,1,1,2482384
+ORG,fundo de manutenção e desenvolvimento da educação básica e de valorização dos profissionais da educação,"Fundo  de  Manutenção  e  Desenvolvimento  da  Educação  Básica  e  de
+Valorização  dos  Profissionais  da  Educação",1,1,1,2308179
+ORG,governo federal,Governo Federal,1,1,1,2396626
+ORG,grupo de proteção integral,Grupo de Proteção Integral,1,1,1,2396626
+ORG,m,M,1,1,1,2412553
+ORG,médio,Médio,1,1,1,2482580
+ORG,nário,nário,1,1,1,2396626
+ORG,observatório nacional da criança,Observatório Nacional da Criança,1,1,1,2548441
+ORG,or,OR,1,1,1,2308179
+ORG,organização mundial da saúde,Organização Mundial da Saúde,1,1,1,2412553
+ORG,ori,ori,1,1,1,2308179
+ORG,pequenos produtores,pequenos  produtores,1,1,1,2533214
+ORG,ple,Ple,1,1,1,2396626
+ORG,programa nacional de imunizações,"Programa Nacional 
+de Imunizações",1,1,1,2412553
+ORG,r,R,1,1,1,2308179
+ORG,ra,RA,1,1,1,2309232
+ORG,ra dos,RA DOS,1,1,1,2309232
+ORG,reserva,Reserva,1,1,1,2396626
+ORG,s da justiça,s da Justiça,1,1,1,2548441
+ORG,s da saúde,s  da  Saúde,1,1,1,2482384
+ORG,s familiares de formação por alternância,"s
+Familiares de Formação por Alternância",1,1,1,2308179
+ORG,s familiares rurais,s Familiares Rurais,1,1,1,2308179
+ORG,se,SE,1,1,1,2396626
+ORG,sistema único de saúde,Sistema Único de Saúde,1,1,1,2412553
+ORG,sociedade brasileira de imunização,Sociedade  Brasileira de Imunização,1,1,1,2412553
+ORG,val,Val,1,1,1,2308179
+ORG,za,za,1,1,1,2308179
+ORG,ção dos profissionais da educação,ção  dos  Profissionais  da  Educação,1,1,1,2308179
+PER,"a, vanessa","A, Vanessa",1,1,1,2347068
+PER,adolescentes,adolescentes,1,1,1,2308179
+PER,aluno,aluno,1,1,1,2308179
+PER,alunos,alunos,1,1,1,2347068
+PER,atletas mulheres,atletas mulheres,1,1,1,2482384
+PER,carolina dieckmann”,Carolina Dieckmann”,1,1,1,2347288
+PER,deputada federal,Deputada Federal,1,1,1,2482384
+PER,e alves união/go,"E ALVES
+                                                       UNIÃO/GO",1,1,1,2482384
+PER,el,el,1,1,1,2347068
+PER,empreendedores,empreendedores,1,1,1,2533214
+PER,er,ER,1,1,1,2347068
+PER,f,F,1,1,1,2347068
+PER,henry,Henry,1,1,1,2277798
+PER,il,IL,1,1,1,2482384
+PER,ir,IR,1,1,1,2347068
+PER,jovens,jovens,1,1,1,2347068
+PER,leon,Leon,1,1,1,2396626
+PER,m mand,m Mand,1,1,1,2347068
+PER,mandel,Mandel,1,1,1,2347068
+PER,mulheres,mulheres,1,1,1,2482384
+PER,mãe do menino,"mãe do
+menino",1,1,1,2277798
+PER,na ventura novo/sp,"NA VENTURA 
+                                                       NOVO/SP",1,1,1,2482580
+PER,ne avante/mg,"ne  
+Avante/MG",1,1,1,2347288
+PER,o,o,1,1,1,2347068
+PER,op,op,1,1,1,2396626
+PER,profissionais de saúde,profissionais de saúde,1,1,1,2482384
+PER,ra,ra,1,1,1,2533214
+PER,raimundo,raimundo,1,1,1,2533214
+PER,re,RE,1,1,1,2347068
+PER,ricardo salles,Ricardo Salles,1,1,1,2482580
+PER,s,S,1,1,1,2482384
+PER,th,th,1,1,1,2396626
+PER,treinadores,treinadores,1,1,1,2482384
+PER,v,V,1,1,1,2482384
+PER,y,Y,1,1,1,2482384
+PROCESSO,art. 1º-a,Art. 1º-A,1,1,1,2279544
+PROCESSO,cd213931456800,CD213931456800,1,1,1,2279544
+PROCESSO,estudos,estudos,1,1,1,2396626
+PROCESSO,licenciamento ambiental,licenciamento ambiental,1,1,1,2396626
+PROCESSO,medida provisória,Medida Provisória,1,1,1,2396626
+PROCESSO,metas de vacinação,metas de vacinação,1,1,1,2309232
+PROCESSO,mp 758/2016,MP 758/2016,1,1,1,2396626
+PROCESSO,procedimentos,procedimentos,1,1,1,2347288
+PROCESSO,processo burocrático,processo burocrático,1,1,1,2533214
+PROCESSO,reativação,reativação,1,1,1,2412553
+PROCESSO,vacinação,vacinação,1,1,1,2309232

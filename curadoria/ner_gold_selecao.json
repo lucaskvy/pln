@@ -1,0 +1,58 @@
+{
+  "seed": 20261017,
+  "collection": "pln_legislacao_corpus",
+  "collection_points_at_selection": 1290,
+  "source": "Qdrant payloads; sem vetores ou predições de modelos",
+  "manifest_sha256": "df2c7fec8a3b50985902894bda378cf0d8af33eb802218630acb1efb7e9fff8a",
+  "pilot_export_sha256": "e9cb35b4fe005d9907989277a383a09a9aa2278674fd662e2e8f0152b00f2506",
+  "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+  "min_chars": 500,
+  "selection_rule": "2 chunks >=500 caracteres por PDF: 1 da metade inicial, 1 da metade final; preferir páginas diferentes",
+  "final_years_per_theme": [
+    "2022",
+    "2024",
+    "2025"
+  ],
+  "development_document_ids": [
+    "2308179",
+    "2347068",
+    "2482580",
+    "2309232",
+    "2412553",
+    "2482384",
+    "2279544",
+    "2396626",
+    "2533214",
+    "2277798",
+    "2347288",
+    "2548441"
+  ],
+  "final_document_ids": [
+    "2342116",
+    "2477351",
+    "2483297",
+    "2336519",
+    "2444639",
+    "2483435",
+    "2334222",
+    "2454666",
+    "2533861",
+    "2317441",
+    "2416950",
+    "2542166"
+  ],
+  "first_12_annotation_ids": [
+    "DEV-01",
+    "DEV-02",
+    "DEV-03",
+    "DEV-04",
+    "DEV-05",
+    "DEV-06",
+    "DEV-07",
+    "DEV-08",
+    "DEV-09",
+    "DEV-10",
+    "DEV-11",
+    "DEV-12"
+  ]
+}
