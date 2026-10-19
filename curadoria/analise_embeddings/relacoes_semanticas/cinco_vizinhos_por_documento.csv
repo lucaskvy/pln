@@ -1,0 +1,601 @@
+document_id,proposicao,tema_coleta,rank,vizinho_id,vizinho_proposicao,vizinho_tema_coleta,similaridade_cosseno,mesmo_tema_coleta,temas_oficiais_em_comum
+2270359,PL 476/2021,seguranca,1,2312624,PL 4454/2021,saude,0.7912818997,false,
+2270359,PL 476/2021,seguranca,2,2305759,PL 3899/2021,seguranca,0.7856072935,true,Defesa e Segurança
+2270359,PL 476/2021,seguranca,3,2334222,PL 2322/2022,meio_ambiente,0.7697684483,false,
+2270359,PL 476/2021,seguranca,4,2444639,PL 2658/2024,saude,0.7410998028,false,
+2270359,PL 476/2021,seguranca,5,2326878,PL 1574/2022,saude,0.7403398071,false,
+2277798,PL 1352/2021,seguranca,1,2293804,PL 2791/2021,seguranca,0.8694244473,true,Defesa e Segurança | Direito Penal e Processual Penal | Direitos Humanos e Minorias
+2277798,PL 1352/2021,seguranca,2,2347054,PL 256/2023,seguranca,0.8141834926,true,Defesa e Segurança | Direitos Humanos e Minorias
+2277798,PL 1352/2021,seguranca,3,2548412,PL 4047/2025,seguranca,0.7869272991,true,Defesa e Segurança | Direito Penal e Processual Penal
+2277798,PL 1352/2021,seguranca,4,2596460,PL 6400/2025,seguranca,0.7865600317,true,Defesa e Segurança | Direito Penal e Processual Penal | Direitos Humanos e Minorias
+2277798,PL 1352/2021,seguranca,5,2542166,PL 3863/2025,seguranca,0.7793016914,true,Defesa e Segurança | Direitos Humanos e Minorias
+2279544,PL 1574/2021,meio_ambiente,1,2598532,PL 6542/2025,meio_ambiente,0.8297285973,true,Meio Ambiente e Desenvolvimento Sustentável
+2279544,PL 1574/2021,meio_ambiente,2,2396626,PL 5031/2023,meio_ambiente,0.7985052619,true,Meio Ambiente e Desenvolvimento Sustentável
+2279544,PL 1574/2021,meio_ambiente,3,2399780,PL 5239/2023,meio_ambiente,0.7934293125,true,Meio Ambiente e Desenvolvimento Sustentável
+2279544,PL 1574/2021,meio_ambiente,4,2533214,PL 3293/2025,meio_ambiente,0.7808800428,true,Meio Ambiente e Desenvolvimento Sustentável
+2279544,PL 1574/2021,meio_ambiente,5,2533861,PL 3313/2025,meio_ambiente,0.7791637590,true,Meio Ambiente e Desenvolvimento Sustentável
+2279931,PL 1650/2021,saude,1,2309232,PL 4202/2021,saude,0.7996921154,true,Saúde
+2279931,PL 1650/2021,saude,2,2444639,PL 2658/2024,saude,0.7533188057,true,Saúde
+2279931,PL 1650/2021,saude,3,2449728,PL 2930/2024,saude,0.7119992392,true,Saúde
+2279931,PL 1650/2021,saude,4,2312624,PL 4454/2021,saude,0.7011236055,true,Saúde
+2279931,PL 1650/2021,saude,5,2338870,PL 2826/2022,saude,0.6957175575,true,Saúde
+2282237,PL 1761/2021,saude,1,2483435,PL 354/2025,saude,0.7482519964,true,Saúde
+2282237,PL 1761/2021,saude,2,2412400,PL 5972/2023,saude,0.7270941475,true,Saúde
+2282237,PL 1761/2021,saude,3,2313360,PL 4571/2021,saude,0.7248972047,true,Saúde
+2282237,PL 1761/2021,saude,4,2371338,PL 3245/2023,saude,0.7244804296,true,Saúde
+2282237,PL 1761/2021,saude,5,2326878,PL 1574/2022,saude,0.7134394375,true,Saúde
+2284430,PL 1927/2021,meio_ambiente,1,2312623,PL 4453/2021,meio_ambiente,0.7565225793,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2284430,PL 1927/2021,meio_ambiente,2,2443054,PL 2557/2024,meio_ambiente,0.7355424170,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2284430,PL 1927/2021,meio_ambiente,3,2294110,PL 2815/2021,meio_ambiente,0.7297185214,true,"Energia, Recursos Hídricos e Minerais | Meio Ambiente e Desenvolvimento Sustentável"
+2284430,PL 1927/2021,meio_ambiente,4,2317346,PL 465/2022,meio_ambiente,0.7236510959,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2284430,PL 1927/2021,meio_ambiente,5,2343129,PL 3008/2022,meio_ambiente,0.7148469469,true,Meio Ambiente e Desenvolvimento Sustentável
+2288619,PL 2368/2021,educacao,1,2442884,PL 2539/2024,educacao,0.8395298262,true,Educação
+2288619,PL 2368/2021,educacao,2,2482580,PL 163/2025,educacao,0.8381984154,true,Educação
+2288619,PL 2368/2021,educacao,3,2365595,PL 2813/2023,educacao,0.8310662120,true,Educação
+2288619,PL 2368/2021,educacao,4,2406521,PL 5696/2023,educacao,0.8294459909,true,Educação
+2288619,PL 2368/2021,educacao,5,2541313,PL 3810/2025,educacao,0.8162694205,true,Educação
+2288806,PL 2381/2021,meio_ambiente,1,2396626,PL 5031/2023,meio_ambiente,0.7269673701,true,Meio Ambiente e Desenvolvimento Sustentável
+2288806,PL 2381/2021,meio_ambiente,2,2531583,PL 3218/2025,meio_ambiente,0.6396398579,true,Meio Ambiente e Desenvolvimento Sustentável
+2288806,PL 2381/2021,meio_ambiente,3,2598532,PL 6542/2025,meio_ambiente,0.6387021949,true,Meio Ambiente e Desenvolvimento Sustentável
+2288806,PL 2381/2021,meio_ambiente,4,2317346,PL 465/2022,meio_ambiente,0.6338414096,true,Meio Ambiente e Desenvolvimento Sustentável
+2288806,PL 2381/2021,meio_ambiente,5,2343129,PL 3008/2022,meio_ambiente,0.6338211906,true,Meio Ambiente e Desenvolvimento Sustentável
+2293804,PL 2791/2021,seguranca,1,2277798,PL 1352/2021,seguranca,0.8694244473,true,Defesa e Segurança | Direito Penal e Processual Penal | Direitos Humanos e Minorias
+2293804,PL 2791/2021,seguranca,2,2347054,PL 256/2023,seguranca,0.8635486011,true,Defesa e Segurança | Direitos Humanos e Minorias
+2293804,PL 2791/2021,seguranca,3,2347288,PL 366/2023,seguranca,0.8461762745,true,Defesa e Segurança | Direitos Humanos e Minorias
+2293804,PL 2791/2021,seguranca,4,2596460,PL 6400/2025,seguranca,0.8417175309,true,Defesa e Segurança | Direito Penal e Processual Penal | Direitos Humanos e Minorias
+2293804,PL 2791/2021,seguranca,5,2542166,PL 3863/2025,seguranca,0.8350613457,true,Defesa e Segurança | Direitos Humanos e Minorias
+2294110,PL 2815/2021,meio_ambiente,1,2598532,PL 6542/2025,meio_ambiente,0.7768033675,true,Meio Ambiente e Desenvolvimento Sustentável
+2294110,PL 2815/2021,meio_ambiente,2,2396626,PL 5031/2023,meio_ambiente,0.7723230777,true,Meio Ambiente e Desenvolvimento Sustentável
+2294110,PL 2815/2021,meio_ambiente,3,2279544,PL 1574/2021,meio_ambiente,0.7687056482,true,"Energia, Recursos Hídricos e Minerais | Meio Ambiente e Desenvolvimento Sustentável"
+2294110,PL 2815/2021,meio_ambiente,4,2469427,PL 4386/2024,meio_ambiente,0.7507231417,true,"Energia, Recursos Hídricos e Minerais | Meio Ambiente e Desenvolvimento Sustentável"
+2294110,PL 2815/2021,meio_ambiente,5,2533214,PL 3293/2025,meio_ambiente,0.7477856076,true,Meio Ambiente e Desenvolvimento Sustentável
+2296044,PL 2949/2021,educacao,1,2345740,PL 64/2023,meio_ambiente,0.8011820301,false,Educação | Meio Ambiente e Desenvolvimento Sustentável
+2296044,PL 2949/2021,educacao,2,2523715,PL 2791/2025,meio_ambiente,0.7594479634,false,Meio Ambiente e Desenvolvimento Sustentável
+2296044,PL 2949/2021,educacao,3,2439347,PL 2269/2024,meio_ambiente,0.7480784707,false,Meio Ambiente e Desenvolvimento Sustentável
+2296044,PL 2949/2021,educacao,4,2343129,PL 3008/2022,meio_ambiente,0.7402475445,false,Meio Ambiente e Desenvolvimento Sustentável
+2296044,PL 2949/2021,educacao,5,2406521,PL 5696/2023,educacao,0.7272533791,true,Educação
+2302964,PL 3589/2021,seguranca,1,2598571,PL 6566/2025,seguranca,0.8548017832,true,Defesa e Segurança | Direito Penal e Processual Penal
+2302964,PL 3589/2021,seguranca,2,2399780,PL 5239/2023,meio_ambiente,0.7917090655,false,
+2302964,PL 3589/2021,seguranca,3,2538782,PL 3630/2025,seguranca,0.7746409294,true,Defesa e Segurança
+2302964,PL 3589/2021,seguranca,4,2533861,PL 3313/2025,meio_ambiente,0.7712265254,false,
+2302964,PL 3589/2021,seguranca,5,2347054,PL 256/2023,seguranca,0.7613019210,true,Defesa e Segurança
+2304389,PL 3767/2021,educacao,1,2347068,PL 268/2023,educacao,0.8028996629,true,Educação
+2304389,PL 3767/2021,educacao,2,2365595,PL 2813/2023,educacao,0.8020142238,true,Educação
+2304389,PL 3767/2021,educacao,3,2483297,PL 338/2025,educacao,0.7944013444,true,Educação
+2304389,PL 3767/2021,educacao,4,2288619,PL 2368/2021,educacao,0.7911267458,true,Educação
+2304389,PL 3767/2021,educacao,5,2308179,PL 4126/2021,educacao,0.7774120616,true,Educação
+2305185,PL 3843/2021,seguranca,1,2365154,PL 2792/2023,seguranca,0.8471199088,true,Defesa e Segurança | Educação | Homenagens e Datas Comemorativas
+2305185,PL 3843/2021,seguranca,2,2542166,PL 3863/2025,seguranca,0.8328968553,true,Defesa e Segurança | Educação
+2305185,PL 3843/2021,seguranca,3,2293804,PL 2791/2021,seguranca,0.8050657737,true,Defesa e Segurança
+2305185,PL 3843/2021,seguranca,4,2307474,PL 4045/2021,educacao,0.7932583046,false,Educação
+2305185,PL 3843/2021,seguranca,5,2347054,PL 256/2023,seguranca,0.7785687342,true,Defesa e Segurança
+2305759,PL 3899/2021,seguranca,1,2318458,PL 668/2022,seguranca,0.7984743033,true,Defesa e Segurança
+2305759,PL 3899/2021,seguranca,2,2317453,PL 498/2022,seguranca,0.7909352891,true,Defesa e Segurança
+2305759,PL 3899/2021,seguranca,3,2334114,PL 2310/2022,seguranca,0.7867757609,true,Defesa e Segurança
+2305759,PL 3899/2021,seguranca,4,2317441,PL 490/2022,seguranca,0.7864861004,true,"Defesa e Segurança | Viação, Transporte e Mobilidade"
+2305759,PL 3899/2021,seguranca,5,2270359,PL 476/2021,seguranca,0.7856072935,true,Defesa e Segurança
+2307474,PL 4045/2021,educacao,1,2542166,PL 3863/2025,seguranca,0.8203557582,false,Educação
+2307474,PL 4045/2021,educacao,2,2305185,PL 3843/2021,seguranca,0.7932583046,false,Educação
+2307474,PL 4045/2021,educacao,3,2347054,PL 256/2023,seguranca,0.7920220662,false,
+2307474,PL 4045/2021,educacao,4,2442884,PL 2539/2024,educacao,0.7859047301,true,Educação
+2307474,PL 4045/2021,educacao,5,2365150,PL 2791/2023,seguranca,0.7764250362,false,
+2308179,PL 4126/2021,educacao,1,2318047,PL 597/2022,educacao,0.8129477930,true,Educação
+2308179,PL 4126/2021,educacao,2,2555390,PL 4349/2025,educacao,0.8057573220,true,Educação
+2308179,PL 4126/2021,educacao,3,2442884,PL 2539/2024,educacao,0.7957948878,true,Educação
+2308179,PL 4126/2021,educacao,4,2288619,PL 2368/2021,educacao,0.7956113268,true,Educação
+2308179,PL 4126/2021,educacao,5,2365595,PL 2813/2023,educacao,0.7946248835,true,Educação
+2309232,PL 4202/2021,saude,1,2444639,PL 2658/2024,saude,0.8080735149,true,Saúde
+2309232,PL 4202/2021,saude,2,2279931,PL 1650/2021,saude,0.7996921154,true,Saúde
+2309232,PL 4202/2021,saude,3,2312624,PL 4454/2021,saude,0.7928452246,true,Saúde
+2309232,PL 4202/2021,saude,4,2449728,PL 2930/2024,saude,0.7359067481,true,Saúde
+2309232,PL 4202/2021,saude,5,2412553,PL 5980/2023,saude,0.7357120838,true,Saúde
+2309856,PL 4237/2021,educacao,1,2482580,PL 163/2025,educacao,0.7934881991,true,Educação
+2309856,PL 4237/2021,educacao,2,2288619,PL 2368/2021,educacao,0.7837875991,true,Educação
+2309856,PL 4237/2021,educacao,3,2316789,PL 433/2022,educacao,0.7804898711,true,Educação
+2309856,PL 4237/2021,educacao,4,2342116,PL 2965/2022,educacao,0.7798484128,true,Educação
+2309856,PL 4237/2021,educacao,5,2327811,PL 1638/2022,educacao,0.7731486302,true,Educação
+2310352,PL 4284/2021,saude,1,2338870,PL 2826/2022,saude,0.8247083650,true,Saúde
+2310352,PL 4284/2021,saude,2,2326878,PL 1574/2022,saude,0.7871285497,true,Saúde
+2310352,PL 4284/2021,saude,3,2370027,PL 3134/2023,saude,0.7662727316,true,Saúde
+2310352,PL 4284/2021,saude,4,2599456,PL 6853/2025,saude,0.7211685522,true,Saúde
+2310352,PL 4284/2021,saude,5,2555423,PL 4353/2025,saude,0.7164852267,true,Saúde
+2311272,PL 4347/2021,meio_ambiente,1,2399586,PL 5226/2023,meio_ambiente,0.8015353354,true,Meio Ambiente e Desenvolvimento Sustentável
+2311272,PL 4347/2021,meio_ambiente,2,2533861,PL 3313/2025,meio_ambiente,0.7928990539,true,Estrutura Fundiária | Meio Ambiente e Desenvolvimento Sustentável
+2311272,PL 4347/2021,meio_ambiente,3,2396626,PL 5031/2023,meio_ambiente,0.7769406278,true,Meio Ambiente e Desenvolvimento Sustentável
+2311272,PL 4347/2021,meio_ambiente,4,2598532,PL 6542/2025,meio_ambiente,0.7660365279,true,Meio Ambiente e Desenvolvimento Sustentável
+2311272,PL 4347/2021,meio_ambiente,5,2531583,PL 3218/2025,meio_ambiente,0.7658866794,true,Meio Ambiente e Desenvolvimento Sustentável
+2312623,PL 4453/2021,meio_ambiente,1,2317346,PL 465/2022,meio_ambiente,0.8222228750,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2312623,PL 4453/2021,meio_ambiente,2,2533861,PL 3313/2025,meio_ambiente,0.8073733740,true,Meio Ambiente e Desenvolvimento Sustentável
+2312623,PL 4453/2021,meio_ambiente,3,2339036,PL 2838/2022,meio_ambiente,0.8017387520,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2312623,PL 4453/2021,meio_ambiente,4,2396626,PL 5031/2023,meio_ambiente,0.7946673355,true,Meio Ambiente e Desenvolvimento Sustentável
+2312623,PL 4453/2021,meio_ambiente,5,2555423,PL 4353/2025,saude,0.7865219231,false,Finanças Públicas e Orçamento
+2312624,PL 4454/2021,saude,1,2309232,PL 4202/2021,saude,0.7928452246,true,Saúde
+2312624,PL 4454/2021,saude,2,2270359,PL 476/2021,seguranca,0.7912818997,false,
+2312624,PL 4454/2021,saude,3,2444639,PL 2658/2024,saude,0.7724320649,true,Saúde
+2312624,PL 4454/2021,saude,4,2548441,PL 4053/2025,seguranca,0.7657871550,false,
+2312624,PL 4454/2021,saude,5,2326878,PL 1574/2022,saude,0.7525119300,true,Saúde
+2313360,PL 4571/2021,saude,1,2370027,PL 3134/2023,saude,0.8393177918,true,Saúde
+2313360,PL 4571/2021,saude,2,2477208,PL 4772/2024,saude,0.8143268682,true,Saúde
+2313360,PL 4571/2021,saude,3,2338870,PL 2826/2022,saude,0.8050782519,true,Saúde
+2313360,PL 4571/2021,saude,4,2326878,PL 1574/2022,saude,0.7801631020,true,Saúde
+2313360,PL 4571/2021,saude,5,2345177,PL 3063/2022,saude,0.7738572244,true,Saúde
+2314763,PL 299/2022,meio_ambiente,1,2476512,PL 4715/2024,meio_ambiente,0.8693236222,true,Meio Ambiente e Desenvolvimento Sustentável
+2314763,PL 299/2022,meio_ambiente,2,2443054,PL 2557/2024,meio_ambiente,0.8130930314,true,Meio Ambiente e Desenvolvimento Sustentável
+2314763,PL 299/2022,meio_ambiente,3,2466129,PL 4189/2024,meio_ambiente,0.7704119459,true,Meio Ambiente e Desenvolvimento Sustentável
+2314763,PL 299/2022,meio_ambiente,4,2548441,PL 4053/2025,seguranca,0.7683969267,false,Defesa e Segurança
+2314763,PL 299/2022,meio_ambiente,5,2439347,PL 2269/2024,meio_ambiente,0.7603548495,true,Meio Ambiente e Desenvolvimento Sustentável
+2316731,PL 428/2022,seguranca,1,2347054,PL 256/2023,seguranca,0.7934682725,true,Defesa e Segurança
+2316731,PL 428/2022,seguranca,2,2599456,PL 6853/2025,saude,0.7792778443,false,
+2316731,PL 428/2022,seguranca,3,2416950,PL 58/2024,seguranca,0.7758072032,true,Defesa e Segurança
+2316731,PL 428/2022,seguranca,4,2370027,PL 3134/2023,saude,0.7683087299,false,
+2316731,PL 428/2022,seguranca,5,2302964,PL 3589/2021,seguranca,0.7611738145,true,Defesa e Segurança
+2316789,PL 433/2022,educacao,1,2309856,PL 4237/2021,educacao,0.7804898711,true,Educação
+2316789,PL 433/2022,educacao,2,2288619,PL 2368/2021,educacao,0.7787292065,true,Direitos Humanos e Minorias | Educação
+2316789,PL 433/2022,educacao,3,2482580,PL 163/2025,educacao,0.7621316837,true,Educação
+2316789,PL 433/2022,educacao,4,2304389,PL 3767/2021,educacao,0.7604686850,true,Educação
+2316789,PL 433/2022,educacao,5,2413307,PL 6026/2023,educacao,0.7588009237,true,Educação
+2317346,PL 465/2022,meio_ambiente,1,2339036,PL 2838/2022,meio_ambiente,0.8400501775,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2317346,PL 465/2022,meio_ambiente,2,2443054,PL 2557/2024,meio_ambiente,0.8398964320,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2317346,PL 465/2022,meio_ambiente,3,2312623,PL 4453/2021,meio_ambiente,0.8222228750,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2317346,PL 465/2022,meio_ambiente,4,2341572,PL 2941/2022,meio_ambiente,0.8010578642,true,Meio Ambiente e Desenvolvimento Sustentável
+2317346,PL 465/2022,meio_ambiente,5,2531583,PL 3218/2025,meio_ambiente,0.8004019915,true,Meio Ambiente e Desenvolvimento Sustentável
+2317441,PL 490/2022,seguranca,1,2318458,PL 668/2022,seguranca,0.7995863848,true,Defesa e Segurança
+2317441,PL 490/2022,seguranca,2,2538782,PL 3630/2025,seguranca,0.7939518404,true,Defesa e Segurança
+2317441,PL 490/2022,seguranca,3,2305759,PL 3899/2021,seguranca,0.7864861004,true,"Defesa e Segurança | Viação, Transporte e Mobilidade"
+2317441,PL 490/2022,seguranca,4,2416950,PL 58/2024,seguranca,0.7706617701,true,Defesa e Segurança
+2317441,PL 490/2022,seguranca,5,2317453,PL 498/2022,seguranca,0.7654451037,true,Defesa e Segurança
+2317453,PL 498/2022,seguranca,1,2305759,PL 3899/2021,seguranca,0.7909352891,true,Defesa e Segurança
+2317453,PL 498/2022,seguranca,2,2416950,PL 58/2024,seguranca,0.7828373981,true,Defesa e Segurança
+2317453,PL 498/2022,seguranca,3,2538782,PL 3630/2025,seguranca,0.7767100947,true,Defesa e Segurança
+2317453,PL 498/2022,seguranca,4,2317441,PL 490/2022,seguranca,0.7654451037,true,Defesa e Segurança
+2317453,PL 498/2022,seguranca,5,2347054,PL 256/2023,seguranca,0.7457556175,true,Defesa e Segurança
+2318047,PL 597/2022,educacao,1,2288619,PL 2368/2021,educacao,0.8137236145,true,Educação
+2318047,PL 597/2022,educacao,2,2308179,PL 4126/2021,educacao,0.8129477930,true,Educação
+2318047,PL 597/2022,educacao,3,2442884,PL 2539/2024,educacao,0.8049017847,true,Educação
+2318047,PL 597/2022,educacao,4,2545792,PL 3998/2025,saude,0.7918724250,false,Educação
+2318047,PL 597/2022,educacao,5,2327811,PL 1638/2022,educacao,0.7879606031,true,Educação | Finanças Públicas e Orçamento
+2318458,PL 668/2022,seguranca,1,2416950,PL 58/2024,seguranca,0.7998671974,true,Defesa e Segurança
+2318458,PL 668/2022,seguranca,2,2317441,PL 490/2022,seguranca,0.7995863848,true,Defesa e Segurança
+2318458,PL 668/2022,seguranca,3,2305759,PL 3899/2021,seguranca,0.7984743033,true,Defesa e Segurança
+2318458,PL 668/2022,seguranca,4,2399780,PL 5239/2023,meio_ambiente,0.7886162485,false,
+2318458,PL 668/2022,seguranca,5,2533861,PL 3313/2025,meio_ambiente,0.7817940845,false,
+2318973,PL 764/2022,educacao,1,2482580,PL 163/2025,educacao,0.7742126899,true,Educação
+2318973,PL 764/2022,educacao,2,2347054,PL 256/2023,seguranca,0.7667186990,false,
+2318973,PL 764/2022,educacao,3,2316789,PL 433/2022,educacao,0.7538817524,true,Educação
+2318973,PL 764/2022,educacao,4,2312623,PL 4453/2021,meio_ambiente,0.7443251378,false,
+2318973,PL 764/2022,educacao,5,2288619,PL 2368/2021,educacao,0.7409542042,true,Educação
+2319417,PL 867/2022,seguranca,1,2417288,PL 155/2024,saude,0.7448120639,false,Saúde
+2319417,PL 867/2022,seguranca,2,2471756,PL 4514/2024,educacao,0.7276849893,false,Defesa e Segurança
+2319417,PL 867/2022,seguranca,3,2365154,PL 2792/2023,seguranca,0.7135367590,true,Defesa e Segurança | Homenagens e Datas Comemorativas
+2319417,PL 867/2022,seguranca,4,2548441,PL 4053/2025,seguranca,0.7134788272,true,Defesa e Segurança
+2319417,PL 867/2022,seguranca,5,2314763,PL 299/2022,meio_ambiente,0.7124256734,false,Defesa e Segurança | Saúde
+2326878,PL 1574/2022,saude,1,2338870,PL 2826/2022,saude,0.8928250767,true,Saúde
+2326878,PL 1574/2022,saude,2,2370027,PL 3134/2023,saude,0.8412926233,true,Saúde
+2326878,PL 1574/2022,saude,3,2599456,PL 6853/2025,saude,0.7893842013,true,Saúde
+2326878,PL 1574/2022,saude,4,2310352,PL 4284/2021,saude,0.7871285497,true,Saúde
+2326878,PL 1574/2022,saude,5,2555423,PL 4353/2025,saude,0.7807882824,true,Saúde
+2327811,PL 1638/2022,educacao,1,2555390,PL 4349/2025,educacao,0.8411984703,true,Educação
+2327811,PL 1638/2022,educacao,2,2482580,PL 163/2025,educacao,0.7928192409,true,Educação | Finanças Públicas e Orçamento
+2327811,PL 1638/2022,educacao,3,2318047,PL 597/2022,educacao,0.7879606031,true,Educação | Finanças Públicas e Orçamento
+2327811,PL 1638/2022,educacao,4,2288619,PL 2368/2021,educacao,0.7840654668,true,Educação
+2327811,PL 1638/2022,educacao,5,2309856,PL 4237/2021,educacao,0.7731486302,true,Educação
+2334114,PL 2310/2022,seguranca,1,2416950,PL 58/2024,seguranca,0.8456878538,true,Defesa e Segurança
+2334114,PL 2310/2022,seguranca,2,2475830,PL 4689/2024,seguranca,0.8182433330,true,Defesa e Segurança
+2334114,PL 2310/2022,seguranca,3,2305759,PL 3899/2021,seguranca,0.7867757609,true,Defesa e Segurança
+2334114,PL 2310/2022,seguranca,4,2538782,PL 3630/2025,seguranca,0.7763699577,true,Defesa e Segurança
+2334114,PL 2310/2022,seguranca,5,2318458,PL 668/2022,seguranca,0.7752540147,true,Defesa e Segurança
+2334222,PL 2322/2022,meio_ambiente,1,2439347,PL 2269/2024,meio_ambiente,0.7963228455,true,Meio Ambiente e Desenvolvimento Sustentável
+2334222,PL 2322/2022,meio_ambiente,2,2523715,PL 2791/2025,meio_ambiente,0.7897027282,true,Meio Ambiente e Desenvolvimento Sustentável
+2334222,PL 2322/2022,meio_ambiente,3,2345740,PL 64/2023,meio_ambiente,0.7807568760,true,Meio Ambiente e Desenvolvimento Sustentável
+2334222,PL 2322/2022,meio_ambiente,4,2270359,PL 476/2021,seguranca,0.7697684483,false,
+2334222,PL 2322/2022,meio_ambiente,5,2343129,PL 3008/2022,meio_ambiente,0.7607446635,true,Meio Ambiente e Desenvolvimento Sustentável
+2336507,PL 2713/2022,educacao,1,2308179,PL 4126/2021,educacao,0.7582244768,true,Educação
+2336507,PL 2713/2022,educacao,2,2482580,PL 163/2025,educacao,0.7477301479,true,Educação
+2336507,PL 2713/2022,educacao,3,2413307,PL 6026/2023,educacao,0.7454663523,true,Educação
+2336507,PL 2713/2022,educacao,4,2442884,PL 2539/2024,educacao,0.7435912775,true,Educação
+2336507,PL 2713/2022,educacao,5,2440740,PL 2385/2024,educacao,0.7421090318,true,Educação
+2336519,PL 2715/2022,saude,1,2482615,PL 180/2025,saude,0.7669076500,true,Direitos Humanos e Minorias | Saúde
+2336519,PL 2715/2022,saude,2,2341786,PL 2952/2022,saude,0.7391775241,true,Direitos Humanos e Minorias | Saúde
+2336519,PL 2715/2022,saude,3,2370027,PL 3134/2023,saude,0.7321542455,true,Saúde
+2336519,PL 2715/2022,saude,4,2313360,PL 4571/2021,saude,0.7286276898,true,Saúde
+2336519,PL 2715/2022,saude,5,2345177,PL 3063/2022,saude,0.7211425806,true,Direitos Humanos e Minorias | Saúde
+2338870,PL 2826/2022,saude,1,2326878,PL 1574/2022,saude,0.8928250767,true,Saúde
+2338870,PL 2826/2022,saude,2,2370027,PL 3134/2023,saude,0.8846087349,true,Saúde
+2338870,PL 2826/2022,saude,3,2599456,PL 6853/2025,saude,0.8436341057,true,Saúde
+2338870,PL 2826/2022,saude,4,2310352,PL 4284/2021,saude,0.8247083650,true,Saúde
+2338870,PL 2826/2022,saude,5,2313360,PL 4571/2021,saude,0.8050782519,true,Saúde
+2339036,PL 2838/2022,meio_ambiente,1,2317346,PL 465/2022,meio_ambiente,0.8400501775,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2339036,PL 2838/2022,meio_ambiente,2,2531583,PL 3218/2025,meio_ambiente,0.8277323625,true,Meio Ambiente e Desenvolvimento Sustentável
+2339036,PL 2838/2022,meio_ambiente,3,2343129,PL 3008/2022,meio_ambiente,0.8117383758,true,Meio Ambiente e Desenvolvimento Sustentável
+2339036,PL 2838/2022,meio_ambiente,4,2312623,PL 4453/2021,meio_ambiente,0.8017387520,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2339036,PL 2838/2022,meio_ambiente,5,2439347,PL 2269/2024,meio_ambiente,0.7967827110,true,Meio Ambiente e Desenvolvimento Sustentável
+2341115,PL 2927/2022,saude,1,2370027,PL 3134/2023,saude,0.7774885314,true,Saúde
+2341115,PL 2927/2022,saude,2,2419474,PL 587/2024,saude,0.7725830147,true,Saúde
+2341115,PL 2927/2022,saude,3,2440740,PL 2385/2024,educacao,0.7643345038,false,
+2341115,PL 2927/2022,saude,4,2367101,PL 2924/2023,meio_ambiente,0.7616347362,false,"Viação, Transporte e Mobilidade"
+2341115,PL 2927/2022,saude,5,2312623,PL 4453/2021,meio_ambiente,0.7614193312,false,
+2341572,PL 2941/2022,meio_ambiente,1,2439347,PL 2269/2024,meio_ambiente,0.8642053532,true,Meio Ambiente e Desenvolvimento Sustentável
+2341572,PL 2941/2022,meio_ambiente,2,2345740,PL 64/2023,meio_ambiente,0.8279796554,true,Meio Ambiente e Desenvolvimento Sustentável
+2341572,PL 2941/2022,meio_ambiente,3,2343129,PL 3008/2022,meio_ambiente,0.8073982909,true,Meio Ambiente e Desenvolvimento Sustentável
+2341572,PL 2941/2022,meio_ambiente,4,2598532,PL 6542/2025,meio_ambiente,0.8022023392,true,Meio Ambiente e Desenvolvimento Sustentável
+2341572,PL 2941/2022,meio_ambiente,5,2317346,PL 465/2022,meio_ambiente,0.8010578642,true,Meio Ambiente e Desenvolvimento Sustentável
+2341786,PL 2952/2022,saude,1,2345177,PL 3063/2022,saude,0.8437338061,true,Direitos Humanos e Minorias | Saúde
+2341786,PL 2952/2022,saude,2,2555423,PL 4353/2025,saude,0.8309398233,true,Saúde
+2341786,PL 2952/2022,saude,3,2477208,PL 4772/2024,saude,0.7961963937,true,Saúde
+2341786,PL 2952/2022,saude,4,2370027,PL 3134/2023,saude,0.7708274868,true,Saúde
+2341786,PL 2952/2022,saude,5,2449728,PL 2930/2024,saude,0.7702918480,true,Saúde
+2342116,PL 2965/2022,educacao,1,2482580,PL 163/2025,educacao,0.7914689543,true,Educação
+2342116,PL 2965/2022,educacao,2,2309856,PL 4237/2021,educacao,0.7798484128,true,Educação
+2342116,PL 2965/2022,educacao,3,2318047,PL 597/2022,educacao,0.7723789547,true,Educação
+2342116,PL 2965/2022,educacao,4,2555390,PL 4349/2025,educacao,0.7659044512,true,Educação
+2342116,PL 2965/2022,educacao,5,2413307,PL 6026/2023,educacao,0.7645215200,true,Educação
+2343129,PL 3008/2022,meio_ambiente,1,2531583,PL 3218/2025,meio_ambiente,0.8621218315,true,Meio Ambiente e Desenvolvimento Sustentável
+2343129,PL 3008/2022,meio_ambiente,2,2345740,PL 64/2023,meio_ambiente,0.8469320187,true,Meio Ambiente e Desenvolvimento Sustentável
+2343129,PL 3008/2022,meio_ambiente,3,2439347,PL 2269/2024,meio_ambiente,0.8361688401,true,Meio Ambiente e Desenvolvimento Sustentável
+2343129,PL 3008/2022,meio_ambiente,4,2533861,PL 3313/2025,meio_ambiente,0.8330417385,true,Meio Ambiente e Desenvolvimento Sustentável
+2343129,PL 3008/2022,meio_ambiente,5,2399780,PL 5239/2023,meio_ambiente,0.8170439848,true,Meio Ambiente e Desenvolvimento Sustentável
+2345177,PL 3063/2022,saude,1,2341786,PL 2952/2022,saude,0.8437338061,true,Direitos Humanos e Minorias | Saúde
+2345177,PL 3063/2022,saude,2,2313360,PL 4571/2021,saude,0.7738572244,true,Saúde
+2345177,PL 3063/2022,saude,3,2370027,PL 3134/2023,saude,0.7651189152,true,Saúde
+2345177,PL 3063/2022,saude,4,2326878,PL 1574/2022,saude,0.7591029435,true,Saúde
+2345177,PL 3063/2022,saude,5,2555423,PL 4353/2025,saude,0.7587536157,true,Saúde
+2345740,PL 64/2023,meio_ambiente,1,2439347,PL 2269/2024,meio_ambiente,0.8490730352,true,Meio Ambiente e Desenvolvimento Sustentável
+2345740,PL 64/2023,meio_ambiente,2,2343129,PL 3008/2022,meio_ambiente,0.8469320187,true,Meio Ambiente e Desenvolvimento Sustentável
+2345740,PL 64/2023,meio_ambiente,3,2341572,PL 2941/2022,meio_ambiente,0.8279796554,true,Meio Ambiente e Desenvolvimento Sustentável
+2345740,PL 64/2023,meio_ambiente,4,2413307,PL 6026/2023,educacao,0.8052085783,false,Educação
+2345740,PL 64/2023,meio_ambiente,5,2296044,PL 2949/2021,educacao,0.8011820301,false,Educação | Meio Ambiente e Desenvolvimento Sustentável
+2347054,PL 256/2023,seguranca,1,2548441,PL 4053/2025,seguranca,0.8893446181,true,Defesa e Segurança | Direitos Humanos e Minorias
+2347054,PL 256/2023,seguranca,2,2293804,PL 2791/2021,seguranca,0.8635486011,true,Defesa e Segurança | Direitos Humanos e Minorias
+2347054,PL 256/2023,seguranca,3,2347288,PL 366/2023,seguranca,0.8482475971,true,Defesa e Segurança | Direitos Humanos e Minorias
+2347054,PL 256/2023,seguranca,4,2538782,PL 3630/2025,seguranca,0.8314797172,true,Defesa e Segurança
+2347054,PL 256/2023,seguranca,5,2542166,PL 3863/2025,seguranca,0.8314697963,true,Defesa e Segurança | Direitos Humanos e Minorias
+2347068,PL 268/2023,educacao,1,2541313,PL 3810/2025,educacao,0.8570262365,true,Educação
+2347068,PL 268/2023,educacao,2,2304389,PL 3767/2021,educacao,0.8028996629,true,Educação
+2347068,PL 268/2023,educacao,3,2482580,PL 163/2025,educacao,0.7868520940,true,Educação
+2347068,PL 268/2023,educacao,4,2308179,PL 4126/2021,educacao,0.7732903713,true,Educação
+2347068,PL 268/2023,educacao,5,2342116,PL 2965/2022,educacao,0.7627713045,true,Educação
+2347288,PL 366/2023,seguranca,1,2596460,PL 6400/2025,seguranca,0.8499973548,true,Defesa e Segurança | Direitos Humanos e Minorias
+2347288,PL 366/2023,seguranca,2,2347054,PL 256/2023,seguranca,0.8482475971,true,Defesa e Segurança | Direitos Humanos e Minorias
+2347288,PL 366/2023,seguranca,3,2293804,PL 2791/2021,seguranca,0.8461762745,true,Defesa e Segurança | Direitos Humanos e Minorias
+2347288,PL 366/2023,seguranca,4,2364859,PL 2782/2023,seguranca,0.8219588496,true,Defesa e Segurança | Direitos Humanos e Minorias
+2347288,PL 366/2023,seguranca,5,2548441,PL 4053/2025,seguranca,0.8213333657,true,Defesa e Segurança | Direitos Humanos e Minorias
+2364859,PL 2782/2023,seguranca,1,2347288,PL 366/2023,seguranca,0.8219588496,true,Defesa e Segurança | Direitos Humanos e Minorias
+2364859,PL 2782/2023,seguranca,2,2347054,PL 256/2023,seguranca,0.7919082518,true,Defesa e Segurança | Direitos Humanos e Minorias
+2364859,PL 2782/2023,seguranca,3,2548441,PL 4053/2025,seguranca,0.7815691715,true,Defesa e Segurança | Direitos Humanos e Minorias
+2364859,PL 2782/2023,seguranca,4,2293804,PL 2791/2021,seguranca,0.7812284551,true,Defesa e Segurança | Direitos Humanos e Minorias
+2364859,PL 2782/2023,seguranca,5,2542166,PL 3863/2025,seguranca,0.7800408755,true,Defesa e Segurança | Direitos Humanos e Minorias
+2365150,PL 2791/2023,seguranca,1,2347054,PL 256/2023,seguranca,0.8306891915,true,Defesa e Segurança | Direitos Humanos e Minorias
+2365150,PL 2791/2023,seguranca,2,2548441,PL 4053/2025,seguranca,0.8103114410,true,Defesa e Segurança | Direitos Humanos e Minorias
+2365150,PL 2791/2023,seguranca,3,2441318,PL 2427/2024,seguranca,0.8010940928,true,"Ciência, Tecnologia e Inovação | Comunicações | Defesa e Segurança | Direitos Humanos e Minorias"
+2365150,PL 2791/2023,seguranca,4,2542166,PL 3863/2025,seguranca,0.8009160900,true,Defesa e Segurança | Direitos Humanos e Minorias
+2365150,PL 2791/2023,seguranca,5,2365154,PL 2792/2023,seguranca,0.8005466323,true,Defesa e Segurança
+2365154,PL 2792/2023,seguranca,1,2542166,PL 3863/2025,seguranca,0.8942349298,true,Defesa e Segurança | Educação
+2365154,PL 2792/2023,seguranca,2,2305185,PL 3843/2021,seguranca,0.8471199088,true,Defesa e Segurança | Educação | Homenagens e Datas Comemorativas
+2365154,PL 2792/2023,seguranca,3,2410514,PL 5910/2023,seguranca,0.8325855901,true,Defesa e Segurança
+2365154,PL 2792/2023,seguranca,4,2347054,PL 256/2023,seguranca,0.8128166958,true,Defesa e Segurança
+2365154,PL 2792/2023,seguranca,5,2365150,PL 2791/2023,seguranca,0.8005466323,true,Defesa e Segurança
+2365595,PL 2813/2023,educacao,1,2288619,PL 2368/2021,educacao,0.8310662120,true,Educação
+2365595,PL 2813/2023,educacao,2,2304389,PL 3767/2021,educacao,0.8020142238,true,Educação
+2365595,PL 2813/2023,educacao,3,2308179,PL 4126/2021,educacao,0.7946248835,true,Educação
+2365595,PL 2813/2023,educacao,4,2482580,PL 163/2025,educacao,0.7771208487,true,Educação
+2365595,PL 2813/2023,educacao,5,2545792,PL 3998/2025,saude,0.7712395905,false,Educação
+2366562,PL 2878/2023,educacao,1,2482580,PL 163/2025,educacao,0.7832374950,true,Educação | Finanças Públicas e Orçamento
+2366562,PL 2878/2023,educacao,2,2312623,PL 4453/2021,meio_ambiente,0.7594257811,false,Finanças Públicas e Orçamento
+2366562,PL 2878/2023,educacao,3,2308179,PL 4126/2021,educacao,0.7571094274,true,Educação
+2366562,PL 2878/2023,educacao,4,2472872,PL 4574/2024,educacao,0.7489342507,true,Educação
+2366562,PL 2878/2023,educacao,5,2442884,PL 2539/2024,educacao,0.7466412587,true,Educação
+2367101,PL 2924/2023,meio_ambiente,1,2339036,PL 2838/2022,meio_ambiente,0.7746287821,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2367101,PL 2924/2023,meio_ambiente,2,2312623,PL 4453/2021,meio_ambiente,0.7727365305,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2367101,PL 2924/2023,meio_ambiente,3,2341115,PL 2927/2022,saude,0.7616347362,false,"Viação, Transporte e Mobilidade"
+2367101,PL 2924/2023,meio_ambiente,4,2343129,PL 3008/2022,meio_ambiente,0.7570567695,true,Meio Ambiente e Desenvolvimento Sustentável
+2367101,PL 2924/2023,meio_ambiente,5,2396626,PL 5031/2023,meio_ambiente,0.7548260445,true,Meio Ambiente e Desenvolvimento Sustentável
+2370027,PL 3134/2023,saude,1,2338870,PL 2826/2022,saude,0.8846087349,true,Saúde
+2370027,PL 3134/2023,saude,2,2599456,PL 6853/2025,saude,0.8501625065,true,Saúde
+2370027,PL 3134/2023,saude,3,2326878,PL 1574/2022,saude,0.8412926233,true,Saúde
+2370027,PL 3134/2023,saude,4,2313360,PL 4571/2021,saude,0.8393177918,true,Saúde
+2370027,PL 3134/2023,saude,5,2477208,PL 4772/2024,saude,0.8343070045,true,Saúde
+2371338,PL 3245/2023,saude,1,2555423,PL 4353/2025,saude,0.7770807506,true,"Finanças Públicas e Orçamento | Indústria, Comércio e Serviços | Saúde"
+2371338,PL 3245/2023,saude,2,2341786,PL 2952/2022,saude,0.7447967797,true,Saúde
+2371338,PL 3245/2023,saude,3,2483435,PL 354/2025,saude,0.7435496661,true,Saúde
+2371338,PL 3245/2023,saude,4,2312623,PL 4453/2021,meio_ambiente,0.7383565174,false,Finanças Públicas e Orçamento
+2371338,PL 3245/2023,saude,5,2338870,PL 2826/2022,saude,0.7313018695,true,Saúde
+2374559,PL 3642/2023,saude,1,2419474,PL 587/2024,saude,0.6786744596,true,Direitos Humanos e Minorias | Saúde
+2374559,PL 3642/2023,saude,2,2483435,PL 354/2025,saude,0.6696434381,true,Saúde
+2374559,PL 3642/2023,saude,3,2545792,PL 3998/2025,saude,0.6680308582,true,Direitos Humanos e Minorias | Saúde
+2374559,PL 3642/2023,saude,4,2341115,PL 2927/2022,saude,0.6676507214,true,Saúde
+2374559,PL 3642/2023,saude,5,2417288,PL 155/2024,saude,0.6597101806,true,Saúde
+2396626,PL 5031/2023,meio_ambiente,1,2598532,PL 6542/2025,meio_ambiente,0.8726017077,true,Meio Ambiente e Desenvolvimento Sustentável
+2396626,PL 5031/2023,meio_ambiente,2,2533861,PL 3313/2025,meio_ambiente,0.8340481059,true,Meio Ambiente e Desenvolvimento Sustentável
+2396626,PL 5031/2023,meio_ambiente,3,2531583,PL 3218/2025,meio_ambiente,0.8144061844,true,Meio Ambiente e Desenvolvimento Sustentável
+2396626,PL 5031/2023,meio_ambiente,4,2343129,PL 3008/2022,meio_ambiente,0.8081846564,true,Meio Ambiente e Desenvolvimento Sustentável
+2396626,PL 5031/2023,meio_ambiente,5,2469427,PL 4386/2024,meio_ambiente,0.8049795264,true,Meio Ambiente e Desenvolvimento Sustentável
+2399586,PL 5226/2023,meio_ambiente,1,2533861,PL 3313/2025,meio_ambiente,0.8075256853,true,Meio Ambiente e Desenvolvimento Sustentável
+2399586,PL 5226/2023,meio_ambiente,2,2311272,PL 4347/2021,meio_ambiente,0.8015353354,true,Meio Ambiente e Desenvolvimento Sustentável
+2399586,PL 5226/2023,meio_ambiente,3,2598532,PL 6542/2025,meio_ambiente,0.8002959277,true,Cidades e Desenvolvimento Urbano | Meio Ambiente e Desenvolvimento Sustentável
+2399586,PL 5226/2023,meio_ambiente,4,2523715,PL 2791/2025,meio_ambiente,0.7828271038,true,Cidades e Desenvolvimento Urbano | Meio Ambiente e Desenvolvimento Sustentável
+2399586,PL 5226/2023,meio_ambiente,5,2343129,PL 3008/2022,meio_ambiente,0.7665819505,true,Meio Ambiente e Desenvolvimento Sustentável
+2399780,PL 5239/2023,meio_ambiente,1,2533861,PL 3313/2025,meio_ambiente,0.8899321720,true,Estrutura Fundiária | Meio Ambiente e Desenvolvimento Sustentável
+2399780,PL 5239/2023,meio_ambiente,2,2439347,PL 2269/2024,meio_ambiente,0.8452294019,true,Meio Ambiente e Desenvolvimento Sustentável
+2399780,PL 5239/2023,meio_ambiente,3,2343129,PL 3008/2022,meio_ambiente,0.8170439848,true,Meio Ambiente e Desenvolvimento Sustentável
+2399780,PL 5239/2023,meio_ambiente,4,2598532,PL 6542/2025,meio_ambiente,0.8134836797,true,Meio Ambiente e Desenvolvimento Sustentável
+2399780,PL 5239/2023,meio_ambiente,5,2466129,PL 4189/2024,meio_ambiente,0.8031161644,true,Meio Ambiente e Desenvolvimento Sustentável
+2406477,PL 5690/2023,saude,1,2483435,PL 354/2025,saude,0.7053941528,true,Saúde
+2406477,PL 5690/2023,saude,2,2336519,PL 2715/2022,saude,0.6861731282,true,Direitos Humanos e Minorias | Saúde
+2406477,PL 5690/2023,saude,3,2412400,PL 5972/2023,saude,0.6729516168,true,Saúde
+2406477,PL 5690/2023,saude,4,2477208,PL 4772/2024,saude,0.6710864996,true,Saúde
+2406477,PL 5690/2023,saude,5,2341115,PL 2927/2022,saude,0.6681522667,true,Saúde
+2406521,PL 5696/2023,educacao,1,2288619,PL 2368/2021,educacao,0.8294459909,true,Educação
+2406521,PL 5696/2023,educacao,2,2555390,PL 4349/2025,educacao,0.7932833430,true,Educação
+2406521,PL 5696/2023,educacao,3,2345740,PL 64/2023,meio_ambiente,0.7884854399,false,Educação
+2406521,PL 5696/2023,educacao,4,2442884,PL 2539/2024,educacao,0.7882395862,true,Educação
+2406521,PL 5696/2023,educacao,5,2472872,PL 4574/2024,educacao,0.7872733436,true,"Educação | Energia, Recursos Hídricos e Minerais"
+2408689,PL 5809/2023,meio_ambiente,1,2439347,PL 2269/2024,meio_ambiente,0.7964116272,true,Meio Ambiente e Desenvolvimento Sustentável
+2408689,PL 5809/2023,meio_ambiente,2,2399780,PL 5239/2023,meio_ambiente,0.7729935818,true,Meio Ambiente e Desenvolvimento Sustentável
+2408689,PL 5809/2023,meio_ambiente,3,2466129,PL 4189/2024,meio_ambiente,0.7678977740,true,Direito Penal e Processual Penal | Meio Ambiente e Desenvolvimento Sustentável
+2408689,PL 5809/2023,meio_ambiente,4,2533861,PL 3313/2025,meio_ambiente,0.7651901117,true,Meio Ambiente e Desenvolvimento Sustentável
+2408689,PL 5809/2023,meio_ambiente,5,2396626,PL 5031/2023,meio_ambiente,0.7344824562,true,Meio Ambiente e Desenvolvimento Sustentável
+2410514,PL 5910/2023,seguranca,1,2365154,PL 2792/2023,seguranca,0.8325855901,true,Defesa e Segurança
+2410514,PL 5910/2023,seguranca,2,2542166,PL 3863/2025,seguranca,0.8079187445,true,Defesa e Segurança | Direitos Humanos e Minorias
+2410514,PL 5910/2023,seguranca,3,2293804,PL 2791/2021,seguranca,0.7662545740,true,Defesa e Segurança | Direito Penal e Processual Penal | Direitos Humanos e Minorias
+2410514,PL 5910/2023,seguranca,4,2277798,PL 1352/2021,seguranca,0.7577972253,true,Defesa e Segurança | Direito Penal e Processual Penal | Direitos Humanos e Minorias
+2410514,PL 5910/2023,seguranca,5,2305185,PL 3843/2021,seguranca,0.7446606108,true,Defesa e Segurança
+2412400,PL 5972/2023,saude,1,2370027,PL 3134/2023,saude,0.7873859518,true,Saúde
+2412400,PL 5972/2023,saude,2,2477208,PL 4772/2024,saude,0.7620002227,true,Saúde
+2412400,PL 5972/2023,saude,3,2338870,PL 2826/2022,saude,0.7548050823,true,Saúde
+2412400,PL 5972/2023,saude,4,2313360,PL 4571/2021,saude,0.7482476500,true,Saúde
+2412400,PL 5972/2023,saude,5,2483435,PL 354/2025,saude,0.7434662545,true,Saúde
+2412553,PL 5980/2023,saude,1,2309232,PL 4202/2021,saude,0.7357120838,true,Saúde
+2412553,PL 5980/2023,saude,2,2444639,PL 2658/2024,saude,0.7342063459,true,Saúde
+2412553,PL 5980/2023,saude,3,2279931,PL 1650/2021,saude,0.6904818079,true,Saúde
+2412553,PL 5980/2023,saude,4,2449728,PL 2930/2024,saude,0.6875678506,true,Saúde
+2412553,PL 5980/2023,saude,5,2364859,PL 2782/2023,seguranca,0.6861190677,false,Saúde
+2413307,PL 6026/2023,educacao,1,2345740,PL 64/2023,meio_ambiente,0.8052085783,false,Educação
+2413307,PL 6026/2023,educacao,2,2482580,PL 163/2025,educacao,0.8030954821,true,Educação
+2413307,PL 6026/2023,educacao,3,2288619,PL 2368/2021,educacao,0.7851379506,true,Educação
+2413307,PL 6026/2023,educacao,4,2440740,PL 2385/2024,educacao,0.7807144941,true,Educação
+2413307,PL 6026/2023,educacao,5,2541313,PL 3810/2025,educacao,0.7801290110,true,Educação
+2414484,PL 6070/2023,educacao,1,2477351,PL 4780/2024,educacao,0.8411135286,true,Direitos Humanos e Minorias | Educação
+2414484,PL 6070/2023,educacao,2,2440740,PL 2385/2024,educacao,0.8304637835,true,Direitos Humanos e Minorias | Educação
+2414484,PL 6070/2023,educacao,3,2482511,PL 142/2025,educacao,0.8281564387,true,Direitos Humanos e Minorias | Educação
+2414484,PL 6070/2023,educacao,4,2545792,PL 3998/2025,saude,0.7738947711,false,Direitos Humanos e Minorias | Educação
+2414484,PL 6070/2023,educacao,5,2413307,PL 6026/2023,educacao,0.7719478889,true,Educação
+2416950,PL 58/2024,seguranca,1,2334114,PL 2310/2022,seguranca,0.8456878538,true,Defesa e Segurança
+2416950,PL 58/2024,seguranca,2,2538782,PL 3630/2025,seguranca,0.8120974048,true,Defesa e Segurança
+2416950,PL 58/2024,seguranca,3,2318458,PL 668/2022,seguranca,0.7998671974,true,Defesa e Segurança
+2416950,PL 58/2024,seguranca,4,2475830,PL 4689/2024,seguranca,0.7885384173,true,Defesa e Segurança
+2416950,PL 58/2024,seguranca,5,2317453,PL 498/2022,seguranca,0.7828373981,true,Defesa e Segurança
+2417288,PL 155/2024,saude,1,2477208,PL 4772/2024,saude,0.7483491342,true,Saúde
+2417288,PL 155/2024,saude,2,2319417,PL 867/2022,seguranca,0.7448120639,false,Saúde
+2417288,PL 155/2024,saude,3,2545792,PL 3998/2025,saude,0.7142858041,true,Educação | Saúde
+2417288,PL 155/2024,saude,4,2371338,PL 3245/2023,saude,0.7083191085,true,Saúde
+2417288,PL 155/2024,saude,5,2341786,PL 2952/2022,saude,0.7057536263,true,Saúde
+2417638,PL 212/2024,seguranca,1,2293804,PL 2791/2021,seguranca,0.8051957926,true,Defesa e Segurança | Direito Penal e Processual Penal
+2417638,PL 212/2024,seguranca,2,2475830,PL 4689/2024,seguranca,0.7708685751,true,Defesa e Segurança | Direito Penal e Processual Penal
+2417638,PL 212/2024,seguranca,3,2277798,PL 1352/2021,seguranca,0.7635052854,true,Defesa e Segurança | Direito Penal e Processual Penal
+2417638,PL 212/2024,seguranca,4,2470951,PL 4485/2024,seguranca,0.7611783732,true,Defesa e Segurança | Direito Penal e Processual Penal
+2417638,PL 212/2024,seguranca,5,2347054,PL 256/2023,seguranca,0.7611019259,true,Defesa e Segurança
+2418062,PL 313/2024,saude,1,2545792,PL 3998/2025,saude,0.7805254425,true,Direitos Humanos e Minorias | Saúde
+2418062,PL 313/2024,saude,2,2326878,PL 1574/2022,saude,0.7670240581,true,Saúde
+2418062,PL 313/2024,saude,3,2370027,PL 3134/2023,saude,0.7628007338,true,Saúde
+2418062,PL 313/2024,saude,4,2338870,PL 2826/2022,saude,0.7563682931,true,Saúde
+2418062,PL 313/2024,saude,5,2313360,PL 4571/2021,saude,0.7452394387,true,Saúde
+2419474,PL 587/2024,saude,1,2440740,PL 2385/2024,educacao,0.8217533842,false,Direitos Humanos e Minorias | Trabalho e Emprego
+2419474,PL 587/2024,saude,2,2477351,PL 4780/2024,educacao,0.7871948495,false,Direitos Humanos e Minorias
+2419474,PL 587/2024,saude,3,2482511,PL 142/2025,educacao,0.7867736247,false,Direitos Humanos e Minorias
+2419474,PL 587/2024,saude,4,2341115,PL 2927/2022,saude,0.7725830147,true,Saúde
+2419474,PL 587/2024,saude,5,2545792,PL 3998/2025,saude,0.7675113893,true,Direitos Humanos e Minorias | Saúde
+2439347,PL 2269/2024,meio_ambiente,1,2341572,PL 2941/2022,meio_ambiente,0.8642053532,true,Meio Ambiente e Desenvolvimento Sustentável
+2439347,PL 2269/2024,meio_ambiente,2,2598532,PL 6542/2025,meio_ambiente,0.8564272325,true,Meio Ambiente e Desenvolvimento Sustentável
+2439347,PL 2269/2024,meio_ambiente,3,2345740,PL 64/2023,meio_ambiente,0.8490730352,true,Meio Ambiente e Desenvolvimento Sustentável
+2439347,PL 2269/2024,meio_ambiente,4,2399780,PL 5239/2023,meio_ambiente,0.8452294019,true,Meio Ambiente e Desenvolvimento Sustentável
+2439347,PL 2269/2024,meio_ambiente,5,2533861,PL 3313/2025,meio_ambiente,0.8386704213,true,Meio Ambiente e Desenvolvimento Sustentável
+2440740,PL 2385/2024,educacao,1,2477351,PL 4780/2024,educacao,0.9061007861,true,Direitos Humanos e Minorias | Educação
+2440740,PL 2385/2024,educacao,2,2482511,PL 142/2025,educacao,0.8991427608,true,Direitos Humanos e Minorias | Educação
+2440740,PL 2385/2024,educacao,3,2414484,PL 6070/2023,educacao,0.8304637835,true,Direitos Humanos e Minorias | Educação
+2440740,PL 2385/2024,educacao,4,2545792,PL 3998/2025,saude,0.8282680786,false,Direitos Humanos e Minorias | Educação
+2440740,PL 2385/2024,educacao,5,2419474,PL 587/2024,saude,0.8217533842,false,Direitos Humanos e Minorias | Trabalho e Emprego
+2441318,PL 2427/2024,seguranca,1,2548441,PL 4053/2025,seguranca,0.8188835861,true,Defesa e Segurança | Direitos Humanos e Minorias
+2441318,PL 2427/2024,seguranca,2,2293804,PL 2791/2021,seguranca,0.8134213319,true,Defesa e Segurança | Direitos Humanos e Minorias
+2441318,PL 2427/2024,seguranca,3,2347054,PL 256/2023,seguranca,0.8101824071,true,Defesa e Segurança | Direitos Humanos e Minorias
+2441318,PL 2427/2024,seguranca,4,2365150,PL 2791/2023,seguranca,0.8010940928,true,"Ciência, Tecnologia e Inovação | Comunicações | Defesa e Segurança | Direitos Humanos e Minorias"
+2441318,PL 2427/2024,seguranca,5,2542166,PL 3863/2025,seguranca,0.7946085782,true,Defesa e Segurança | Direitos Humanos e Minorias
+2442884,PL 2539/2024,educacao,1,2288619,PL 2368/2021,educacao,0.8395298262,true,Educação
+2442884,PL 2539/2024,educacao,2,2541313,PL 3810/2025,educacao,0.8066686614,true,Educação
+2442884,PL 2539/2024,educacao,3,2482580,PL 163/2025,educacao,0.8050294627,true,Educação
+2442884,PL 2539/2024,educacao,4,2318047,PL 597/2022,educacao,0.8049017847,true,Educação
+2442884,PL 2539/2024,educacao,5,2472872,PL 4574/2024,educacao,0.8038135839,true,Educação
+2443054,PL 2557/2024,meio_ambiente,1,2476512,PL 4715/2024,meio_ambiente,0.8592486853,true,Meio Ambiente e Desenvolvimento Sustentável
+2443054,PL 2557/2024,meio_ambiente,2,2317346,PL 465/2022,meio_ambiente,0.8398964320,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2443054,PL 2557/2024,meio_ambiente,3,2314763,PL 299/2022,meio_ambiente,0.8130930314,true,Meio Ambiente e Desenvolvimento Sustentável
+2443054,PL 2557/2024,meio_ambiente,4,2312623,PL 4453/2021,meio_ambiente,0.7725775602,true,Finanças Públicas e Orçamento | Meio Ambiente e Desenvolvimento Sustentável
+2443054,PL 2557/2024,meio_ambiente,5,2396626,PL 5031/2023,meio_ambiente,0.7473856127,true,Meio Ambiente e Desenvolvimento Sustentável
+2444639,PL 2658/2024,saude,1,2309232,PL 4202/2021,saude,0.8080735149,true,Saúde
+2444639,PL 2658/2024,saude,2,2312624,PL 4454/2021,saude,0.7724320649,true,Saúde
+2444639,PL 2658/2024,saude,3,2347054,PL 256/2023,seguranca,0.7705651945,false,
+2444639,PL 2658/2024,saude,4,2326878,PL 1574/2022,saude,0.7644045034,true,Saúde
+2444639,PL 2658/2024,saude,5,2279931,PL 1650/2021,saude,0.7533188057,true,Saúde
+2449728,PL 2930/2024,saude,1,2477208,PL 4772/2024,saude,0.7731806373,true,Saúde
+2449728,PL 2930/2024,saude,2,2341786,PL 2952/2022,saude,0.7702918480,true,Saúde
+2449728,PL 2930/2024,saude,3,2555423,PL 4353/2025,saude,0.7643504117,true,Saúde
+2449728,PL 2930/2024,saude,4,2309232,PL 4202/2021,saude,0.7359067481,true,Saúde
+2449728,PL 2930/2024,saude,5,2371338,PL 3245/2023,saude,0.7193606716,true,Saúde
+2454666,PL 3284/2024,meio_ambiente,1,2343129,PL 3008/2022,meio_ambiente,0.7978145666,true,Meio Ambiente e Desenvolvimento Sustentável
+2454666,PL 3284/2024,meio_ambiente,2,2396626,PL 5031/2023,meio_ambiente,0.7802365646,true,Meio Ambiente e Desenvolvimento Sustentável
+2454666,PL 3284/2024,meio_ambiente,3,2531583,PL 3218/2025,meio_ambiente,0.7772222065,true,"Agricultura, Pecuária, Pesca e Extrativismo | Meio Ambiente e Desenvolvimento Sustentável"
+2454666,PL 3284/2024,meio_ambiente,4,2533861,PL 3313/2025,meio_ambiente,0.7584171888,true,Meio Ambiente e Desenvolvimento Sustentável
+2454666,PL 3284/2024,meio_ambiente,5,2311272,PL 4347/2021,meio_ambiente,0.7558659625,true,Meio Ambiente e Desenvolvimento Sustentável
+2465101,PL 4112/2024,seguranca,1,2548412,PL 4047/2025,seguranca,0.8490975471,true,Defesa e Segurança | Direito Penal e Processual Penal
+2465101,PL 4112/2024,seguranca,2,2470951,PL 4485/2024,seguranca,0.8109788673,true,Defesa e Segurança | Direito Penal e Processual Penal
+2465101,PL 4112/2024,seguranca,3,2475830,PL 4689/2024,seguranca,0.7800641971,true,Defesa e Segurança | Direito Penal e Processual Penal
+2465101,PL 4112/2024,seguranca,4,2277798,PL 1352/2021,seguranca,0.7699867125,true,Defesa e Segurança | Direito Penal e Processual Penal
+2465101,PL 4112/2024,seguranca,5,2538782,PL 3630/2025,seguranca,0.7401781122,true,Defesa e Segurança
+2466129,PL 4189/2024,meio_ambiente,1,2439347,PL 2269/2024,meio_ambiente,0.8124246109,true,Meio Ambiente e Desenvolvimento Sustentável
+2466129,PL 4189/2024,meio_ambiente,2,2399780,PL 5239/2023,meio_ambiente,0.8031161644,true,Meio Ambiente e Desenvolvimento Sustentável
+2466129,PL 4189/2024,meio_ambiente,3,2533861,PL 3313/2025,meio_ambiente,0.7925843052,true,Meio Ambiente e Desenvolvimento Sustentável
+2466129,PL 4189/2024,meio_ambiente,4,2347054,PL 256/2023,seguranca,0.7833663139,false,
+2466129,PL 4189/2024,meio_ambiente,5,2314763,PL 299/2022,meio_ambiente,0.7704119459,true,Meio Ambiente e Desenvolvimento Sustentável
+2469427,PL 4386/2024,meio_ambiente,1,2598532,PL 6542/2025,meio_ambiente,0.8172796701,true,Meio Ambiente e Desenvolvimento Sustentável
+2469427,PL 4386/2024,meio_ambiente,2,2396626,PL 5031/2023,meio_ambiente,0.8049795264,true,Meio Ambiente e Desenvolvimento Sustentável
+2469427,PL 4386/2024,meio_ambiente,3,2533861,PL 3313/2025,meio_ambiente,0.7988751100,true,Administração Pública | Meio Ambiente e Desenvolvimento Sustentável
+2469427,PL 4386/2024,meio_ambiente,4,2279544,PL 1574/2021,meio_ambiente,0.7666196031,true,"Energia, Recursos Hídricos e Minerais | Meio Ambiente e Desenvolvimento Sustentável"
+2469427,PL 4386/2024,meio_ambiente,5,2312623,PL 4453/2021,meio_ambiente,0.7538243601,true,Meio Ambiente e Desenvolvimento Sustentável
+2470951,PL 4485/2024,seguranca,1,2465101,PL 4112/2024,seguranca,0.8109788673,true,Defesa e Segurança | Direito Penal e Processual Penal
+2470951,PL 4485/2024,seguranca,2,2475830,PL 4689/2024,seguranca,0.8084415644,true,Defesa e Segurança | Direito Penal e Processual Penal
+2470951,PL 4485/2024,seguranca,3,2548412,PL 4047/2025,seguranca,0.8058316677,true,Defesa e Segurança | Direito Penal e Processual Penal
+2470951,PL 4485/2024,seguranca,4,2347054,PL 256/2023,seguranca,0.7653469169,true,Defesa e Segurança
+2470951,PL 4485/2024,seguranca,5,2417638,PL 212/2024,seguranca,0.7611783732,true,Defesa e Segurança | Direito Penal e Processual Penal
+2471756,PL 4514/2024,educacao,1,2545792,PL 3998/2025,saude,0.7982930288,false,Direitos Humanos e Minorias | Educação
+2471756,PL 4514/2024,educacao,2,2542166,PL 3863/2025,seguranca,0.7976457007,false,Defesa e Segurança | Direitos Humanos e Minorias | Educação
+2471756,PL 4514/2024,educacao,3,2548441,PL 4053/2025,seguranca,0.7917502395,false,Defesa e Segurança | Direitos Humanos e Minorias
+2471756,PL 4514/2024,educacao,4,2440740,PL 2385/2024,educacao,0.7786852855,true,Direitos Humanos e Minorias | Educação
+2471756,PL 4514/2024,educacao,5,2288619,PL 2368/2021,educacao,0.7734175285,true,Direitos Humanos e Minorias | Educação
+2472872,PL 4574/2024,educacao,1,2442884,PL 2539/2024,educacao,0.8038135839,true,Educação
+2472872,PL 4574/2024,educacao,2,2406521,PL 5696/2023,educacao,0.7872733436,true,"Educação | Energia, Recursos Hídricos e Minerais"
+2472872,PL 4574/2024,educacao,3,2308179,PL 4126/2021,educacao,0.7703301304,true,Educação
+2472872,PL 4574/2024,educacao,4,2288619,PL 2368/2021,educacao,0.7633104130,true,Educação
+2472872,PL 4574/2024,educacao,5,2545792,PL 3998/2025,saude,0.7563627071,false,Educação
+2473051,PL 4580/2024,educacao,1,2482580,PL 163/2025,educacao,0.7630429702,true,Educação
+2473051,PL 4580/2024,educacao,2,2316789,PL 433/2022,educacao,0.7568699256,true,Educação
+2473051,PL 4580/2024,educacao,3,2413307,PL 6026/2023,educacao,0.7522633909,true,Educação | Esporte e Lazer
+2473051,PL 4580/2024,educacao,4,2304389,PL 3767/2021,educacao,0.7478678352,true,Educação
+2473051,PL 4580/2024,educacao,5,2288619,PL 2368/2021,educacao,0.7463370074,true,Educação
+2475830,PL 4689/2024,seguranca,1,2334114,PL 2310/2022,seguranca,0.8182433330,true,Defesa e Segurança
+2475830,PL 4689/2024,seguranca,2,2470951,PL 4485/2024,seguranca,0.8084415644,true,Defesa e Segurança | Direito Penal e Processual Penal
+2475830,PL 4689/2024,seguranca,3,2548412,PL 4047/2025,seguranca,0.7930798341,true,Defesa e Segurança | Direito Penal e Processual Penal
+2475830,PL 4689/2024,seguranca,4,2416950,PL 58/2024,seguranca,0.7885384173,true,Defesa e Segurança
+2475830,PL 4689/2024,seguranca,5,2538782,PL 3630/2025,seguranca,0.7852549560,true,Defesa e Segurança
+2476512,PL 4715/2024,meio_ambiente,1,2314763,PL 299/2022,meio_ambiente,0.8693236222,true,Meio Ambiente e Desenvolvimento Sustentável
+2476512,PL 4715/2024,meio_ambiente,2,2443054,PL 2557/2024,meio_ambiente,0.8592486853,true,Meio Ambiente e Desenvolvimento Sustentável
+2476512,PL 4715/2024,meio_ambiente,3,2317346,PL 465/2022,meio_ambiente,0.7867329741,true,Meio Ambiente e Desenvolvimento Sustentável
+2476512,PL 4715/2024,meio_ambiente,4,2339036,PL 2838/2022,meio_ambiente,0.7673628038,true,Meio Ambiente e Desenvolvimento Sustentável
+2476512,PL 4715/2024,meio_ambiente,5,2439347,PL 2269/2024,meio_ambiente,0.7643073008,true,Meio Ambiente e Desenvolvimento Sustentável
+2477208,PL 4772/2024,saude,1,2370027,PL 3134/2023,saude,0.8343070045,true,Saúde
+2477208,PL 4772/2024,saude,2,2313360,PL 4571/2021,saude,0.8143268682,true,Saúde
+2477208,PL 4772/2024,saude,3,2341786,PL 2952/2022,saude,0.7961963937,true,Saúde
+2477208,PL 4772/2024,saude,4,2449728,PL 2930/2024,saude,0.7731806373,true,Saúde
+2477208,PL 4772/2024,saude,5,2599456,PL 6853/2025,saude,0.7723544550,true,Saúde
+2477351,PL 4780/2024,educacao,1,2482511,PL 142/2025,educacao,0.9188488197,true,Direitos Humanos e Minorias | Educação
+2477351,PL 4780/2024,educacao,2,2440740,PL 2385/2024,educacao,0.9061007861,true,Direitos Humanos e Minorias | Educação
+2477351,PL 4780/2024,educacao,3,2414484,PL 6070/2023,educacao,0.8411135286,true,Direitos Humanos e Minorias | Educação
+2477351,PL 4780/2024,educacao,4,2545792,PL 3998/2025,saude,0.7992078386,false,Direitos Humanos e Minorias | Educação
+2477351,PL 4780/2024,educacao,5,2288619,PL 2368/2021,educacao,0.7913478739,true,Direitos Humanos e Minorias | Educação
+2482384,PL 97/2025,saude,1,2473051,PL 4580/2024,educacao,0.7328147938,false,Esporte e Lazer
+2482384,PL 97/2025,saude,2,2417288,PL 155/2024,saude,0.6917617202,true,Saúde | Trabalho e Emprego
+2482384,PL 97/2025,saude,3,2371338,PL 3245/2023,saude,0.6868023341,true,Saúde
+2482384,PL 97/2025,saude,4,2341786,PL 2952/2022,saude,0.6858252234,true,Direitos Humanos e Minorias | Saúde
+2482384,PL 97/2025,saude,5,2347054,PL 256/2023,seguranca,0.6665312936,false,Direitos Humanos e Minorias
+2482511,PL 142/2025,educacao,1,2477351,PL 4780/2024,educacao,0.9188488197,true,Direitos Humanos e Minorias | Educação
+2482511,PL 142/2025,educacao,2,2440740,PL 2385/2024,educacao,0.8991427608,true,Direitos Humanos e Minorias | Educação
+2482511,PL 142/2025,educacao,3,2414484,PL 6070/2023,educacao,0.8281564387,true,Direitos Humanos e Minorias | Educação
+2482511,PL 142/2025,educacao,4,2545792,PL 3998/2025,saude,0.8162331568,false,Direitos Humanos e Minorias | Educação
+2482511,PL 142/2025,educacao,5,2419474,PL 587/2024,saude,0.7867736247,false,Direitos Humanos e Minorias
+2482580,PL 163/2025,educacao,1,2288619,PL 2368/2021,educacao,0.8381984154,true,Educação
+2482580,PL 163/2025,educacao,2,2541313,PL 3810/2025,educacao,0.8063884137,true,Educação
+2482580,PL 163/2025,educacao,3,2442884,PL 2539/2024,educacao,0.8050294627,true,Educação
+2482580,PL 163/2025,educacao,4,2413307,PL 6026/2023,educacao,0.8030954821,true,Educação
+2482580,PL 163/2025,educacao,5,2555390,PL 4349/2025,educacao,0.7947774451,true,Educação
+2482615,PL 180/2025,saude,1,2347054,PL 256/2023,seguranca,0.7767080830,false,Direitos Humanos e Minorias
+2482615,PL 180/2025,saude,2,2336519,PL 2715/2022,saude,0.7669076500,true,Direitos Humanos e Minorias | Saúde
+2482615,PL 180/2025,saude,3,2326878,PL 1574/2022,saude,0.7661885426,true,Saúde
+2482615,PL 180/2025,saude,4,2293804,PL 2791/2021,seguranca,0.7628377579,false,Direitos Humanos e Minorias
+2482615,PL 180/2025,saude,5,2441318,PL 2427/2024,seguranca,0.7495358819,false,Direitos Humanos e Minorias
+2482959,PL 275/2025,meio_ambiente,1,2308179,PL 4126/2021,educacao,0.7869023162,false,Educação
+2482959,PL 275/2025,meio_ambiente,2,2531583,PL 3218/2025,meio_ambiente,0.7844135029,true,Meio Ambiente e Desenvolvimento Sustentável
+2482959,PL 275/2025,meio_ambiente,3,2413307,PL 6026/2023,educacao,0.7712960662,false,Educação
+2482959,PL 275/2025,meio_ambiente,4,2555390,PL 4349/2025,educacao,0.7617479635,false,Educação | Saúde
+2482959,PL 275/2025,meio_ambiente,5,2345740,PL 64/2023,meio_ambiente,0.7559328457,true,Educação | Meio Ambiente e Desenvolvimento Sustentável
+2483297,PL 338/2025,educacao,1,2304389,PL 3767/2021,educacao,0.7944013444,true,Educação
+2483297,PL 338/2025,educacao,2,2365154,PL 2792/2023,seguranca,0.7840461744,false,Educação
+2483297,PL 338/2025,educacao,3,2413307,PL 6026/2023,educacao,0.7794129704,true,Educação
+2483297,PL 338/2025,educacao,4,2482580,PL 163/2025,educacao,0.7779362192,true,Educação
+2483297,PL 338/2025,educacao,5,2345740,PL 64/2023,meio_ambiente,0.7750823390,false,Educação
+2483435,PL 354/2025,saude,1,2282237,PL 1761/2021,saude,0.7482519964,true,Saúde
+2483435,PL 354/2025,saude,2,2371338,PL 3245/2023,saude,0.7435496661,true,Saúde
+2483435,PL 354/2025,saude,3,2412400,PL 5972/2023,saude,0.7434662545,true,Saúde
+2483435,PL 354/2025,saude,4,2341786,PL 2952/2022,saude,0.7350076313,true,Saúde
+2483435,PL 354/2025,saude,5,2555423,PL 4353/2025,saude,0.7327998505,true,Saúde
+2523715,PL 2791/2025,meio_ambiente,1,2439347,PL 2269/2024,meio_ambiente,0.8142234890,true,Meio Ambiente e Desenvolvimento Sustentável
+2523715,PL 2791/2025,meio_ambiente,2,2598532,PL 6542/2025,meio_ambiente,0.8083551174,true,Cidades e Desenvolvimento Urbano | Meio Ambiente e Desenvolvimento Sustentável
+2523715,PL 2791/2025,meio_ambiente,3,2343129,PL 3008/2022,meio_ambiente,0.8005164508,true,Meio Ambiente e Desenvolvimento Sustentável
+2523715,PL 2791/2025,meio_ambiente,4,2396626,PL 5031/2023,meio_ambiente,0.7954674177,true,Meio Ambiente e Desenvolvimento Sustentável
+2523715,PL 2791/2025,meio_ambiente,5,2531583,PL 3218/2025,meio_ambiente,0.7928223850,true,Meio Ambiente e Desenvolvimento Sustentável
+2531583,PL 3218/2025,meio_ambiente,1,2343129,PL 3008/2022,meio_ambiente,0.8621218315,true,Meio Ambiente e Desenvolvimento Sustentável
+2531583,PL 3218/2025,meio_ambiente,2,2339036,PL 2838/2022,meio_ambiente,0.8277323625,true,Meio Ambiente e Desenvolvimento Sustentável
+2531583,PL 3218/2025,meio_ambiente,3,2396626,PL 5031/2023,meio_ambiente,0.8144061844,true,Meio Ambiente e Desenvolvimento Sustentável
+2531583,PL 3218/2025,meio_ambiente,4,2533214,PL 3293/2025,meio_ambiente,0.8044109625,true,"Agricultura, Pecuária, Pesca e Extrativismo | Meio Ambiente e Desenvolvimento Sustentável"
+2531583,PL 3218/2025,meio_ambiente,5,2317346,PL 465/2022,meio_ambiente,0.8004019915,true,Meio Ambiente e Desenvolvimento Sustentável
+2533214,PL 3293/2025,meio_ambiente,1,2343129,PL 3008/2022,meio_ambiente,0.8120611688,true,Meio Ambiente e Desenvolvimento Sustentável
+2533214,PL 3293/2025,meio_ambiente,2,2531583,PL 3218/2025,meio_ambiente,0.8044109625,true,"Agricultura, Pecuária, Pesca e Extrativismo | Meio Ambiente e Desenvolvimento Sustentável"
+2533214,PL 3293/2025,meio_ambiente,3,2598532,PL 6542/2025,meio_ambiente,0.8027324709,true,Meio Ambiente e Desenvolvimento Sustentável
+2533214,PL 3293/2025,meio_ambiente,4,2396626,PL 5031/2023,meio_ambiente,0.7850297911,true,Meio Ambiente e Desenvolvimento Sustentável
+2533214,PL 3293/2025,meio_ambiente,5,2279544,PL 1574/2021,meio_ambiente,0.7808800428,true,Meio Ambiente e Desenvolvimento Sustentável
+2533861,PL 3313/2025,meio_ambiente,1,2399780,PL 5239/2023,meio_ambiente,0.8899321720,true,Estrutura Fundiária | Meio Ambiente e Desenvolvimento Sustentável
+2533861,PL 3313/2025,meio_ambiente,2,2598532,PL 6542/2025,meio_ambiente,0.8601130009,true,Meio Ambiente e Desenvolvimento Sustentável
+2533861,PL 3313/2025,meio_ambiente,3,2439347,PL 2269/2024,meio_ambiente,0.8386704213,true,Meio Ambiente e Desenvolvimento Sustentável
+2533861,PL 3313/2025,meio_ambiente,4,2396626,PL 5031/2023,meio_ambiente,0.8340481059,true,Meio Ambiente e Desenvolvimento Sustentável
+2533861,PL 3313/2025,meio_ambiente,5,2343129,PL 3008/2022,meio_ambiente,0.8330417385,true,Meio Ambiente e Desenvolvimento Sustentável
+2538782,PL 3630/2025,seguranca,1,2347054,PL 256/2023,seguranca,0.8314797172,true,Defesa e Segurança
+2538782,PL 3630/2025,seguranca,2,2548441,PL 4053/2025,seguranca,0.8176168906,true,Defesa e Segurança
+2538782,PL 3630/2025,seguranca,3,2416950,PL 58/2024,seguranca,0.8120974048,true,Defesa e Segurança
+2538782,PL 3630/2025,seguranca,4,2317441,PL 490/2022,seguranca,0.7939518404,true,Defesa e Segurança
+2538782,PL 3630/2025,seguranca,5,2475830,PL 4689/2024,seguranca,0.7852549560,true,Defesa e Segurança
+2541313,PL 3810/2025,educacao,1,2347068,PL 268/2023,educacao,0.8570262365,true,Educação
+2541313,PL 3810/2025,educacao,2,2288619,PL 2368/2021,educacao,0.8162694205,true,Educação
+2541313,PL 3810/2025,educacao,3,2442884,PL 2539/2024,educacao,0.8066686614,true,Educação
+2541313,PL 3810/2025,educacao,4,2482580,PL 163/2025,educacao,0.8063884137,true,Educação
+2541313,PL 3810/2025,educacao,5,2555390,PL 4349/2025,educacao,0.7923362203,true,Educação
+2542166,PL 3863/2025,seguranca,1,2365154,PL 2792/2023,seguranca,0.8942349298,true,Defesa e Segurança | Educação
+2542166,PL 3863/2025,seguranca,2,2293804,PL 2791/2021,seguranca,0.8350613457,true,Defesa e Segurança | Direitos Humanos e Minorias
+2542166,PL 3863/2025,seguranca,3,2305185,PL 3843/2021,seguranca,0.8328968553,true,Defesa e Segurança | Educação
+2542166,PL 3863/2025,seguranca,4,2347054,PL 256/2023,seguranca,0.8314697963,true,Defesa e Segurança | Direitos Humanos e Minorias
+2542166,PL 3863/2025,seguranca,5,2548441,PL 4053/2025,seguranca,0.8228147065,true,Defesa e Segurança | Direitos Humanos e Minorias
+2545792,PL 3998/2025,saude,1,2440740,PL 2385/2024,educacao,0.8282680786,false,Direitos Humanos e Minorias | Educação
+2545792,PL 3998/2025,saude,2,2482511,PL 142/2025,educacao,0.8162331568,false,Direitos Humanos e Minorias | Educação
+2545792,PL 3998/2025,saude,3,2288619,PL 2368/2021,educacao,0.8108855613,false,Direitos Humanos e Minorias | Educação
+2545792,PL 3998/2025,saude,4,2477351,PL 4780/2024,educacao,0.7992078386,false,Direitos Humanos e Minorias | Educação
+2545792,PL 3998/2025,saude,5,2471756,PL 4514/2024,educacao,0.7982930288,false,Direitos Humanos e Minorias | Educação
+2545869,PL 4007/2025,educacao,1,2541313,PL 3810/2025,educacao,0.7840634362,true,Economia | Educação
+2545869,PL 4007/2025,educacao,2,2288619,PL 2368/2021,educacao,0.7807169376,true,Educação
+2545869,PL 4007/2025,educacao,3,2482580,PL 163/2025,educacao,0.7764537686,true,Educação
+2545869,PL 4007/2025,educacao,4,2312623,PL 4453/2021,meio_ambiente,0.7731924509,false,
+2545869,PL 4007/2025,educacao,5,2555390,PL 4349/2025,educacao,0.7694670291,true,Educação
+2548412,PL 4047/2025,seguranca,1,2465101,PL 4112/2024,seguranca,0.8490975471,true,Defesa e Segurança | Direito Penal e Processual Penal
+2548412,PL 4047/2025,seguranca,2,2470951,PL 4485/2024,seguranca,0.8058316677,true,Defesa e Segurança | Direito Penal e Processual Penal
+2548412,PL 4047/2025,seguranca,3,2475830,PL 4689/2024,seguranca,0.7930798341,true,Defesa e Segurança | Direito Penal e Processual Penal
+2548412,PL 4047/2025,seguranca,4,2277798,PL 1352/2021,seguranca,0.7869272991,true,Defesa e Segurança | Direito Penal e Processual Penal
+2548412,PL 4047/2025,seguranca,5,2596460,PL 6400/2025,seguranca,0.7690369047,true,Defesa e Segurança | Direito Penal e Processual Penal
+2548441,PL 4053/2025,seguranca,1,2347054,PL 256/2023,seguranca,0.8893446181,true,Defesa e Segurança | Direitos Humanos e Minorias
+2548441,PL 4053/2025,seguranca,2,2542166,PL 3863/2025,seguranca,0.8228147065,true,Defesa e Segurança | Direitos Humanos e Minorias
+2548441,PL 4053/2025,seguranca,3,2293804,PL 2791/2021,seguranca,0.8220450895,true,Defesa e Segurança | Direitos Humanos e Minorias
+2548441,PL 4053/2025,seguranca,4,2347288,PL 366/2023,seguranca,0.8213333657,true,Defesa e Segurança | Direitos Humanos e Minorias
+2548441,PL 4053/2025,seguranca,5,2441318,PL 2427/2024,seguranca,0.8188835861,true,Defesa e Segurança | Direitos Humanos e Minorias
+2555390,PL 4349/2025,educacao,1,2327811,PL 1638/2022,educacao,0.8411984703,true,Educação
+2555390,PL 4349/2025,educacao,2,2288619,PL 2368/2021,educacao,0.8063701007,true,Educação
+2555390,PL 4349/2025,educacao,3,2308179,PL 4126/2021,educacao,0.8057573220,true,Educação
+2555390,PL 4349/2025,educacao,4,2442884,PL 2539/2024,educacao,0.7986171129,true,Educação
+2555390,PL 4349/2025,educacao,5,2482580,PL 163/2025,educacao,0.7947774451,true,Educação
+2555423,PL 4353/2025,saude,1,2341786,PL 2952/2022,saude,0.8309398233,true,Saúde
+2555423,PL 4353/2025,saude,2,2338870,PL 2826/2022,saude,0.7951289601,true,Saúde
+2555423,PL 4353/2025,saude,3,2370027,PL 3134/2023,saude,0.7871452134,true,Saúde
+2555423,PL 4353/2025,saude,4,2312623,PL 4453/2021,meio_ambiente,0.7865219231,false,Finanças Públicas e Orçamento
+2555423,PL 4353/2025,saude,5,2326878,PL 1574/2022,saude,0.7807882824,true,Saúde
+2596460,PL 6400/2025,seguranca,1,2347288,PL 366/2023,seguranca,0.8499973548,true,Defesa e Segurança | Direitos Humanos e Minorias
+2596460,PL 6400/2025,seguranca,2,2293804,PL 2791/2021,seguranca,0.8417175309,true,Defesa e Segurança | Direito Penal e Processual Penal | Direitos Humanos e Minorias
+2596460,PL 6400/2025,seguranca,3,2347054,PL 256/2023,seguranca,0.8177459875,true,Defesa e Segurança | Direitos Humanos e Minorias
+2596460,PL 6400/2025,seguranca,4,2277798,PL 1352/2021,seguranca,0.7865600317,true,Defesa e Segurança | Direito Penal e Processual Penal | Direitos Humanos e Minorias
+2596460,PL 6400/2025,seguranca,5,2548412,PL 4047/2025,seguranca,0.7690369047,true,Defesa e Segurança | Direito Penal e Processual Penal
+2598532,PL 6542/2025,meio_ambiente,1,2396626,PL 5031/2023,meio_ambiente,0.8726017077,true,Meio Ambiente e Desenvolvimento Sustentável
+2598532,PL 6542/2025,meio_ambiente,2,2533861,PL 3313/2025,meio_ambiente,0.8601130009,true,Meio Ambiente e Desenvolvimento Sustentável
+2598532,PL 6542/2025,meio_ambiente,3,2439347,PL 2269/2024,meio_ambiente,0.8564272325,true,Meio Ambiente e Desenvolvimento Sustentável
+2598532,PL 6542/2025,meio_ambiente,4,2279544,PL 1574/2021,meio_ambiente,0.8297285973,true,Meio Ambiente e Desenvolvimento Sustentável
+2598532,PL 6542/2025,meio_ambiente,5,2469427,PL 4386/2024,meio_ambiente,0.8172796701,true,Meio Ambiente e Desenvolvimento Sustentável
+2598571,PL 6566/2025,seguranca,1,2302964,PL 3589/2021,seguranca,0.8548017832,true,Defesa e Segurança | Direito Penal e Processual Penal
+2598571,PL 6566/2025,seguranca,2,2533861,PL 3313/2025,meio_ambiente,0.8051829532,false,Estrutura Fundiária
+2598571,PL 6566/2025,seguranca,3,2399780,PL 5239/2023,meio_ambiente,0.7796604678,false,Estrutura Fundiária
+2598571,PL 6566/2025,seguranca,4,2466129,PL 4189/2024,meio_ambiente,0.7654858793,false,Direito Penal e Processual Penal
+2598571,PL 6566/2025,seguranca,5,2470951,PL 4485/2024,seguranca,0.7428376935,true,Defesa e Segurança | Direito Penal e Processual Penal
+2599456,PL 6853/2025,saude,1,2370027,PL 3134/2023,saude,0.8501625065,true,Saúde
+2599456,PL 6853/2025,saude,2,2338870,PL 2826/2022,saude,0.8436341057,true,Saúde
+2599456,PL 6853/2025,saude,3,2326878,PL 1574/2022,saude,0.7893842013,true,Saúde
+2599456,PL 6853/2025,saude,4,2316731,PL 428/2022,seguranca,0.7792778443,false,
+2599456,PL 6853/2025,saude,5,2477208,PL 4772/2024,saude,0.7723544550,true,Saúde

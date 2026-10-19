@@ -1,0 +1,17 @@
+cluster,tamanho,tema_coleta,documentos,fracao_no_cluster
+0,32,educacao,0,0.0000000000
+0,32,meio_ambiente,0,0.0000000000
+0,32,saude,29,0.9062500000
+0,32,seguranca,3,0.0937500000
+1,30,educacao,2,0.0666666667
+1,30,meio_ambiente,1,0.0333333333
+1,30,saude,0,0.0000000000
+1,30,seguranca,27,0.9000000000
+2,29,educacao,1,0.0344827586
+2,29,meio_ambiente,28,0.9655172414
+2,29,saude,0,0.0000000000
+2,29,seguranca,0,0.0000000000
+3,29,educacao,27,0.9310344828
+3,29,meio_ambiente,1,0.0344827586
+3,29,saude,1,0.0344827586
+3,29,seguranca,0,0.0000000000

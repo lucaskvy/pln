@@ -1,0 +1,13 @@
+par,documento_a_id,documento_a,documento_b_id,documento_b,assunto,objetivo,mecanismo,justificativa,evidencia_consultada,status_revisao
+1,2296044,PL 2949/2021,2345740,PL 64/2023,relacionado,semelhante,diferente,"Ambos tratam de conscientização ambiental, mas diferem no foco, no público e no instrumento legislativo.","Ementas em curadoria/manifesto_corpus.csv; trecho do PDF data/corpus_legislativo_candidato/educacao/PL_2949_2021_2296044.pdf, p. 1; trecho do PDF data/corpus_legislativo_definitivo/meio_ambiente/PL_64_2023_2345740.pdf, p. 1; transcrições em curadoria/analise_embeddings/relacoes_semanticas/evidencias_pares.md, par 1",preliminar
+2,2471756,PL 4514/2024,2319417,PL 867/2022,,,,,,pendente
+3,2545792,PL 3998/2025,2440740,PL 2385/2024,,,,,,pendente
+4,2477351,PL 4780/2024,2482511,PL 142/2025,,,,,,pendente
+5,2399780,PL 5239/2023,2533861,PL 3313/2025,,,,,,pendente
+6,2326878,PL 1574/2022,2338870,PL 2826/2022,,,,,,pendente
+7,2365154,PL 2792/2023,2542166,PL 3863/2025,,,,,,pendente
+8,2312623,PL 4453/2021,2555423,PL 4353/2025,,,,,,pendente
+9,2533861,PL 3313/2025,2598571,PL 6566/2025,,,,,,pendente
+10,2270359,PL 476/2021,2312624,PL 4454/2021,,,,,,pendente
+11,2482615,PL 180/2025,2347054,PL 256/2023,,,,,,pendente
+12,2318973,PL 764/2022,2482580,PL 163/2025,,,,,,pendente

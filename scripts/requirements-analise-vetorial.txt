@@ -1,0 +1,6 @@
+# Dependências mínimas do script auxiliar de PCA/UMAP; não instala o RAG completo.
+requests==2.31.0
+numpy==2.5.4
+scikit-learn==1.9.1
+umap-learn==0.5.12
+matplotlib==3.11.2

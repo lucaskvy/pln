@@ -1,0 +1,56 @@
+{
+  "generated_at_utc": "2026-10-18T21:34:56.569096+00:00",
+  "collection": "pln_legislacao_corpus",
+  "manifest_sha256": "df2c7fec8a3b50985902894bda378cf0d8af33eb802218630acb1efb7e9fff8a",
+  "model": "text-embedding-3-small",
+  "embedding_dimension": 1536,
+  "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+  "aggregation": "arithmetic mean of all dense chunk vectors per PDF, then L2 normalization",
+  "document_order": "document_id ascending; see ordem_documentos.csv",
+  "document_vector_file_sha256": "c014821f7b951c2662d932156926dc703e4ec1c978979bf401f619a0bede1c51",
+  "pca": {
+    "n_components": 2,
+    "svd_solver": "full",
+    "explained_variance_ratio": [
+      0.09551873570162282,
+      0.09022783549120156
+    ],
+    "explained_variance_sum": 0.1857465711928244
+  },
+  "umap": {
+    "n_components": 2,
+    "n_neighbors": 15,
+    "min_dist": 0.1,
+    "metric": "cosine",
+    "random_state": 20261018,
+    "transform_seed": 20261018,
+    "n_jobs": 1,
+    "low_memory": true
+  },
+  "packages": {
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "umap-learn": "0.5.12",
+    "matplotlib": "3.11.2",
+    "requests": "2.31.0"
+  },
+  "chunks_per_document": {
+    "min": 4,
+    "q1": 6.0,
+    "median": 9.0,
+    "q3": 12.0,
+    "max": 35,
+    "mean": 10.741666666666667
+  },
+  "mean_norm_before_l2_min_median_max": [
+    0.7540098610256338,
+    0.8235961072049387,
+    0.9104774937547725
+  ],
+  "theme_counts_for_later_comparison_only": {
+    "educacao": 30,
+    "saude": 30,
+    "meio_ambiente": 30,
+    "seguranca": 30
+  }
+}

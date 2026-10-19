@@ -1,0 +1,92 @@
+{
+  "points_scrolled": 1290,
+  "control_points": [
+    {
+      "id": "0",
+      "name": "pln_legislacao_corpus",
+      "embedding_model": "openai",
+      "model_config": {
+        "name": "OpenAI Text Embedding",
+        "model": "text-embedding-3-small",
+        "dimension": 1536,
+        "provider": "openai",
+        "api_key_env": "OPENAI_API_KEY"
+      },
+      "document_count": 0,
+      "dense_norm": 0.0
+    }
+  ],
+  "chunk_points_validated": 1289,
+  "documents_validated": 120,
+  "payload_field_presence": {
+    "ano": 1289,
+    "chunk_id": 1289,
+    "chunk_index": 1289,
+    "chunk_size": 1289,
+    "content": 1289,
+    "content_sha256": 1289,
+    "data_apresentacao": 1289,
+    "document_id": 1289,
+    "ementa": 1289,
+    "enhanced": 1289,
+    "file_name": 1289,
+    "file_name_safe": 1289,
+    "file_path": 1289,
+    "minio_path": 1289,
+    "page": 1289,
+    "page_number": 1289,
+    "primeiro_autor": 1289,
+    "primeiro_autor_id": 1289,
+    "processing_version": 1289,
+    "proposicao": 1289,
+    "sha256": 1289,
+    "source": 1289,
+    "tema_coleta": 1289,
+    "tema_oficial": 1289,
+    "temas_oficiais": 1289,
+    "total_chunks": 1289,
+    "url_pdf": 1289
+  },
+  "processing_versions": {
+    "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8": 1289
+  },
+  "dense_norm_min_median_max": [
+    0.9999999938078876,
+    1.0000000000434095,
+    1.0000000085568348
+  ],
+  "sparse_nonzero_min_median_max": [
+    11.0,
+    70.0,
+    96.0
+  ],
+  "exact_duplicate_dense_vectors_beyond_first": 1,
+  "exact_duplicate_dense_vector_groups": [
+    [
+      {
+        "point_id": "21f249b4-62d2-5d09-a78e-455c8d5135ac",
+        "document_id": "2449728",
+        "chunk_index": 2,
+        "content_sha256": "c33a53b6674a6c2b1fed6f1452c80c82c83d1059ce8f69cd830b6ab7afc4e5a9"
+      },
+      {
+        "point_id": "f7923685-47ea-598b-8305-e137f93e99cd",
+        "document_id": "2449728",
+        "chunk_index": 5,
+        "content_sha256": "c33a53b6674a6c2b1fed6f1452c80c82c83d1059ce8f69cd830b6ab7afc4e5a9"
+      }
+    ]
+  ],
+  "issues": [],
+  "collection_status": "green",
+  "collection_points_info": 1290,
+  "count_before": 1290,
+  "count_after": 1290,
+  "dense_config": {
+    "size": 1536,
+    "distance": "Cosine"
+  },
+  "sparse_names": [
+    "sparse"
+  ]
+}

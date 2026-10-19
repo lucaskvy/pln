@@ -1,0 +1,56 @@
+{
+  "vector_file_sha256": "c014821f7b951c2662d932156926dc703e4ec1c978979bf401f619a0bede1c51",
+  "manifest_sha256": "df2c7fec8a3b50985902894bda378cf0d8af33eb802218630acb1efb7e9fff8a",
+  "n_documents": 120,
+  "n_directed_neighbors": 600,
+  "same_collection_theme_count": 521,
+  "different_collection_theme_count": 79,
+  "same_collection_theme_fraction": 0.8683333333333333,
+  "official_theme_overlap_count": 577,
+  "official_theme_overlap_fraction": 0.9616666666666667,
+  "cross_collection_theme_with_official_overlap_count": 56,
+  "cross_collection_theme_without_official_overlap_count": 23,
+  "neighbors_same_collection_theme_per_document_distribution": {
+    "0": 1,
+    "1": 3,
+    "2": 7,
+    "3": 10,
+    "4": 21,
+    "5": 78
+  },
+  "by_collection_theme": {
+    "educacao": {
+      "documents": 30,
+      "directed_neighbors": 150,
+      "same_theme_neighbors": 122
+    },
+    "meio_ambiente": {
+      "documents": 30,
+      "directed_neighbors": 150,
+      "same_theme_neighbors": 140
+    },
+    "saude": {
+      "documents": 30,
+      "directed_neighbors": 150,
+      "same_theme_neighbors": 126
+    },
+    "seguranca": {
+      "documents": 30,
+      "directed_neighbors": 150,
+      "same_theme_neighbors": 133
+    }
+  },
+  "cosine_all_pairs_min_median_max": [
+    0.4081434453187898,
+    0.6387854915378348,
+    0.9188488197210927
+  ],
+  "umap_fifth_neighbor_distance_min_median_max": [
+    0.2841271679431524,
+    0.44192852594023213,
+    0.8325879032045864
+  ],
+  "selection_count": 12,
+  "selection_seed_reference": 20261018,
+  "audit_collection": "pln_legislacao_corpus"
+}

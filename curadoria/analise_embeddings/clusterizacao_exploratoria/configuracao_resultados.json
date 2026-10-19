@@ -1,0 +1,37 @@
+{
+  "input_vector_file": "curadoria/analise_embeddings/vetores_documentos_l2.npy",
+  "input_vector_sha256": "c014821f7b951c2662d932156926dc703e4ec1c978979bf401f619a0bede1c51",
+  "manifest_sha256": "df2c7fec8a3b50985902894bda378cf0d8af33eb802218630acb1efb7e9fff8a",
+  "coordinate_file": "curadoria/analise_embeddings/coordenadas_documentos.csv",
+  "n_documents": 120,
+  "dimension": 1536,
+  "method": "KMeans Euclidean on original L2-normalized document vectors",
+  "silhouette_metric": "cosine",
+  "k_tested": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "seed": 20261018,
+  "n_init": 20,
+  "max_iter": 300,
+  "tol": 0.0001,
+  "algorithm": "lloyd",
+  "chosen_k": 4,
+  "chosen_silhouette_cosine": 0.19178887043324747,
+  "chosen_cluster_sizes": [
+    32,
+    30,
+    29,
+    29
+  ],
+  "selection_rule": "maximum cosine silhouette; ties by largest minimum cluster and then smallest k",
+  "representative_rule": "three smallest Euclidean distances to fitted centroid in 1536D per cluster",
+  "scikit_learn_version": "1.9.1",
+  "numpy_version": "2.5.4",
+  "pca_explained_variance_sum_existing": 0.1857465711928244
+}
