@@ -168,6 +168,33 @@ def report(golden: dict, results: dict, notes: dict, props: dict) -> str:
     rec = sum(r["recuperacao_ok"] for r in res)
     ev = sum(all(r["evidencia_no_contexto"].values()) for r in res)
 
+    # Recall@K e MRR (seção 29 da aula), calculados por scripts/metricas_golden_set_rag.py.
+    met = json.loads((DIR / "metricas_recuperacao.json").read_text(encoding="utf-8"))
+    g = met["geral"]
+
+    def n(x: float) -> str:
+        return f"{x:.2f}".replace(".", ",")
+
+    def metric_cells(s: dict, level: str) -> str:
+        return "".join(f"<td class='num'>{n(s[f'{level}_{m}'])}</td>" for m in ("recall@1", "recall@3", "recall@5", "mrr"))
+
+    metric_overall = (f"<tr><td>Documento (PL)</td>{metric_cells(g, 'doc')}</tr>"
+                      f"<tr><td>Trecho (chunk com a evidência)</td>{metric_cells(g, 'trecho')}</tr>")
+    metric_coll = "".join(
+        f"<tr><td><code>{esc(c)}</code></td>{metric_cells(s, 'doc')}{metric_cells(s, 'trecho')}</tr>"
+        for c, s in met["por_collection"].items()
+    )
+    # Trechos com evidência que ficaram fora dos 3 do contexto: são vizinhos de algum dos 3?
+    missing = neighbor = 0
+    for q in met["por_pergunta"]:
+        top3 = [tuple(x.split("#")) for x in q["trechos_recuperados"][:3]]
+        near = {(d, str(int(c) + o)) for d, c in top3 for o in (-1, 1)}
+        for chunk in q["trechos_relevantes"]:
+            key = tuple(chunk.split("#"))
+            if key not in top3 and q["trecho_recall@3"] < 1:
+                missing += 1
+                neighbor += key in near
+
     golden_rows = "".join(
         f"<tr><td>{esc(q['id'])}</td><td><code>{esc(q['collection'])}</code></td><td>{esc(q['pergunta'])}</td>"
         f"<td>{esc(', '.join(q['proposicoes_esperadas']))}</td><td>{esc(q['resposta_referencia'])}</td></tr>"
@@ -215,6 +242,7 @@ def report(golden: dict, results: dict, notes: dict, props: dict) -> str:
     <div class="kpi"><b>{meta['acertos']}/{meta['total']}</b><span>perguntas deram certo</span></div>
     <div class="kpi"><b>{rec}/{len(res)}</b><span>PL esperado entre os 3 trechos do contexto</span></div>
     <div class="kpi"><b>{ev}/{len(res)}</b><span>trecho com a evidência entre os 3 do contexto</span></div>
+    <div class="kpi"><b>{n(g['doc_mrr'])} / {n(g['trecho_mrr'])}</b><span>MRR por documento / por trecho</span></div>
     <div class="kpi"><b>5 × 3</b><span>collections × perguntas</span></div>
   </div>
 </div>
@@ -234,6 +262,7 @@ def report(golden: dict, results: dict, notes: dict, props: dict) -> str:
 <tr><td>Resposta</td><td>A resposta gerada contém todos os fatos-chave da pergunta, sem diferenciar acento ou maiúsculas.</td></tr>
 <tr><td><b>Pergunta deu certo</b></td><td>Recuperação e resposta corretas.</td></tr>
 <tr><td>Diagnóstico (fora do veredito)</td><td>O trecho literal com a evidência está entre os 3 enviados ao LLM.</td></tr>
+<tr><td>Recall@K e MRR</td><td>Métricas da seção 29 da aula, calculadas sobre os 5 trechos que a busca devolveu, por documento e por trecho (seção 3).</td></tr>
 </table>
 <p>Todas as respostas foram revisadas à mão contra os PDFs. A revisão manteve os vereditos automáticos e registrou a causa de cada erro.</p>
 
@@ -244,8 +273,20 @@ def report(golden: dict, results: dict, notes: dict, props: dict) -> str:
 <h2 class="page-break">3. Resultados</h2>
 <table><tr><th>ID</th><th>Resultado</th><th>PL no contexto</th><th>Evidência no contexto</th><th>Fatos-chave</th><th>Causa do erro / ressalva</th></tr>{result_rows}</table>
 
+<h3>Recall@K e MRR</h3>
+<p>Seguem a seção 29 da aula. <b>Recall@K</b> é a fração dos itens relevantes que aparece entre os K primeiros resultados. <b>MRR</b> é a média de 1/posição do primeiro resultado relevante. Os valores saem da mesma rodada, sem novas buscas.</p>
+<ul>
+<li><b>Por documento</b> (seções 29.24 e 29.25): relevante é o PL esperado. Os <code>document_id</code> dos trechos são deduplicados mantendo a ordem.</li>
+<li><b>Por trecho</b>: relevante é o chunk do PL esperado que contém a evidência literal da pergunta. Recall@K é a fração das evidências presentes em algum dos K primeiros trechos.</li>
+</ul>
+<p>K=3 corresponde aos trechos que o chat envia ao LLM. K=5 é tudo o que a busca devolveu.</p>
+<table><tr><th>Nível</th><th>Recall@1</th><th>Recall@3</th><th>Recall@5</th><th>MRR</th></tr>{metric_overall}</table>
+<table><tr><th rowspan="2">Collection</th><th colspan="4">Documento</th><th colspan="4">Trecho</th></tr>
+<tr><th>R@1</th><th>R@3</th><th>R@5</th><th>MRR</th><th>R@1</th><th>R@3</th><th>R@5</th><th>MRR</th></tr>{metric_coll}</table>
+<p>Os valores por pergunta estão em <code>metricas_recuperacao.csv</code>. Por documento, o Recall@1 só fica abaixo de 1 na pergunta com dois PLs, porque nela um único resultado não pode cobrir os dois.</p>
+
 <h3>O que os resultados mostram</h3>
-<p><b>A busca acha o documento certo, mas nem sempre o trecho certo.</b> Em todas as 15 perguntas o PL esperado veio em 1º ou 2º lugar. Ainda assim, em 5 delas o trecho com a evidência literal ficou fora dos 3 enviados ao LLM. Três dessas erraram (ORIG-03, AMB-03, EDU-02). As outras duas acertaram porque a mesma informação veio de outro trecho: a justificação no EDU-01 e a sobreposição entre chunks no SEG-03. O LLM só responde com o que recebe.</p>
+<p><b>A busca acha o documento certo, mas nem sempre o trecho certo.</b> O MRR por documento é {n(g['doc_mrr'])}, e o por trecho cai para {n(g['trecho_mrr'])}. Em todas as 15 perguntas o PL esperado veio em 1º ou 2º lugar. Ainda assim, em 5 delas o trecho com a evidência literal ficou fora dos 3 enviados ao LLM. Três dessas erraram (ORIG-03, AMB-03, EDU-02). As outras duas acertaram porque a mesma informação veio de outro trecho: a justificação no EDU-01 e a sobreposição entre chunks no SEG-03. O LLM só responde com o que recebe.</p>
 <p><b>O chunking corta artigos e listas.</b> No AMB-03 (quebra de página) e no EDU-03 (limite de 1.000 caracteres), os incisos de um mesmo artigo ficaram em chunks diferentes, e o LLM recebeu só o começo da lista. No EDU-03 o primeiro inciso estava no contexto, mas os outros cinco não.</p>
 <p><b>Os PDFs não trazem o número do PL no cabeçalho.</b> Eles dizem "Projeto de Lei nº , de 2021" e o número só aparece no rodapé da assinatura eletrônica. Por isso o ORIG-01 e o ORIG-03 não identificam o PL, mesmo com o conteúdo certo. O payload tem o campo <code>proposicao</code>, mas o chat não o envia ao LLM.</p>
 <p><b>Com dois documentos, o modelo misturou as fontes.</b> No ORIG-03, uma regra do PL 3589/2021 foi atribuída ao PL 6566/2025.</p>
@@ -253,7 +294,7 @@ def report(golden: dict, results: dict, notes: dict, props: dict) -> str:
 <h3>Melhorias sugeridas</h3>
 <ul>
 <li>Enviar ao LLM a proposição e a página de cada trecho (campos que já estão no payload).</li>
-<li>Aumentar o contexto de 3 para 5 trechos, ou incluir os chunks vizinhos do trecho mais relevante.</li>
+<li>Enviar também os chunks vizinhos (anterior e seguinte) dos trechos recuperados. Em {neighbor} dos {missing} casos em que a evidência ficou fora do contexto, ela estava no chunk ao lado de um dos 3 enviados. Só aumentar de 3 para 5 trechos não resolveria estas perguntas, porque o Recall@5 por trecho ({n(g['trecho_recall@5'])}) é igual ao Recall@3 ({n(g['trecho_recall@3'])}).</li>
 <li>Dividir os chunks por artigo, em vez de por página, para não separar incisos.</li>
 <li>Testar a busca híbrida (densa + léxica), que o backend já oferece, em perguntas com números e siglas.</li>
 </ul>
@@ -273,6 +314,7 @@ def report(golden: dict, results: dict, notes: dict, props: dict) -> str:
 <li>Criar as collections de cluster: <code>python scripts/materializar_clusters_qdrant.py --apply</code>.</li>
 <li>Subir o app (<code>python app.py</code> ou <code>docker compose up -d rag-demo-app</code>).</li>
 <li>Rodar o golden set: <code>python scripts/avaliar_golden_set_rag.py</code>. A saída vai para <code>curadoria/golden_set_rag/resultados.json</code> e <code>resultados.csv</code>.</li>
+<li>Calcular Recall@K e MRR a partir da rodada gravada, com o Qdrant no ar: <code>python scripts/metricas_golden_set_rag.py</code>.</li>
 <li>Gerar o relatório: <code>python scripts/gerar_relatorio_golden_set.py</code> e <code>node scripts/prints_golden_set.js</code>.</li>
 </ol>
 <p>O LLM usa temperatura 0,7, então as respostas mudam um pouco a cada rodada. Este relatório usa a rodada oficial gravada em <code>resultados.json</code>; uma rodada anterior, feita só para testar o script, teve os mesmos vereditos. As collections de cluster não têm o ponto de metadados ID 0. Para a busca densa funcionar nelas, o backend agora deduz o modelo pela dimensão do vetor (1.536 corresponde ao modelo da OpenAI), com teste em <code>tests/test_infer_embedding_model.py</code>.</p>
