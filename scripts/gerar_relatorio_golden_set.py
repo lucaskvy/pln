@@ -268,6 +268,7 @@ def report(golden: dict, results: dict, notes: dict, props: dict) -> str:
 
 <h2 class="page-break">6. Reprodução</h2>
 <ol>
+<li>Baixar os 120 PDFs do manifesto, conferindo o SHA-256: <code>python scripts/baixar_corpus_manifesto.py</code>.</li>
 <li>Subir o Qdrant e indexar o corpus: <code>python scripts/ingerir_corpus.py --ingest --all</code>.</li>
 <li>Criar as collections de cluster: <code>python scripts/materializar_clusters_qdrant.py --apply</code>.</li>
 <li>Subir o app (<code>python app.py</code> ou <code>docker compose up -d rag-demo-app</code>).</li>
