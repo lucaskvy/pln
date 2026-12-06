@@ -1,0 +1,1026 @@
+{
+  "meta": {
+    "executado_em": "2026-12-06T19:43:27+00:00",
+    "endpoint": "/api/chat",
+    "contexto_k": 3,
+    "acertos": 10,
+    "total": 15
+  },
+  "resultados": [
+    {
+      "id": "ORIG-01",
+      "collection": "pln_legislacao_corpus",
+      "tipo": "direta",
+      "pergunta": "Qual projeto de lei torna obrigatória a exibição do filme \"Ainda Estou Aqui\" nas escolas e com que frequência o filme deve ser exibido?",
+      "proposicoes_esperadas": [
+        "PL 338/2025"
+      ],
+      "posicao_pl_esperado": {
+        "2483297": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "A exibição do filme ocorrerá pelo menos uma vez ao ano, durante o ano letivo": true
+      },
+      "fatos_chave": {
+        "338/2025": false,
+        "uma vez ao ano|uma vez por ano|anualmente": true
+      },
+      "resposta_ok": false,
+      "resultado": "erro",
+      "resposta_gerada": "O projeto de lei que torna obrigatória a exibição do filme \"Ainda Estou Aqui\" nas escolas é o **PROJETO DE LEI Nº XX, DE 2025**, da Deputada Delegada Adriana Accorsi. De acordo com o artigo 2º do projeto, o filme deve ser exibido pelo menos **uma vez ao ano**, durante o ano letivo, nas escolas de ensino médio da rede pública e privada. Além da exibição, devem ser realizadas atividades pedagógicas complementares que incentivem o debate e a reflexão entre os estudantes.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2483297",
+          "file_name": "PL_338_2025_2483297.pdf",
+          "chunk_index": 0,
+          "score": 0.8217,
+          "trecho": "CÂMARA DOS DEPUTADOS Gabinete da Deputada Delegada Adriana Accorsi - PT/GO PROJETO DE LEI Nº XX, DE 2025 (Da Sra. Delegada Adriana Accorsi) Dispõe sobre a obrigatoriedade da exibição do filme \"Ainda Estou Aqui\" nas escolas de ensino médio da rede pública e privada em todo o território nacional, com "
+        },
+        {
+          "rank": 2,
+          "document_id": "2483297",
+          "file_name": "PL_338_2025_2483297.pdf",
+          "chunk_index": 1,
+          "score": 0.7023,
+          "trecho": "debate e a reflexão entre os estudantes, incluindo: I - Discussões orientadas por professores das disciplinas correlatas; II - Elaboração de redações e relatórios críticos sobre a temática abordada; Art. 4º As instituições de ensino deverão manter registro da exibição do filme e das atividades pedag"
+        },
+        {
+          "rank": 3,
+          "document_id": "2347054",
+          "file_name": "PL_256_2023_2347054.pdf",
+          "chunk_index": 0,
+          "score": 0.6028,
+          "trecho": "PROJETO DE LEI Nº , DE 2023 (Do Sr. Delegado Bruno Lima) Dispõe sobre a veiculação de propagandas de combate à violência contra a mulher e contra o abuso e a exploração sexual de crianças e adolescentes, nos shows que forem realizados. O Congresso Nacional decreta: Art. 1º É obrigatório, nos telões,"
+        },
+        {
+          "rank": 4,
+          "document_id": "2307474",
+          "file_name": "PL_4045_2021_2307474.pdf",
+          "chunk_index": 1,
+          "score": 0.5874,
+          "trecho": "de ensino. § 3º Os pais ou responsáveis legais poderão ter acesso às imagens em tempo real ou à gravação delas, na forma da regulamentação do respectivo sistema de ensino. §4° A comunidade escolar, incluindo os pais ou responsáveis, deverá ser informada acerca da existência do sistema de monitoramen"
+        },
+        {
+          "rank": 5,
+          "document_id": "2442884",
+          "file_name": "PL_2539_2024_2442884.pdf",
+          "chunk_index": 5,
+          "score": 0.5807,
+          "trecho": "Ministério da Educação. Parágrafo único. Os Estados e Municípios deverão prestar contas anualmente de eventuais recursos públicos recebidos para a implementação e manutenção do Programa Frequência Escolar Digital. Art. 8º Esta lei entra em vigor na data de sua publicação. JUSTIFICAÇÃO O presente pro"
+        }
+      ],
+      "resposta_referencia": "É o PL 338/2025, da Deputada Delegada Adriana Accorsi. Ele obriga escolas de ensino médio públicas e privadas a exibir o filme pelo menos uma vez ao ano, durante o ano letivo, com atividades pedagógicas complementares."
+    },
+    {
+      "id": "ORIG-02",
+      "collection": "pln_legislacao_corpus",
+      "tipo": "detalhe",
+      "pergunta": "Qual seria o valor da bolsa permanência para estudantes indígenas e quilombolas e como esse valor seria reajustado?",
+      "proposicoes_esperadas": [
+        "PL 4237/2021"
+      ],
+      "posicao_pl_esperado": {
+        "2309856": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "concedida a estudantes indígenas e quilombolas será de R$ 1.000,00 (mil reais), reajustado anualmente pelo índice oficial de inflação do País": true
+      },
+      "fatos_chave": {
+        "1.000|mil reais|1000": true,
+        "inflacao": true
+      },
+      "resposta_ok": true,
+      "resultado": "acerto",
+      "resposta_gerada": "O valor da Bolsa de Permanência para estudantes indígenas e quilombolas será de R$ 1.000,00 (mil reais). Este valor será reajustado anualmente pelo índice oficial de inflação do País. Essa informação é importante, pois busca garantir que os estudantes recebam um apoio financeiro que se mantenha relevante em relação ao custo de vida e às necessidades financeiras que podem surgir ao longo do tempo.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2309856",
+          "file_name": "PL_4237_2021_2309856.pdf",
+          "chunk_index": 1,
+          "score": 0.7148,
+          "trecho": "§ 9º O valor da Bolsa de Permanência de que trata o parágrafo anterior, concedida a estudantes indígenas e quilombolas será de R$ 1.000,00 (mil reais), reajustado anualmente pelo índice oficial de inflação do País, sendo o valor destinado aos demais estudantes em situação de vulnerabilidade social n"
+        },
+        {
+          "rank": 2,
+          "document_id": "2309856",
+          "file_name": "PL_4237_2021_2309856.pdf",
+          "chunk_index": 0,
+          "score": 0.6899,
+          "trecho": "PROJETO DE LEI Nº , DE 2021 (Do Sr. Hugo Motta) Fixa o valor da bolsa permanência destinada a garantir o acesso e a permanência do estudante no ensino superior e determina seu reajuste anual O Congresso Nacional decreta: Art. 1º Esta Lei altera a Lei nº 5.537, de 21 de novembro de 1968 - Cria o Inst"
+        },
+        {
+          "rank": 3,
+          "document_id": "2309856",
+          "file_name": "PL_4237_2021_2309856.pdf",
+          "chunk_index": 2,
+          "score": 0.6603,
+          "trecho": "Art. 4º Esta lei entra em vigor na data de sua publicação. JUSTIFICAÇÃO O valor do Bolsa Permanência, criado em 2013, destinado a garantir aos estudantes em situação de vulnerabilidade social a permanência no ensino superior, não é reajustado desde então. Resolução do Fundo Nacional de Educação (FND"
+        },
+        {
+          "rank": 4,
+          "document_id": "2309856",
+          "file_name": "PL_4237_2021_2309856.pdf",
+          "chunk_index": 3,
+          "score": 0.5967,
+          "trecho": "vulnerabilidade socioeconômica que cursam graduação com bolsa integral do programa. Por outro lado também estamos reduzindo a diferença entre o valor destinado a indígenas e quilombolas, que por determinação legal devem ter tratamento diferenciado, elevando esse valor recebido pelos demais estudante"
+        },
+        {
+          "rank": 5,
+          "document_id": "2316789",
+          "file_name": "PL_433_2022_2316789.pdf",
+          "chunk_index": 2,
+          "score": 0.5131,
+          "trecho": "A lei 12.711/2012, conhecida como Lei de Cotas, em seu artigo 7º prevê a revisão em dez anos a contar da publicação de seu texto, do “programa especial para o acesso às instituições de educação superior de estudantes pretos, pardos e indígenas e de pessoas com deficiência, bem como daqueles que tenh"
+        }
+      ],
+      "resposta_referencia": "Pelo PL 4237/2021, a Bolsa de Permanência para indígenas e quilombolas seria de R$ 1.000,00, reajustada anualmente pelo índice oficial de inflação. Para os demais estudantes em vulnerabilidade, o valor nunca seria inferior a 80% desse valor."
+    },
+    {
+      "id": "ORIG-03",
+      "collection": "pln_legislacao_corpus",
+      "tipo": "multi-documento",
+      "pergunta": "Quais projetos de lei propõem aumentar a pena do crime de esbulho possessório e quais penas cada um propõe?",
+      "proposicoes_esperadas": [
+        "PL 3589/2021",
+        "PL 6566/2025"
+      ],
+      "posicao_pl_esperado": {
+        "2302964": 1,
+        "2598571": 2
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "Pena - reclusão, de um a quatro anos , e multa": true,
+        "Pena – reclusão, de 4 (quatro) a 8 (oito) anos, e multa": false
+      },
+      "fatos_chave": {
+        "3589/2021": false,
+        "6566/2025": false,
+        "um a quatro anos|1 a 4 anos": true,
+        "4 a 8 anos|quatro a oito anos|4 (quatro) a 8 (oito)": false
+      },
+      "resposta_ok": false,
+      "resultado": "erro",
+      "resposta_gerada": "Dois projetos de lei foram apresentados com o objetivo de aumentar a pena do crime de esbulho possessório, conforme o contexto fornecido:\n\n1. **Projeto de Lei nº de 2021 (Do Sr. Delegado Éder Mauro)**:\n   - Este projeto propõe que, ao alterar o art. 161 do Código Penal, a pena para o crime de esbulho possessório seja elevada para reclusão de **um a quatro anos**, além de multa. \n   - O projeto inclui a punição para quem invade, com violência à pessoa ou grave ameaça, ou com o concurso de mais de duas pessoas.\n\n2. **Projeto de Lei nº de 2025 (Do Sr. André Fernandes)**:\n   - Este projeto também visa agravar a pena do crime de esbulho possessório, mas não especifica as novas penas no trecho disponível. No entanto, menciona que a pena deve ser aumentada de **um terço à metade** em determinadas circunstâncias, além de tipificar a invasão coletiva de propriedade.\n\nEm resumo, o primeiro projeto fixa uma pena de reclusão de um a quatro anos, enquanto o segundo projeto sugere um aumento da pena de um terço à metade, embora os detalhes precisos da nova pena não estejam claramente especificados no texto disponível.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2302964",
+          "file_name": "PL_3589_2021_2302964.pdf",
+          "chunk_index": 0,
+          "score": 0.7645,
+          "trecho": "PROJETO DE LEI Nº , DE 2021 (Do Sr. DELEGADO ÉDER MAURO ) Altera o art. 161 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal- aumentando a pena do crime de Esbulho Possessório. O Congresso Nacional decreta: Art. 1º O art. 161 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940, passa a"
+        },
+        {
+          "rank": 2,
+          "document_id": "2598571",
+          "file_name": "PL_6566_2025_2598571.pdf",
+          "chunk_index": 0,
+          "score": 0.7329,
+          "trecho": "PROJETO DE LEI N° , DE 2025 (Do Sr. ANDRÉ FERNANDES) Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para agravar a pena do crime de esbulho possessório, tipificar a invasão coletiva de propriedade e dá outras providências. O Congresso Nacional decreta: Art. 1º Esta Lei alter"
+        },
+        {
+          "rank": 3,
+          "document_id": "2302964",
+          "file_name": "PL_3589_2021_2302964.pdf",
+          "chunk_index": 2,
+          "score": 0.6894,
+          "trecho": "autoridades, a pena deverá ser aumentada de um terço à metade . (NR)” Art. 2º Esta Lei entra em vigor na data de sua publicação. JUSTIFICAÇÃO O esbulho possessório encontra-se tipificado no art. 161, § 1º, II, do CP, sendo entendido como a invasão de terreno ou edifício alheio, praticada com violênc"
+        },
+        {
+          "rank": 4,
+          "document_id": "2302964",
+          "file_name": "PL_3589_2021_2302964.pdf",
+          "chunk_index": 1,
+          "score": 0.6406,
+          "trecho": "concurso de mais de duas pessoas, terreno ou edifício alheio, para o fim de esbulho possessório. § 2º - Se o agente usa de violência, incorre no dobro da pena a esta cominada.(NR) § 3º - Se a propriedade é particular, e não há emprego de violência, somente se procede mediante queixa. § 4º O propriet"
+        },
+        {
+          "rank": 5,
+          "document_id": "2465101",
+          "file_name": "PL_4112_2024_2465101.pdf",
+          "chunk_index": 1,
+          "score": 0.601,
+          "trecho": "JUSTIFICATIVA O presente projeto de lei visa fortalecer a resposta do Estado frente à reincidência criminal, implementando uma pena mínima equivalente ao dobro da pena do crime de origem. Essa proposta busca refletir a seriedade com que a sociedade deve tratar a *CD240602064800* Assinado eletronicam"
+        }
+      ],
+      "resposta_referencia": "São dois projetos. O PL 3589/2021 muda o art. 161 do Código Penal para pena de reclusão de um a quatro anos e multa, dobrada se houver violência. O PL 6566/2025 propõe reclusão de 4 a 8 anos e multa para o esbulho possessório do inciso II do § 1º."
+    },
+    {
+      "id": "SAUDE-01",
+      "collection": "pln_cluster_0_saude",
+      "tipo": "direta",
+      "pergunta": "Qual medicamento para TDAH um projeto de lei propõe incluir no SUS e quem fica responsável por garantir o acesso a ele?",
+      "proposicoes_esperadas": [
+        "PL 3642/2023"
+      ],
+      "posicao_pl_esperado": {
+        "2374559": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "A garantia de acesso será de responsabilidade do Ministério da Saúde": true
+      },
+      "fatos_chave": {
+        "metilfenidato": true,
+        "ministerio da saude": true
+      },
+      "resposta_ok": true,
+      "resultado": "acerto",
+      "resposta_gerada": "O projeto de lei propõe incluir o medicamento metilfenidato no Sistema Único de Saúde (SUS) para o tratamento do Transtorno do Déficit de Atenção e Hiperatividade (TDAH). A responsabilidade por garantir o acesso ao metilfenidato será do Ministério da Saúde, que deverá adquirir e distribuir o medicamento ou repassar incentivos aos Estados e municípios para essa finalidade.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2374559",
+          "file_name": "PL_3642_2023_2374559.pdf",
+          "chunk_index": 0,
+          "score": 0.7969,
+          "trecho": "PROJETO DE LEI Nº de 2023 (DA SRA. DANIELA REINEHR) Dispõe sobre a incorporação obrigatória do medicamento metilfenidato para o tratamento do Transtorno do Déficit de Atenção e Hiperatividade (TDAH) no Sistema Único de Saúde (SUS) e dá outras providências. O CONGRESSO NACIONAL decreta: Art. 1º Fica "
+        },
+        {
+          "rank": 2,
+          "document_id": "2374559",
+          "file_name": "PL_3642_2023_2374559.pdf",
+          "chunk_index": 5,
+          "score": 0.777,
+          "trecho": "Nesse sentido, a incorporação obrigatória do medicamento metilfenidato é uma medida crucial para alcançar esse objetivo e garantir o acesso ao tratamento eficaz e adequado para o TDAH a todas as pessoas no Brasil. É papel do Estado garantir aos cidadãos o direito à saúde e o acesso a tratamento de q"
+        },
+        {
+          "rank": 3,
+          "document_id": "2374559",
+          "file_name": "PL_3642_2023_2374559.pdf",
+          "chunk_index": 1,
+          "score": 0.773,
+          "trecho": "gratuitamente aos pacientes que apresentarem prescrição médica e estiverem cadastrados no SUS. Art. 4º O Ministério da Saúde deverá implementar campanhas de capacitação e esclarecimento aos profissionais de saúde e ao público em geral sobre o diagnóstico de TDAH e uso adequado do medicamento metilfe"
+        },
+        {
+          "rank": 4,
+          "document_id": "2374559",
+          "file_name": "PL_3642_2023_2374559.pdf",
+          "chunk_index": 3,
+          "score": 0.7558,
+          "trecho": "cujo nome comercial é Ritalina, no tratamento do TDAH, e é por isso que se faz necessária a incorporação desse medicamento no SUS. Além disso, é possível encontrar diversas recomendações de entidades internacionais construídas considerando dezenas de ensaios clínicos randomizados (ECRs) que atestam "
+        },
+        {
+          "rank": 5,
+          "document_id": "2374559",
+          "file_name": "PL_3642_2023_2374559.pdf",
+          "chunk_index": 2,
+          "score": 0.7313,
+          "trecho": "JUSTIFICATIVA O Transtorno do Déficit de Atenção e Hiperatividade (TDAH) é uma condição neurobiológica que afeta crianças e adultos e pode ter sérios impactos na qualidade de vida dessas pessoas. O TDAH afeta aproximadamente 5% das crianças e adolescentes, e figura entre os transtornos mentais mais "
+        }
+      ],
+      "resposta_referencia": "O PL 3642/2023 inclui o metilfenidato no rol de medicamentos do SUS. O Ministério da Saúde garante o acesso, comprando e distribuindo o medicamento ou repassando incentivo a estados e municípios. O remédio seria gratuito para quem tiver prescrição médica e cadastro no SUS."
+    },
+    {
+      "id": "SAUDE-02",
+      "collection": "pln_cluster_0_saude",
+      "tipo": "direta",
+      "pergunta": "Para onde iria o dinheiro arrecadado com o Imposto Seletivo sobre cigarros e bebidas alcoólicas e para que ele seria usado?",
+      "proposicoes_esperadas": [
+        "PL 4353/2025"
+      ],
+      "posicao_pl_esperado": {
+        "2555423": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "será integralmente destinado ao Fundo Nacional de Saúde": true
+      },
+      "fatos_chave": {
+        "fundo nacional de saude": true,
+        "cancer": true
+      },
+      "resposta_ok": true,
+      "resultado": "acerto",
+      "resposta_gerada": "O dinheiro arrecadado com o Imposto Seletivo sobre cigarros e bebidas alcoólicas será integralmente destinado ao Fundo Nacional de Saúde. Essa arrecadação será utilizada para o financiamento de ações e serviços públicos de saúde voltados à prevenção e ao tratamento do câncer, assim como ao enfrentamento de outras doenças relacionadas ao uso dessas substâncias. O objetivo é melhorar a saúde pública e reduzir os impactos negativos que o consumo de produtos fumígenos e bebidas alcoólicas pode causar à população.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2555423",
+          "file_name": "PL_4353_2025_2555423.pdf",
+          "chunk_index": 1,
+          "score": 0.6396,
+          "trecho": "prevenção e ao tratamento do câncer, bem como de outras doenças relacionadas ao uso dessas substâncias. Art. 2º. A arrecadação com o Imposto Seletivo, previsto no art. 153, VIII da Constituição Federal, com produtos fumígenos e bebidas alcoólicas será integralmente destinado ao Fundo Nacional de Saú"
+        },
+        {
+          "rank": 2,
+          "document_id": "2555423",
+          "file_name": "PL_4353_2025_2555423.pdf",
+          "chunk_index": 0,
+          "score": 0.6021,
+          "trecho": "CÂMARA DOS DEPUTADOS Gabinete do Deputado Eduardo da Fonte PROJETO DE LEI COMPLEMENTAR Nº , DE 2025. (Do Senhor Eduardo da Fonte) Estabelece que a arrecadação do Imposto Seletivo (Imposto do Pecado) com cigarros, demais produtos fumígenos e bebidas alcoólicas seja vinculada ao Fundo Nacional de Saúd"
+        },
+        {
+          "rank": 3,
+          "document_id": "2555423",
+          "file_name": "PL_4353_2025_2555423.pdf",
+          "chunk_index": 4,
+          "score": 0.5604,
+          "trecho": "será vinculado ao Fundo Nacional de Saúde para custeio de ações e serviços públicos de saúde voltados à prevenção e ao enfrentamento do câncer, bem como de outras doenças decorrentes do uso dessas substâncias. § 4º-B O produto da arrecadação do imposto previsto no art. 153, inciso III, da Constituiç"
+        },
+        {
+          "rank": 4,
+          "document_id": "2555423",
+          "file_name": "PL_4353_2025_2555423.pdf",
+          "chunk_index": 10,
+          "score": 0.5335,
+          "trecho": "saúde da população, nos termos do inciso III do art. 156 da Lei nº 5.172, de 25 de outubro de 1966 – Código Tributário Nacional. Parágrafo único. O Poder Executivo regulamentará este artigo no prazo máximo de 90 dias, contado da publicação desta Lei Complementar, sob pena de responsabilidade pela om"
+        },
+        {
+          "rank": 5,
+          "document_id": "2555423",
+          "file_name": "PL_4353_2025_2555423.pdf",
+          "chunk_index": 11,
+          "score": 0.5151,
+          "trecho": "Este PLP, em sintonia com o art. 167, IV, da Constituição Federal, entretanto, tem um foco específico: direcionar 100% da arrecadação do IS incidente sobre produtos fumígenos e bebidas alcoólicas para o Fundo Nacional de Saúde (FNS), destinando os valores ao financiamento de ações e *CD258876686000*"
+        }
+      ],
+      "resposta_referencia": "Pelo PL 4353/2025 (projeto de lei complementar), toda a arrecadação do Imposto Seletivo sobre produtos fumígenos e bebidas alcoólicas iria para o Fundo Nacional de Saúde. O dinheiro financiaria, no SUS, a prevenção e o tratamento do câncer e de outras doenças ligadas ao uso dessas substâncias."
+    },
+    {
+      "id": "SAUDE-03",
+      "collection": "pln_cluster_0_saude",
+      "tipo": "detalhe",
+      "pergunta": "Em caso de suspeita de câncer, em quanto tempo os resultados dos exames devem ser entregues ao paciente, segundo o projeto que altera a Lei 12.732/2012?",
+      "proposicoes_esperadas": [
+        "PL 3063/2022"
+      ],
+      "posicao_pl_esperado": {
+        "2345177": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "os resultados dos exames realizados deverão ser entregues ao paciente no prazo máximo de 30 (trinta) dias": true
+      },
+      "fatos_chave": {
+        "30 dias|trinta dias|30 (trinta) dias": true
+      },
+      "resposta_ok": true,
+      "resultado": "acerto",
+      "resposta_gerada": "Segundo o projeto que altera a Lei nº 12.732/2012, os resultados dos exames realizados em caso de suspeita de câncer devem ser entregues ao paciente no prazo máximo de 30 dias. Essa proposta visa garantir que os pacientes recebam seus resultados de forma mais rápida, evitando a grande variação de tempo que atualmente pode ocorrer, onde alguns pacientes recebem os resultados em apenas dois dias enquanto outros podem esperar até oito meses.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2345177",
+          "file_name": "PL_3063_2022_2345177.pdf",
+          "chunk_index": 6,
+          "score": 0.7901,
+          "trecho": "a exigência do Ministério da Saúde de que todos dos registros de novos casos de câncer sejam feitos pelo sistema de Informação do Câncer – Siscan. Nesse sentido, proponho alteração na Lei nº 12.732, de 2012, para deixar claro que o prazo de 60 dias para início do tratamento contar-se-á a partir do d"
+        },
+        {
+          "rank": 2,
+          "document_id": "2345177",
+          "file_name": "PL_3063_2022_2345177.pdf",
+          "chunk_index": 2,
+          "score": 0.7518,
+          "trecho": "§ 5º No caso do § 3º, os resultados dos exames realizados deverão ser entregues ao paciente no prazo máximo de 30 (trinta) dias. § 6º Durante os atendimentos dos pacientes com neoplasia maligna e nos casos em que a principal hipótese diagnóstica seja a de neoplasia maligna, os profissionais de saúde"
+        },
+        {
+          "rank": 3,
+          "document_id": "2345177",
+          "file_name": "PL_3063_2022_2345177.pdf",
+          "chunk_index": 3,
+          "score": 0.7381,
+          "trecho": "Sistema Único de Saúde (SUS) tenha seu tratamento oncológico iniciado em até, no máximo, 60 dias após o diagnóstico. Esse prazo foi determinado porque quanto mais rápido a terapia começar, maior a probabilidade de a doença ser eliminada. A Lei nº 12.732, de 2012, ainda prevê que, nos casos em que a "
+        },
+        {
+          "rank": 4,
+          "document_id": "2345177",
+          "file_name": "PL_3063_2022_2345177.pdf",
+          "chunk_index": 7,
+          "score": 0.7137,
+          "trecho": "receber o resultado. Como consequência dessa lacuna, existem pacientes que recebem o resultado em dois dias, e outros que precisam esperar oito meses para serem diagnosticados.4 2 https://www.cnnbrasil.com.br/saude/657-das-mulheres-com-cancer-de-mama-esperam-mais-de-60-dias- por-tratamento-no-sus/ 3"
+        },
+        {
+          "rank": 5,
+          "document_id": "2341786",
+          "file_name": "PL_2952_2022_2341786.pdf",
+          "chunk_index": 29,
+          "score": 0.6617,
+          "trecho": "público, e uma atuação integrada e eficaz para rastreamento e diagnóstico, levando a um tratamento adequado e oportuno. Auditoria recente do Tribunal de Contas da União constatou que o Sistema Único de Saúde (SUS) não tem conseguido um bom resultado no combate ao câncer. Mais da metade dos diagnósti"
+        }
+      ],
+      "resposta_referencia": "O PL 3063/2022 fixa o prazo máximo de 30 dias para entregar ao paciente os resultados dos exames feitos em caso de suspeita de neoplasia maligna."
+    },
+    {
+      "id": "SEG-01",
+      "collection": "pln_cluster_1_seguranca",
+      "tipo": "detalhe",
+      "pergunta": "Qual projeto permite que o delegado de polícia recorra quando medidas cautelares são negadas durante a investigação, e em quais hipóteses do Código de Processo Penal?",
+      "proposicoes_esperadas": [
+        "PL 4689/2024"
+      ],
+      "posicao_pl_esperado": {
+        "2475830": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "nos casos do art. 581, V, VIII, X e XIII, do Decreto-Lei nº 3.689": true
+      },
+      "fatos_chave": {
+        "4689/2024": true,
+        "581": true
+      },
+      "resposta_ok": true,
+      "resultado": "acerto",
+      "resposta_gerada": "O projeto que permite que o delegado de polícia recorra do indeferimento de medidas cautelares durante a investigação criminal é o Projeto de Lei nº 4689/2024, apresentado pelo Deputado Delegado Marcelo Freitas. Esse projeto altera a Lei nº 12.830, de 20 de junho de 2013, para conceder ao delegado a prerrogativa de interpor recurso em situações específicas.\n\nAs hipóteses em que o delegado pode recorrer estão previstas no artigo 581 do Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941). As situações mencionadas no projeto incluem os incisos V, VIII, X e XIII desse artigo, que tratam de:\n\n- V: decisões que versam sobre a prisão temporária\n- VIII: decisões que versam sobre a prisão preventiva\n- X: decisões que versam sobre a busca e apreensão domiciliar\n- XIII: decisões que versam sobre outras medidas cautelares que possam ser solicitadas.\n\nAssim, o projeto visa garantir que o delegado, como responsável pela investigação, tenha a possibilidade de contestar decisões que possam impactar a eficácia da persecução criminal.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2475830",
+          "file_name": "PL_4689_2024_2475830.pdf",
+          "chunk_index": 0,
+          "score": 0.6932,
+          "trecho": "CÂMARA DOS DEPUTADOS Gabinete do Deputado DELEGADO MARCELO FREITAS – União/MG PROJETO DE LEI Nº , DE 2024 (Do Sr. DELEGADO MARCELO FREITAS) Altera a Lei nº 12.830, de 20 de junho de 2013, para possibilitar que o delegado de polícia recorra do indeferimento de medidas cautelares no curso da investiga"
+        },
+        {
+          "rank": 2,
+          "document_id": "2475830",
+          "file_name": "PL_4689_2024_2475830.pdf",
+          "chunk_index": 2,
+          "score": 0.672,
+          "trecho": "CÂMARA DOS DEPUTADOS Gabinete do Deputado DELEGADO MARCELO FREITAS – União/MG 2 Considerando que o delegado de polícia está à frente das investigações e é o agente público que de fato conhece as necessidades e peculiaridades de cada caso, se faz necessário que o delegado tenha a prerrogativa de reco"
+        },
+        {
+          "rank": 3,
+          "document_id": "2475830",
+          "file_name": "PL_4689_2024_2475830.pdf",
+          "chunk_index": 1,
+          "score": 0.6401,
+          "trecho": "curso da investigação criminal de sua competência, nos casos do art. 581, V, VIII, X e XIII, do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal). ” (NR) Art. 3º Esta lei entra em vigor na data de sua publicação. JUSTIFICAÇÃO O inquérito policial é essencial a instrução do pro"
+        },
+        {
+          "rank": 4,
+          "document_id": "2596460",
+          "file_name": "PL_6400_2025_2596460.pdf",
+          "chunk_index": 5,
+          "score": 0.6098,
+          "trecho": "de outra medida cautelar, sendo o prazo peremptório; II – designar audiência de custódia no mesmo prazo, quando houver prisão em flagrante. § 1º Presumem-se presentes os requisitos da prisão preventiva quando o descumprimento: I – envolver ameaça grave, emprego de violência física ou uso de substânc"
+        },
+        {
+          "rank": 5,
+          "document_id": "2596460",
+          "file_name": "PL_6400_2025_2596460.pdf",
+          "chunk_index": 7,
+          "score": 0.6065,
+          "trecho": "de custódia, sempre que possível. § 6º O descumprimento do monitoramento sujeitará a pena cumulativa ao art. 24-A.” “Art. 24-D. Os tribunais de justiça garantirão prioridade absoluta à tramitação dos processos relacionados ao art. 24-A e ao descumprimento de medidas protetivas, inclusive para fins d"
+        }
+      ],
+      "resposta_referencia": "O PL 4689/2024 altera a Lei 12.830/2013 para que o delegado possa interpor recurso, durante a investigação, nos casos do art. 581, incisos V, VIII, X e XIII, do Código de Processo Penal."
+    },
+    {
+      "id": "SEG-02",
+      "collection": "pln_cluster_1_seguranca",
+      "tipo": "direta",
+      "pergunta": "O que é o Protocolo Mulher Segura e em quais tipos de estabelecimento ele deve ser adotado?",
+      "proposicoes_esperadas": [
+        "PL 366/2023"
+      ],
+      "posicao_pl_esperado": {
+        "2347288": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "a ser adotado por hotéis, casas de espetáculos de qualqu er natureza, bares, boates, motéis, restaurantes": true
+      },
+      "fatos_chave": {
+        "hotel|hoteis": true,
+        "bares": true,
+        "boates": true,
+        "restaurantes": true
+      },
+      "resposta_ok": true,
+      "resultado": "acerto",
+      "resposta_gerada": "O Protocolo Mulher Segura é uma legislação proposta que estabelece diretrizes para a atuação e prevenção da violência sexual contra mulheres em ambientes de entretenimento, hospedagem e lazer, tanto públicos quanto privados. O objetivo é garantir a segurança das mulheres nesses locais e assegurar que haja procedimentos adequados para lidar com situações de violência sexual.\n\nEste protocolo deve ser adotado em diversos tipos de estabelecimentos, incluindo:\n\n- Hotéis\n- Casas de espetáculos de qualquer natureza\n- Bares\n- Boates\n- Motéis\n- Restaurantes\n- Eventos públicos ou privados\n\nEsses locais devem implementar as medidas previstas no protocolo para garantir a proteção e o suporte às vítimas de violência sexual, além de serem responsáveis pela capacitação de seus funcionários para prestar o auxílio necessário.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2347288",
+          "file_name": "PL_366_2023_2347288.pdf",
+          "chunk_index": 0,
+          "score": 0.6843,
+          "trecho": "PROJETO DE LEI Nº , DE 2023 (Da Deputada Delegada Ione) Dispõe sobre o Protocolo Mulher Segura de atuação e de prevenção a ser adotado em ambientes de entretenimento, hospedagem, e de lazer - públicos e privados - onde ocorram situações configuradoras de violência sexual contra as mulheres, e dá out"
+        },
+        {
+          "rank": 2,
+          "document_id": "2347288",
+          "file_name": "PL_366_2023_2347288.pdf",
+          "chunk_index": 3,
+          "score": 0.6773,
+          "trecho": "VI – Proceder de imediato à abordagem do agressor, se possível, separando -o do local onde estiver a vítima, possibilitan do a necessária abordagem pelos agentes de segurança pública; VII – Buscar sempre conferir máxima efetividade à decisão manifestada pela vítima, tendo em conta sua autonomia ; VI"
+        },
+        {
+          "rank": 3,
+          "document_id": "2347288",
+          "file_name": "PL_366_2023_2347288.pdf",
+          "chunk_index": 4,
+          "score": 0.6528,
+          "trecho": "inclusive terceirizados, para socorrer e encaminhar adequadamente as vítimas de violência sexual, receberão o Selo Mulher Segura . Parágrafo único . Perderá o Selo Mulher Segura o estabelecimento ou a empresa de eventos que, diante da ocorrência de violência sexual, deixar de cumprir, adequadamente,"
+        },
+        {
+          "rank": 4,
+          "document_id": "2347288",
+          "file_name": "PL_366_2023_2347288.pdf",
+          "chunk_index": 6,
+          "score": 0.5908,
+          "trecho": "possibilitando, de forma imediata, a execução dos devidos encaminhamentos para o amparo do Poder Público e para investigação do ocorrido. Desta forma, os procedimentos adotados serão capazes de contribuir para que a materialidade do crime de estupro, por exemplo, seja colhida de imediato e contribui"
+        },
+        {
+          "rank": 5,
+          "document_id": "2548441",
+          "file_name": "PL_4053_2025_2548441.pdf",
+          "chunk_index": 1,
+          "score": 0.584,
+          "trecho": "científica ou ambiental. Art. 2º Estão obrigados ao cumprimento das disposições desta Lei: I–hotéis,motéis,pousadasedemaismeiosde hospedagem; II–portos,terminaishidroviários,rodoviáriose aeroportos; III– empresas prestadoras de serviços de transporte de passageiros, urbanos, intermunicipais, interes"
+        }
+      ],
+      "resposta_referencia": "É um protocolo de atuação e prevenção contra a violência sexual contra mulheres, criado pelo PL 366/2023. Deve ser adotado por hotéis, casas de espetáculos, bares, boates, motéis, restaurantes e eventos públicos ou privados."
+    },
+    {
+      "id": "SEG-03",
+      "collection": "pln_cluster_1_seguranca",
+      "tipo": "detalhe",
+      "pergunta": "O que o projeto do aplicativo de denúncia de abuso sexual contra crianças exige dos fabricantes de smartphones e tablets?",
+      "proposicoes_esperadas": [
+        "PL 2427/2024"
+      ],
+      "posicao_pl_esperado": {
+        "2441318": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "deverão, obrigatoriamente, incluir o aplicativo de denúncia mencionado no Art. 2º como um aplicativo nativo em seus dispositivos": false
+      },
+      "fatos_chave": {
+        "nativo|pre-instalado|pre instalado|instalacao obrigatoria": true
+      },
+      "resposta_ok": true,
+      "resultado": "acerto",
+      "resposta_gerada": "O projeto do aplicativo de denúncia de abuso sexual contra crianças e adolescentes estabelece algumas exigências para os fabricantes e desenvolvedores de smartphones e tablets. Essas exigências incluem:\n\n1. **Pré-instalação do aplicativo**: Os fabricantes devem garantir que o aplicativo de denúncia esteja pré-instalado nos dispositivos vendidos no território nacional, e ele não pode ser removido pelo usuário final.\n\n2. **Atualizações regulares**: É necessário que os fabricantes assegurem que o aplicativo seja atualizado regularmente, de acordo com as versões disponibilizadas pela União.\n\nEssas medidas visam garantir que o aplicativo esteja amplamente disponível e acessível a todas as crianças e adolescentes, permitindo que possam denunciar casos de violência e abusos de forma rápida e discreta.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2441318",
+          "file_name": "PL_2427_2024_2441318.pdf",
+          "chunk_index": 1,
+          "score": 0.7826,
+          "trecho": "aplicativo para denúncia de casos de abusos e violência sexual contra crianças e adolescentes, contendo: I - telefones e meios de contatos necessários para que a criança ou adolescente possa entrar em contato com as autoridades responsáveis ou conselheiros tutelares; II - informações sobre direitos "
+        },
+        {
+          "rank": 2,
+          "document_id": "2441318",
+          "file_name": "PL_2427_2024_2441318.pdf",
+          "chunk_index": 3,
+          "score": 0.7158,
+          "trecho": "CÂMARA DOS DEPUTADOS Deputado Dr. Victor Linhalis § 1º Os fabricantes e desenvolvedores deverão garantir que o aplicativo esteja pré-instalado e não possa ser removido pelo usuário final. § 2º Os fabricantes e desenvolvedores deverão assegurar que o aplicativo seja atualizado regularmente, conforme "
+        },
+        {
+          "rank": 3,
+          "document_id": "2441318",
+          "file_name": "PL_2427_2024_2441318.pdf",
+          "chunk_index": 4,
+          "score": 0.6817,
+          "trecho": "eficaz para a população denunciar casos de violência e abusos, promovendo a celeridade na apuração dos fatos e a proteção das vítimas. O modelo do aplicativo Infância Segura, desenvolvido pelo Tribunal de Justiça do Espírito Santo, tem se mostrado uma iniciativa exitosa, proporcionando um canal dire"
+        },
+        {
+          "rank": 4,
+          "document_id": "2441318",
+          "file_name": "PL_2427_2024_2441318.pdf",
+          "chunk_index": 0,
+          "score": 0.6632,
+          "trecho": "CÂMARA DOS DEPUTADOS Deputado Dr. Victor Linhalis PROJETO DE LEI N.º /2024 (Do Sr. DR. VICTOR LINHALIS) Ementa: Dispõe sobre a criação de canal de denúncia por aplicativo para facilitar a denúncia de casos de abusos e violência sexual contra crianças e adolescentes, e torna obrigatória a instalação "
+        },
+        {
+          "rank": 5,
+          "document_id": "2441318",
+          "file_name": "PL_2427_2024_2441318.pdf",
+          "chunk_index": 5,
+          "score": 0.6491,
+          "trecho": "de abusos e violência sexual possa ser feita de forma rápida e discreta, independentemente do conhecimento tecnológico do usuário. Além disso, a implementação do aplicativo contribuirá para a conscientização da população sobre a importância da denúncia e sobre os direitos das crianças e adolescentes"
+        }
+      ],
+      "resposta_referencia": "O PL 2427/2024 obriga os fabricantes e desenvolvedores de sistemas operacionais de smartphones e tablets vendidos no Brasil a incluir o aplicativo de denúncia como aplicativo nativo nos aparelhos."
+    },
+    {
+      "id": "AMB-01",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "tipo": "direta",
+      "pergunta": "Em quais municípios ficaria a Área de Proteção Ambiental de Canavieiras e qual seria a sua área aproximada?",
+      "proposicoes_esperadas": [
+        "PL 2381/2021"
+      ],
+      "posicao_pl_esperado": {
+        "2288806": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "com uma área aproximada de 100.645,85 ha": true
+      },
+      "fatos_chave": {
+        "belmonte": true,
+        "una": true,
+        "100.645|100 mil|100645": true
+      },
+      "resposta_ok": true,
+      "resultado": "acerto",
+      "resposta_gerada": "A Área de Proteção Ambiental de Canavieiras ficaria localizada nos Municípios de Canavieiras, Belmonte e Una, no Estado da Bahia. A área aproximada dessa proteção ambiental seria de 100.645,85 hectares, o que corresponde a cem mil, seiscentos e quarenta e cinco hectares e oitenta e cinco centiares.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2288806",
+          "file_name": "PL_2381_2021_2288806.pdf",
+          "chunk_index": 0,
+          "score": 0.6956,
+          "trecho": "PROJETO DE LEI Nº , DE 2021 (Do Sr. Uldurico Junior ) Dispõe sobre a criação da Área de Proteção Ambiental de Canavieiras, localizada nos Municípios de Canavieiras, Belmonte e Una, no Estado da Bahia. O Congresso Nacional decreta: Art. 1º Esta Lei cria Área de Proteção Ambiental, localizada nos Muni"
+        },
+        {
+          "rank": 2,
+          "document_id": "2288806",
+          "file_name": "PL_2381_2021_2288806.pdf",
+          "chunk_index": 6,
+          "score": 0.6247,
+          "trecho": "segue por uma reta de azimute 305°47'20” e distância aproximada de 2.864m até o ponto 18, de coordenadas geográficas aproximadas 38°56'32,17''Wgr e 15°47'37, 10''S, localizado no fundo das áreas úmidas da região dos campinhos; deste, segue, contornando as áreas úmidas, por uma reta de azimute 350°58"
+        },
+        {
+          "rank": 3,
+          "document_id": "2288806",
+          "file_name": "PL_2381_2021_2288806.pdf",
+          "chunk_index": 18,
+          "score": 0.6155,
+          "trecho": "Art. 4º Esta Lei entra em vigor na data de sua publicação. JUSTIFICAÇÃO Este projeto de lei tem como objetivo criar Área de Proteção Ambiental – APA - nas regiões de Canavieiras, Belmonte e Una, no Estado da Bahia, com uma área aproximada de 100.645,85 ha (cem mil, seiscentos e quarenta e cinco hect"
+        },
+        {
+          "rank": 4,
+          "document_id": "2288806",
+          "file_name": "PL_2381_2021_2288806.pdf",
+          "chunk_index": 21,
+          "score": 0.529,
+          "trecho": "econômico, o que se consolida com a garantia prevista em outro dispositivo constitucional: Art. 170. A ordem econômica, fundada na valorização do trabalho humano e na livre iniciativa, tem por fim assegurar a todos existência digna, conforme os ditames da justiça social, observados os seguintes prin"
+        },
+        {
+          "rank": 5,
+          "document_id": "2288806",
+          "file_name": "PL_2381_2021_2288806.pdf",
+          "chunk_index": 22,
+          "score": 0.5252,
+          "trecho": "área como reserva extrativista é mais lesiva ao povo dessa região do que sua transformação em Área de Proteção Ambiental – APA. É sabido que essa região da Bahia se destaca pelas belezas naturais, sendo ideal para a exploração turística, tornando -se uma fonte de renda considerável em todo o Estado."
+        }
+      ],
+      "resposta_referencia": "Pelo PL 2381/2021, a APA ficaria nos municípios de Canavieiras, Belmonte e Una, na Bahia, com área aproximada de 100.645,85 hectares."
+    },
+    {
+      "id": "AMB-02",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "tipo": "detalhe",
+      "pergunta": "Qual pena um projeto propõe para quem provocar incêndio em Unidade de Conservação, e qual seria a pena se o crime fosse culposo?",
+      "proposicoes_esperadas": [
+        "PL 5809/2023"
+      ],
+      "posicao_pl_esperado": {
+        "2408689": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "Pena: reclusão, de dois a seis anos, e multa. § 1º Se o crime é culposo, a pena é de detenção, de um a três anos, e multa.": true
+      },
+      "fatos_chave": {
+        "dois a seis anos|2 a 6 anos": true,
+        "um a tres anos|1 a 3 anos": true
+      },
+      "resposta_ok": true,
+      "resultado": "acerto",
+      "resposta_gerada": "O projeto de lei proposto pelo Dep. Pedro Aihara estabelece as seguintes penas para quem provocar incêndio em uma Unidade de Conservação de Proteção Integral ou em uma Unidade de Conservação de Uso Sustentável:\n\n1. **Se o crime for doloso (intencional)**: A pena prevista é de reclusão, de dois a seis anos, e multa.\n  \n2. **Se o crime for culposo (sem intenção)**: A pena é de detenção, de um a três anos, e multa.\n\nAlém disso, o responsável pelo dano é obrigado a arcar com os custos de recuperação da área afetada. Essa proposta visa endurecer as penalidades para proteger o meio ambiente e as unidades de conservação.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2408689",
+          "file_name": "PL_5809_2023_2408689.pdf",
+          "chunk_index": 0,
+          "score": 0.6933,
+          "trecho": "CÂMARA DOS DEPUTADOS Gabinete Dep. Federal PEDRO AIHARA - MG PROJETO DE LEI Nº , DE 2023 (Do Sr. PEDRO AIHARA) Cria o tipo penal de incêndio em Unidade de Conservação de Proteção Integral ou em Unidade de Conservação de Uso Sustentável. O Congresso Nacional decreta: Art. 1º Esta lei altera a Lei nº "
+        },
+        {
+          "rank": 2,
+          "document_id": "2408689",
+          "file_name": "PL_5809_2023_2408689.pdf",
+          "chunk_index": 2,
+          "score": 0.678,
+          "trecho": "2 CÂMARA DOS DEPUTADOS Gabinete Dep. Federal PEDRO AIHARA - MG Unidade de Conservação de Proteção Integral ou em Unidade de Conservação de Uso Sustentável. Não se desconhece que o atual art. 40 da Lei nº 9.605/1998 já pune a conduta de causar dano direto ou indireto a essas unidades de conservação. "
+        },
+        {
+          "rank": 3,
+          "document_id": "2408689",
+          "file_name": "PL_5809_2023_2408689.pdf",
+          "chunk_index": 1,
+          "score": 0.6466,
+          "trecho": "anos, e multa. § 2º O responsável pelo dano deverá arcar com os custos de recuperação da área afetada.” Art. 3º Esta lei entra em vigor na data de sua publicação. JUSTIFICAÇÃO O presente projeto de lei tem por objetivo criar um tipo penal específico para punir adequadamente o indivíduo que provocar "
+        },
+        {
+          "rank": 4,
+          "document_id": "2408689",
+          "file_name": "PL_5809_2023_2408689.pdf",
+          "chunk_index": 3,
+          "score": 0.5486,
+          "trecho": "significativos. Adicionalmente, deve-se ressaltar que a proteção às unidades de conservação beneficia toda a sociedade, incluindo as futuras gerações. Portanto, aplicar penas mais severas para incêndios nessas unidades reflete a gravidade dos impactos causados, o que, além de servir como um elemento"
+        },
+        {
+          "rank": 5,
+          "document_id": "2439347",
+          "file_name": "PL_2269_2024_2439347.pdf",
+          "chunk_index": 0,
+          "score": 0.5141,
+          "trecho": "CÂMARA DOS DEPUTADOS GABINETE DO DEPUTADO CÉLIO STUDART PROJETO DE LEI N. , DE 2024 (do Sr. Célio Studart) Insere parágrafo único no art. 60 na Lei 9.605, de 12 de fevereiro de 1998, para penalizar quem dá causa à divulgação, organização e atos correlatos de evento de grande porte sem licença ou aut"
+        }
+      ],
+      "resposta_referencia": "O PL 5809/2023 cria o art. 40-B na Lei de Crimes Ambientais, com pena de reclusão de dois a seis anos e multa. Se o crime for culposo, a pena é de detenção de um a três anos e multa. O responsável também paga a recuperação da área."
+    },
+    {
+      "id": "AMB-03",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "tipo": "detalhe",
+      "pergunta": "Quais critérios o projeto sobre o pau-brasil impõe para a exploração de florestas plantadas e o comércio de artefatos da espécie?",
+      "proposicoes_esperadas": [
+        "PL 3284/2024"
+      ],
+      "posicao_pl_esperado": {
+        "2454666": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "vedação da extração ou utilização de madeira de árvores com idade inferior a 30 (trinta) anos": false
+      },
+      "fatos_chave": {
+        "30 anos|30 (trinta) anos|trinta anos": false,
+        "rastreabilidade": false,
+        "replantio": false
+      },
+      "resposta_ok": false,
+      "resultado": "erro",
+      "resposta_gerada": "O projeto de lei sobre o pau-brasil (Paubrasilia echinata) impõe critérios específicos para a exploração de florestas plantadas e o comércio de artefatos produzidos a partir dessa espécie. De acordo com o Art. 3º do projeto, os principais critérios são:\n\n1. **Utilização Exclusiva de Árvores Cultivadas**: A exploração deve ser realizada exclusivamente com árvores que foram cultivadas em sistemas agroflorestais ou que tenham se originado de plantios comerciais devidamente registrados e licenciados.\n\nEsses critérios visam garantir a preservação da espécie, promover o manejo sustentável e assegurar que a exploração e o comércio ocorram de forma controlada e legal. Além disso, o projeto enfatiza a importância de respeitar as disposições legais e regulamentares aplicáveis.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2454666",
+          "file_name": "PL_3284_2024_2454666.pdf",
+          "chunk_index": 1,
+          "score": 0.7798,
+          "trecho": "quaisquer artefatos produzidos a partir da espécie deverão observar o disposto no art. 35 da Lei nº 12.651, de 25 de maio de 2012. Art. 3º Sem prejuízo das disposições legais e regulamentares aplicáveis, a exploração de floresta plantada de pau- brasil (Paubrasilia echinata ) ou o comércio de quaisq"
+        },
+        {
+          "rank": 2,
+          "document_id": "2454666",
+          "file_name": "PL_3284_2024_2454666.pdf",
+          "chunk_index": 10,
+          "score": 0.6989,
+          "trecho": "sérios do país, que atuam de acordo com as regras. Para que se garanta a permanência da espécie e de seus usos tradicionais, é necessário, sobretudo, fortalecer medidas de controle e fiscalização, além de injetar investimentos em pesquisa. Medidas como mapeamento dos estoques de madeira, proteção da"
+        },
+        {
+          "rank": 3,
+          "document_id": "2454666",
+          "file_name": "PL_3284_2024_2454666.pdf",
+          "chunk_index": 0,
+          "score": 0.6968,
+          "trecho": "C Â M A R A D O S D E P U T A D O S PROJETO DE LEI Nº , DE 2024 (Do Sr. EVAIR VIEIRA DE MELO) Dispõe sobre a proteção, o manejo sustentável e a utilização controlada do pau-brasil (Paubrasilia echinata) e institui a Política Nacional de Conservação do pau-brasil (PNCPB). O Congresso Nacional decreta"
+        },
+        {
+          "rank": 4,
+          "document_id": "2454666",
+          "file_name": "PL_3284_2024_2454666.pdf",
+          "chunk_index": 12,
+          "score": 0.6898,
+          "trecho": "6 O presente Projeto de Lei objetiva, portanto, impulsionar a revisão normativa e o fortalecimento da estrutura fiscalizatória para a exploração e o comércio do pau-brasil, espécie de relevância singular, nos aspectos cultural, econômico e ambiental. Pretende-se lançar luz sobre a necessidade de se "
+        },
+        {
+          "rank": 5,
+          "document_id": "2454666",
+          "file_name": "PL_3284_2024_2454666.pdf",
+          "chunk_index": 7,
+          "score": 0.6859,
+          "trecho": "espécie no Anexo II da CITES (Convenção sobre o Comércio Internacional das Espécies da Fauna e Flora Selvagens Ameaçadas de Extinção), que regula o comércio internacional de espécies ameaçadas. Atualmente, portanto, o uso do pau-brasil para confecção de instrumentos não é proibido, mas deve obedecer"
+        }
+      ],
+      "resposta_referencia": "O PL 3284/2024 exige: uso só de árvores de sistemas agroflorestais ou de plantios comerciais registrados e licenciados; comprovação de replantio e manutenção das novas árvores; proibição de usar madeira de árvores com menos de 30 anos; e rastreabilidade da madeira da extração até o produto final."
+    },
+    {
+      "id": "EDU-01",
+      "collection": "pln_cluster_3_educacao",
+      "tipo": "detalhe",
+      "pergunta": "Por qual índice e em que momento o valor per capita do Programa Nacional de Alimentação Escolar (PNAE) seria reajustado?",
+      "proposicoes_esperadas": [
+        "PL 1638/2022"
+      ],
+      "posicao_pl_esperado": {
+        "2327811": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "reajustados, anualmente, no primeiro mês de cada exercício, com base no Índice Nacional de Preços ao Consumidor Amplo (IPCA)": false
+      },
+      "fatos_chave": {
+        "ipca|indice nacional de precos ao consumidor amplo": true,
+        "primeiro mes": true
+      },
+      "resposta_ok": true,
+      "resultado": "acerto",
+      "resposta_gerada": "O valor per capita do Programa Nacional de Alimentação Escolar (PNAE) seria reajustado anualmente, no primeiro mês de cada exercício, com base no Índice Nacional de Preços ao Consumidor Amplo (IPCA). Essa proposta está detalhada no projeto de lei que altera a Lei nº 11.947, de 16 de junho de 2009. O objetivo é garantir que os valores repassados para a alimentação escolar acompanhem a inflação e os custos de alimentação atuais.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2327811",
+          "file_name": "PL_1638_2022_2327811.pdf",
+          "chunk_index": 2,
+          "score": 0.7528,
+          "trecho": "CÂMARA DOS DEPUTADOS JUSTIFICAÇÃO O projeto de lei vem dispor sobre o reajuste anual, no primeiro mês de cada exercício, do valor per capita do Programa Nacional de Alimentação Escolar – PNAE com base no Índice Nacional de Preços ao Consumidor Amplo – IPCA. Destinado aos alunos da educação básica (e"
+        },
+        {
+          "rank": 2,
+          "document_id": "2327811",
+          "file_name": "PL_1638_2022_2327811.pdf",
+          "chunk_index": 3,
+          "score": 0.6958,
+          "trecho": "financeiros de caráter suplementar efetuados em 10 parcelas mensais para a cobertura de 200 dias letivos, conforme o número de matriculados em cada rede de ensino. Em junho de 2022, a Folha de SP2 criticou os baixos valores repassados por aluno. Segundo a notícia, uma rede de instituições redigiu um"
+        },
+        {
+          "rank": 3,
+          "document_id": "2327811",
+          "file_name": "PL_1638_2022_2327811.pdf",
+          "chunk_index": 0,
+          "score": 0.6912,
+          "trecho": "CÂMARA DOS DEPUTADOS PROJETO DE LEI Nº , DE 2022. (Do Sr. Aureo Ribeiro) Altera a Lei nº 11.947, de 16 de junho de 2009, para dispor sobre o reajuste anual do valor per capita do Programa Nacional de Alimentação Escolar (PNAE) com base no Índice Nacional de Preços ao Consumidor Amplo (IPCA). O Congr"
+        },
+        {
+          "rank": 4,
+          "document_id": "2327811",
+          "file_name": "PL_1638_2022_2327811.pdf",
+          "chunk_index": 4,
+          "score": 0.6551,
+          "trecho": "a etapa e modalidade de ensino, por exemplo, R$ 1,07 para aluno em creche, 1FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO. Sobre o PNAE. Disponível em https://www.fnde.gov.br/index.php/programas/pnae/pnae-sobre-o-programa/pnae-sobre-o-pnae Acessado em 9/6/2022 2FOLHA DE SÃO PAULO. Governo Federal ig"
+        },
+        {
+          "rank": 5,
+          "document_id": "2327811",
+          "file_name": "PL_1638_2022_2327811.pdf",
+          "chunk_index": 5,
+          "score": 0.589,
+          "trecho": "CÂMARA DOS DEPUTADOS R$ 0,53 para aluno em pré-escola, e R$ 0,36 para aluno em Ensino fundamental e médio, segundo dados do Governo Federal. Como se observa, faz-se urgente a necessidade de reajuste desses valores a fim de garantir o bom funcionamento do programa e assegurar condições mínimas nutric"
+        }
+      ],
+      "resposta_referencia": "Pelo PL 1638/2022, os valores per capita do PNAE seriam reajustados todo ano, no primeiro mês de cada exercício, pelo IPCA acumulado dos doze meses anteriores."
+    },
+    {
+      "id": "EDU-02",
+      "collection": "pln_cluster_3_educacao",
+      "tipo": "direta",
+      "pergunta": "Como funcionaria o Programa Frequência Escolar Digital e quem poderia aderir a ele?",
+      "proposicoes_esperadas": [
+        "PL 2539/2024"
+      ],
+      "posicao_pl_esperado": {
+        "2442884": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "inserção de tecnologia de reconhecimento facial dos alunos nas entradas e saídas dos estabelecimentos de ensino": false,
+        "Os Estados e os Municípios poderão aderir ao Programa Frequência Escolar Digital, de forma voluntária": false
+      },
+      "fatos_chave": {
+        "reconhecimento facial": true,
+        "voluntaria": false,
+        "estados": false,
+        "municipios": false
+      },
+      "resposta_ok": false,
+      "resultado": "erro",
+      "resposta_gerada": "O Programa Frequência Escolar Digital tem como objetivo implementar uma abordagem moderna para monitorar a frequência dos alunos nas escolas de educação básica em todo o Brasil. Ele se baseia no uso de tecnologia de reconhecimento facial para registrar a entrada e a saída dos alunos, proporcionando um sistema mais eficiente e seguro de controle de frequência.\n\n### Funcionamento do Programa:\n1. **Aplicativo ou Ferramenta Digital**: O programa incluirá um aplicativo que permitirá a interação entre os alunos, suas famílias e os estabelecimentos de ensino. Entre as funcionalidades, estão:\n   - Notificações em tempo real sobre o acesso e a saída dos alunos da escola.\n   - Mensagens informativas de professores e outros profissionais da escola.\n   - Acompanhamento da agenda dos alunos, notas, atividades realizadas e outros assuntos relevantes.\n\n2. **Treinamento e Capacitação**: Será promovida a formação e o treinamento de professores, alunos e demais profissionais sobre as políticas e procedimentos relacionados à frequência digital.\n\n3. **Segurança dos Dados**: Os estabelecimentos de ensino que aderirem ao programa devem garantir a segurança dos dados pessoais dos alunos, pais, responsáveis e professores, seguindo as diretrizes estabelecidas.\n\n4. **Relatórios**: As escolas deverão emitir relatórios descrevendo as ocorrências de frequência e outros aspectos escolares relevantes.\n\n### Quem pode aderir:\nO programa é destinado a todos os estabelecimentos de ensino da educação básica, incluindo escolas públicas federais, estaduais, distritais e municipais. Além disso, entidades privadas, nacionais e internacionais também poderão se envolver, desde que respeitando as diretrizes do programa.\n\nEm resumo, o Programa Frequência Escolar Digital visa modernizar a gestão da frequência escolar, utilizando tecnologia, e está aberto à adesão de diversas instituições de ensino, garantindo a segurança e privacidade dos dados envolvidos.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2442884",
+          "file_name": "PL_2539_2024_2442884.pdf",
+          "chunk_index": 3,
+          "score": 0.7066,
+          "trecho": "II - identidade estudantil; III - formação e treinamento dos professores, alunos e demais profissionais que atuam na escola sobre as políticas e os procedimentos da frequência digital; IV - emissão de relatórios pelos estabelecimentos de ensino, com a descrição das ocorrências de frequência e outros"
+        },
+        {
+          "rank": 2,
+          "document_id": "2442884",
+          "file_name": "PL_2539_2024_2442884.pdf",
+          "chunk_index": 2,
+          "score": 0.6961,
+          "trecho": "CÂMARA DOS DEPUTADOS Gabinete da Deputada Dayany Bittencourt – União/CE pública federal, estadual, distrital e municipal, bem como com entidades privadas, nacionais e internacionais. Art. 3º O Programa Frequência Escolar Digital será estruturado com as seguintes funcionalidades e serviços, sem preju"
+        },
+        {
+          "rank": 3,
+          "document_id": "2442884",
+          "file_name": "PL_2539_2024_2442884.pdf",
+          "chunk_index": 5,
+          "score": 0.6829,
+          "trecho": "Ministério da Educação. Parágrafo único. Os Estados e Municípios deverão prestar contas anualmente de eventuais recursos públicos recebidos para a implementação e manutenção do Programa Frequência Escolar Digital. Art. 8º Esta lei entra em vigor na data de sua publicação. JUSTIFICAÇÃO O presente pro"
+        },
+        {
+          "rank": 4,
+          "document_id": "2442884",
+          "file_name": "PL_2539_2024_2442884.pdf",
+          "chunk_index": 1,
+          "score": 0.6715,
+          "trecho": "de suas respectivas Secretarias de Educação. § 1º A União, por meio de programas já em execução, e em colaboração com os Estados e os Municípios, deverá garantir a infraestrutura de internet e energia para viabilizar a implementação do Programa Frequência Escolar Digital. § 2º Para a execução do Pro"
+        },
+        {
+          "rank": 5,
+          "document_id": "2442884",
+          "file_name": "PL_2539_2024_2442884.pdf",
+          "chunk_index": 4,
+          "score": 0.6632,
+          "trecho": "CÂMARA DOS DEPUTADOS Gabinete da Deputada Dayany Bittencourt – União/CE termos da Lei nº 13.709, de 14 de agosto de 2018 – Lei Geral de Proteção de Dados Pessoais. Art. 5º O Ministério da Educação manterá e coordenará, em colaboração com os entes federados subnacionais, avaliação anual da eficácia d"
+        }
+      ],
+      "resposta_referencia": "O PL 2539/2024 cria o programa, que usa reconhecimento facial dos alunos nas entradas e saídas das escolas públicas de educação básica. Estados e municípios aderem de forma voluntária, pelas secretarias de educação, e a União garante a infraestrutura de internet e energia."
+    },
+    {
+      "id": "EDU-03",
+      "collection": "pln_cluster_3_educacao",
+      "tipo": "direta",
+      "pergunta": "Que adaptações nas provas do Enem são propostas para candidatos com Transtorno do Espectro Autista?",
+      "proposicoes_esperadas": [
+        "PL 4780/2024"
+      ],
+      "posicao_pl_esperado": {
+        "2477351": 1
+      },
+      "recuperacao_ok": true,
+      "evidencia_no_contexto": {
+        "eliminação e simplificação de figuras de linguagem e metáforas que possam dificultar a interpretação de texto": true
+      },
+      "fatos_chave": {
+        "figuras de linguagem|metaforas": true,
+        "tempo": false
+      },
+      "resposta_ok": false,
+      "resultado": "erro",
+      "resposta_gerada": "As propostas de adaptações nas provas do Exame Nacional do Ensino Médio (Enem) para candidatos com Transtorno do Espectro Autista (TEA) incluem:\n\n1. **Eliminação e simplificação de figuras de linguagem e metáforas**: Isso visa facilitar a interpretação de texto, já que pessoas com TEA podem ter dificuldades em compreender expressões figurativas.\n\n2. **Adaptações no conteúdo, linguagem e apresentação gráfica**: O objetivo é garantir que a avaliação seja mais acessível, levando em consideração as especificidades cognitivas e sensoriais dos candidatos com TEA.\n\nEssas adaptações são fundamentais para promover a equidade e a acessibilidade educacional, garantindo que todos os estudantes tenham oportunidades justas de demonstrar seus conhecimentos.",
+      "processed_by": "local",
+      "trechos_recuperados": [
+        {
+          "rank": 1,
+          "document_id": "2477351",
+          "file_name": "PL_4780_2024_2477351.pdf",
+          "chunk_index": 5,
+          "score": 0.7516,
+          "trecho": "JUSTIFICATIVA A presente proposta visa assegurar o direito à educação inclusiva para pessoas com Transtorno do Espectro Autista (TEA), em conformidade com o disposto na Constituição Federal, na Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei nº 13.146/2015) e na Política Nacional de Proteç"
+        },
+        {
+          "rank": 2,
+          "document_id": "2477351",
+          "file_name": "PL_4780_2024_2477351.pdf",
+          "chunk_index": 6,
+          "score": 0.7379,
+          "trecho": "de pessoas com Transtorno do Espectro Autista (TEA). Pessoas com TEA enfrentam barreiras específicas no ambiente educacional, incluindo dificuldades na interpretação de figuras de linguagem, gráficos complexos e questões que exigem abstração excessiva. A falta de adaptação desses elementos no ENEM p"
+        },
+        {
+          "rank": 3,
+          "document_id": "2477351",
+          "file_name": "PL_4780_2024_2477351.pdf",
+          "chunk_index": 0,
+          "score": 0.7268,
+          "trecho": "Câmara dos Deputados Gabinete do Deputado Jadyel Alencar PROJETO DE LEI Nº , DE 2024 (Do Sr. JADYEL ALENCAR) Dispõe sobre a adaptação do conteúdo das provas do Exame Nacional do Ensino Médio (Enem) para pessoas com Transtorno do Espectro Autista (TEA), a fim de promover equidade e acessibilidade edu"
+        },
+        {
+          "rank": 4,
+          "document_id": "2482511",
+          "file_name": "PL_142_2025_2482511.pdf",
+          "chunk_index": 3,
+          "score": 0.7022,
+          "trecho": "2 JUSTIFICAÇÃO Em 3 de dezembro de 2024, a Comissão de Educação da Câmara dos Deputados realizou audiência pública com o tema “Adaptações necessárias no Enem aos estudantes com autismo”. O assunto chamou a atenção do Parlamento após o jovem estudante acreano Davi Pereira, com Transtorno do Espectro "
+        },
+        {
+          "rank": 5,
+          "document_id": "2482511",
+          "file_name": "PL_142_2025_2482511.pdf",
+          "chunk_index": 4,
+          "score": 0.6836,
+          "trecho": "Nacional dos Direitos da Pessoa com Deficiência do Ministério dos Direitos Humanos e da Cidadania (MDHC); o Sr. Rubens Campos de Lacerda Junior, Diretor de Avaliação da Educação Básica do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira – INEP; e o Sr. Francisco Alexandre Mapur"
+        }
+      ],
+      "resposta_referencia": "O PL 4780/2024 propõe: tirar ou simplificar figuras de linguagem e metáforas; trocar gráficos e figuras complexas por representações mais claras; reformular questões de abstração complexa para o raciocínio concreto; oferecer prova digital interativa com recursos de acessibilidade; contextualizar a redação em linguagem literal; e dar flexibilidade de tempo."
+    }
+  ]
+}

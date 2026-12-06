@@ -1,0 +1,175 @@
+{
+  "descricao": "Golden set de perguntas para avaliação do RAG: 3 perguntas por collection do Qdrant. Cada pergunta tem o(s) PL(s) que contêm a resposta, a resposta de referência escrita a partir do texto do PDF, trechos literais de evidência e fatos-chave que a resposta gerada precisa conter.",
+  "criterios": {
+    "recuperacao": "Acerto se o PL esperado aparece entre os 3 primeiros trechos recuperados, que são os que o chat envia ao LLM como contexto (generate_response usa relevant_docs[:3]). Nas perguntas com mais de um PL, cada PL esperado precisa aparecer nos 3 primeiros.",
+    "resposta": "Acerto se a resposta gerada contém todos os fatos-chave, com comparação sem acento e sem diferenciar maiúsculas. Cada alternativa separada por '|' vale como o mesmo fato.",
+    "pergunta_certa": "A pergunta dá certo quando a recuperação e a resposta acertam."
+  },
+  "perguntas": [
+    {
+      "id": "ORIG-01",
+      "collection": "pln_legislacao_corpus",
+      "pergunta": "Qual projeto de lei torna obrigatória a exibição do filme \"Ainda Estou Aqui\" nas escolas e com que frequência o filme deve ser exibido?",
+      "tipo": "direta",
+      "documentos_esperados": ["2483297"],
+      "proposicoes_esperadas": ["PL 338/2025"],
+      "resposta_referencia": "É o PL 338/2025, da Deputada Delegada Adriana Accorsi. Ele obriga escolas de ensino médio públicas e privadas a exibir o filme pelo menos uma vez ao ano, durante o ano letivo, com atividades pedagógicas complementares.",
+      "evidencias": ["A exibição do filme ocorrerá pelo menos uma vez ao ano, durante o ano letivo"],
+      "fatos_chave": ["338/2025", "uma vez ao ano|uma vez por ano|anualmente"]
+    },
+    {
+      "id": "ORIG-02",
+      "collection": "pln_legislacao_corpus",
+      "pergunta": "Qual seria o valor da bolsa permanência para estudantes indígenas e quilombolas e como esse valor seria reajustado?",
+      "tipo": "detalhe",
+      "documentos_esperados": ["2309856"],
+      "proposicoes_esperadas": ["PL 4237/2021"],
+      "resposta_referencia": "Pelo PL 4237/2021, a Bolsa de Permanência para indígenas e quilombolas seria de R$ 1.000,00, reajustada anualmente pelo índice oficial de inflação. Para os demais estudantes em vulnerabilidade, o valor nunca seria inferior a 80% desse valor.",
+      "evidencias": ["concedida a estudantes indígenas e quilombolas será de R$ 1.000,00 (mil reais), reajustado anualmente pelo índice oficial de inflação do País"],
+      "fatos_chave": ["1.000|mil reais|1000", "inflacao"]
+    },
+    {
+      "id": "ORIG-03",
+      "collection": "pln_legislacao_corpus",
+      "pergunta": "Quais projetos de lei propõem aumentar a pena do crime de esbulho possessório e quais penas cada um propõe?",
+      "tipo": "multi-documento",
+      "documentos_esperados": ["2302964", "2598571"],
+      "proposicoes_esperadas": ["PL 3589/2021", "PL 6566/2025"],
+      "resposta_referencia": "São dois projetos. O PL 3589/2021 muda o art. 161 do Código Penal para pena de reclusão de um a quatro anos e multa, dobrada se houver violência. O PL 6566/2025 propõe reclusão de 4 a 8 anos e multa para o esbulho possessório do inciso II do § 1º.",
+      "evidencias": ["Pena - reclusão, de um a quatro anos , e multa", "Pena – reclusão, de 4 (quatro) a 8 (oito) anos, e multa"],
+      "fatos_chave": ["3589/2021", "6566/2025", "um a quatro anos|1 a 4 anos", "4 a 8 anos|quatro a oito anos|4 (quatro) a 8 (oito)"]
+    },
+    {
+      "id": "SAUDE-01",
+      "collection": "pln_cluster_0_saude",
+      "pergunta": "Qual medicamento para TDAH um projeto de lei propõe incluir no SUS e quem fica responsável por garantir o acesso a ele?",
+      "tipo": "direta",
+      "documentos_esperados": ["2374559"],
+      "proposicoes_esperadas": ["PL 3642/2023"],
+      "resposta_referencia": "O PL 3642/2023 inclui o metilfenidato no rol de medicamentos do SUS. O Ministério da Saúde garante o acesso, comprando e distribuindo o medicamento ou repassando incentivo a estados e municípios. O remédio seria gratuito para quem tiver prescrição médica e cadastro no SUS.",
+      "evidencias": ["A garantia de acesso será de responsabilidade do Ministério da Saúde"],
+      "fatos_chave": ["metilfenidato", "ministerio da saude"]
+    },
+    {
+      "id": "SAUDE-02",
+      "collection": "pln_cluster_0_saude",
+      "pergunta": "Para onde iria o dinheiro arrecadado com o Imposto Seletivo sobre cigarros e bebidas alcoólicas e para que ele seria usado?",
+      "tipo": "direta",
+      "documentos_esperados": ["2555423"],
+      "proposicoes_esperadas": ["PL 4353/2025"],
+      "resposta_referencia": "Pelo PL 4353/2025 (projeto de lei complementar), toda a arrecadação do Imposto Seletivo sobre produtos fumígenos e bebidas alcoólicas iria para o Fundo Nacional de Saúde. O dinheiro financiaria, no SUS, a prevenção e o tratamento do câncer e de outras doenças ligadas ao uso dessas substâncias.",
+      "evidencias": ["será integralmente destinado ao Fundo Nacional de Saúde"],
+      "fatos_chave": ["fundo nacional de saude", "cancer"]
+    },
+    {
+      "id": "SAUDE-03",
+      "collection": "pln_cluster_0_saude",
+      "pergunta": "Em caso de suspeita de câncer, em quanto tempo os resultados dos exames devem ser entregues ao paciente, segundo o projeto que altera a Lei 12.732/2012?",
+      "tipo": "detalhe",
+      "documentos_esperados": ["2345177"],
+      "proposicoes_esperadas": ["PL 3063/2022"],
+      "resposta_referencia": "O PL 3063/2022 fixa o prazo máximo de 30 dias para entregar ao paciente os resultados dos exames feitos em caso de suspeita de neoplasia maligna.",
+      "evidencias": ["os resultados dos exames realizados deverão ser entregues ao paciente no prazo máximo de 30 (trinta) dias"],
+      "fatos_chave": ["30 dias|trinta dias|30 (trinta) dias"]
+    },
+    {
+      "id": "SEG-01",
+      "collection": "pln_cluster_1_seguranca",
+      "pergunta": "Qual projeto permite que o delegado de polícia recorra quando medidas cautelares são negadas durante a investigação, e em quais hipóteses do Código de Processo Penal?",
+      "tipo": "detalhe",
+      "documentos_esperados": ["2475830"],
+      "proposicoes_esperadas": ["PL 4689/2024"],
+      "resposta_referencia": "O PL 4689/2024 altera a Lei 12.830/2013 para que o delegado possa interpor recurso, durante a investigação, nos casos do art. 581, incisos V, VIII, X e XIII, do Código de Processo Penal.",
+      "evidencias": ["nos casos do art. 581, V, VIII, X e XIII, do Decreto-Lei nº 3.689"],
+      "fatos_chave": ["4689/2024", "581"]
+    },
+    {
+      "id": "SEG-02",
+      "collection": "pln_cluster_1_seguranca",
+      "pergunta": "O que é o Protocolo Mulher Segura e em quais tipos de estabelecimento ele deve ser adotado?",
+      "tipo": "direta",
+      "documentos_esperados": ["2347288"],
+      "proposicoes_esperadas": ["PL 366/2023"],
+      "resposta_referencia": "É um protocolo de atuação e prevenção contra a violência sexual contra mulheres, criado pelo PL 366/2023. Deve ser adotado por hotéis, casas de espetáculos, bares, boates, motéis, restaurantes e eventos públicos ou privados.",
+      "evidencias": ["a ser adotado por hotéis, casas de espetáculos de qualqu er natureza, bares, boates, motéis, restaurantes"],
+      "fatos_chave": ["hotel|hoteis", "bares", "boates", "restaurantes"]
+    },
+    {
+      "id": "SEG-03",
+      "collection": "pln_cluster_1_seguranca",
+      "pergunta": "O que o projeto do aplicativo de denúncia de abuso sexual contra crianças exige dos fabricantes de smartphones e tablets?",
+      "tipo": "detalhe",
+      "documentos_esperados": ["2441318"],
+      "proposicoes_esperadas": ["PL 2427/2024"],
+      "resposta_referencia": "O PL 2427/2024 obriga os fabricantes e desenvolvedores de sistemas operacionais de smartphones e tablets vendidos no Brasil a incluir o aplicativo de denúncia como aplicativo nativo nos aparelhos.",
+      "evidencias": ["deverão, obrigatoriamente, incluir o aplicativo de denúncia mencionado no Art. 2º como um aplicativo nativo em seus dispositivos"],
+      "fatos_chave": ["nativo|pre-instalado|pre instalado|instalacao obrigatoria"]
+    },
+    {
+      "id": "AMB-01",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "pergunta": "Em quais municípios ficaria a Área de Proteção Ambiental de Canavieiras e qual seria a sua área aproximada?",
+      "tipo": "direta",
+      "documentos_esperados": ["2288806"],
+      "proposicoes_esperadas": ["PL 2381/2021"],
+      "resposta_referencia": "Pelo PL 2381/2021, a APA ficaria nos municípios de Canavieiras, Belmonte e Una, na Bahia, com área aproximada de 100.645,85 hectares.",
+      "evidencias": ["com uma área aproximada de 100.645,85 ha"],
+      "fatos_chave": ["belmonte", "una", "100.645|100 mil|100645"]
+    },
+    {
+      "id": "AMB-02",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "pergunta": "Qual pena um projeto propõe para quem provocar incêndio em Unidade de Conservação, e qual seria a pena se o crime fosse culposo?",
+      "tipo": "detalhe",
+      "documentos_esperados": ["2408689"],
+      "proposicoes_esperadas": ["PL 5809/2023"],
+      "resposta_referencia": "O PL 5809/2023 cria o art. 40-B na Lei de Crimes Ambientais, com pena de reclusão de dois a seis anos e multa. Se o crime for culposo, a pena é de detenção de um a três anos e multa. O responsável também paga a recuperação da área.",
+      "evidencias": ["Pena: reclusão, de dois a seis anos, e multa. § 1º Se o crime é culposo, a pena é de detenção, de um a três anos, e multa."],
+      "fatos_chave": ["dois a seis anos|2 a 6 anos", "um a tres anos|1 a 3 anos"]
+    },
+    {
+      "id": "AMB-03",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "pergunta": "Quais critérios o projeto sobre o pau-brasil impõe para a exploração de florestas plantadas e o comércio de artefatos da espécie?",
+      "tipo": "detalhe",
+      "documentos_esperados": ["2454666"],
+      "proposicoes_esperadas": ["PL 3284/2024"],
+      "resposta_referencia": "O PL 3284/2024 exige: uso só de árvores de sistemas agroflorestais ou de plantios comerciais registrados e licenciados; comprovação de replantio e manutenção das novas árvores; proibição de usar madeira de árvores com menos de 30 anos; e rastreabilidade da madeira da extração até o produto final.",
+      "evidencias": ["vedação da extração ou utilização de madeira de árvores com idade inferior a 30 (trinta) anos"],
+      "fatos_chave": ["30 anos|30 (trinta) anos|trinta anos", "rastreabilidade", "replantio"]
+    },
+    {
+      "id": "EDU-01",
+      "collection": "pln_cluster_3_educacao",
+      "pergunta": "Por qual índice e em que momento o valor per capita do Programa Nacional de Alimentação Escolar (PNAE) seria reajustado?",
+      "tipo": "detalhe",
+      "documentos_esperados": ["2327811"],
+      "proposicoes_esperadas": ["PL 1638/2022"],
+      "resposta_referencia": "Pelo PL 1638/2022, os valores per capita do PNAE seriam reajustados todo ano, no primeiro mês de cada exercício, pelo IPCA acumulado dos doze meses anteriores.",
+      "evidencias": ["reajustados, anualmente, no primeiro mês de cada exercício, com base no Índice Nacional de Preços ao Consumidor Amplo (IPCA)"],
+      "fatos_chave": ["ipca|indice nacional de precos ao consumidor amplo", "primeiro mes"]
+    },
+    {
+      "id": "EDU-02",
+      "collection": "pln_cluster_3_educacao",
+      "pergunta": "Como funcionaria o Programa Frequência Escolar Digital e quem poderia aderir a ele?",
+      "tipo": "direta",
+      "documentos_esperados": ["2442884"],
+      "proposicoes_esperadas": ["PL 2539/2024"],
+      "resposta_referencia": "O PL 2539/2024 cria o programa, que usa reconhecimento facial dos alunos nas entradas e saídas das escolas públicas de educação básica. Estados e municípios aderem de forma voluntária, pelas secretarias de educação, e a União garante a infraestrutura de internet e energia.",
+      "evidencias": ["inserção de tecnologia de reconhecimento facial dos alunos nas entradas e saídas dos estabelecimentos de ensino", "Os Estados e os Municípios poderão aderir ao Programa Frequência Escolar Digital, de forma voluntária"],
+      "fatos_chave": ["reconhecimento facial", "voluntaria", "estados", "municipios"]
+    },
+    {
+      "id": "EDU-03",
+      "collection": "pln_cluster_3_educacao",
+      "pergunta": "Que adaptações nas provas do Enem são propostas para candidatos com Transtorno do Espectro Autista?",
+      "tipo": "direta",
+      "documentos_esperados": ["2477351"],
+      "proposicoes_esperadas": ["PL 4780/2024"],
+      "resposta_referencia": "O PL 4780/2024 propõe: tirar ou simplificar figuras de linguagem e metáforas; trocar gráficos e figuras complexas por representações mais claras; reformular questões de abstração complexa para o raciocínio concreto; oferecer prova digital interativa com recursos de acessibilidade; contextualizar a redação em linguagem literal; e dar flexibilidade de tempo.",
+      "evidencias": ["eliminação e simplificação de figuras de linguagem e metáforas que possam dificultar a interpretação de texto"],
+      "fatos_chave": ["figuras de linguagem|metaforas", "tempo"]
+    }
+  ]
+}

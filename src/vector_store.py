@@ -1014,10 +1014,14 @@ class QdrantVectorStore:
         try:
             if not embedding_model:
                 metadata = self._get_collection_metadata(collection_name)
-                if not metadata:
-                    raise ValueError(f"Collection '{collection_name}' não encontrada ou sem metadata")
-                embedding_model = metadata.get("embedding_model")
-            
+                if metadata:
+                    embedding_model = metadata.get("embedding_model")
+                else:
+                    # Collections derivadas (ex.: pln_cluster_*) não têm o ponto ID 0.
+                    embedding_model = self._infer_embedding_model(collection_name)
+                    if not embedding_model:
+                        raise ValueError(f"Collection '{collection_name}' não encontrada ou sem metadata")
+
             embedding_manager = EmbeddingManager(embedding_model)
             query_embedding = embedding_manager.get_embedding(query)
             query_filter = self._metadata_filter(collection_name)
@@ -1434,6 +1438,31 @@ class QdrantVectorStore:
             # Não propagamos erro do MinIO para não bloquear deleção do Qdrant
             return 0
     
+    def _infer_embedding_model(self, collection_name: str) -> Optional[str]:
+        """Deduz o modelo pela dimensão do vetor denso quando falta o ponto ID 0.
+
+        Só retorna um modelo se exatamente um dos modelos configurados tiver
+        essa dimensão; caso contrário, retorna None e a busca densa falha.
+        """
+        try:
+            params = self._collection_vector_params(collection_name)
+            if hasattr(params, "size"):
+                size = params.size
+            else:
+                name = self._dense_vector_name(collection_name)
+                size = params[name].size if name else None
+        except Exception as e:
+            print(f"⚠️ Não foi possível ler a dimensão de '{collection_name}': {e}")
+            return None
+        candidates = [
+            key for key, cfg in config.EMBEDDING_MODELS.items()
+            if cfg.get("dimension") == size
+        ]
+        if len(candidates) == 1:
+            print(f"ℹ️ '{collection_name}' sem ponto ID 0: modelo '{candidates[0]}' deduzido pela dimensão {size}")
+            return candidates[0]
+        return None
+
     def _get_collection_metadata(self, collection_name: str) -> Optional[Dict[str, Any]]:
         """Busca metadata de uma collection."""
         try:
