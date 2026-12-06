@@ -10,6 +10,7 @@
  *   APP_URL=...        muda o endereço do app
  *   PRINTS_ROUTES=...  módulo opcional que serve localmente os CDNs da UI
  *                      (para máquinas sem acesso a esses CDNs)
+ *   SO_PDF=1           só gera o PDF, reaproveitando os prints já salvos
  */
 const fs = require('fs');
 const path = require('path');
@@ -61,18 +62,20 @@ async function printBusca(browser, q) {
   fs.mkdirSync(OUT, { recursive: true });
   const browser = await chromium.launch();
 
-  // Prints das respostas (cartões do painel gerado a partir de resultados.json).
-  const painel = await newPage(browser, 1040);
-  await painel.goto('file://' + path.join(DIR, 'painel_respostas.html'));
-  for (const q of golden.perguntas) {
-    await (await painel.$(`#card-${q.id}`)).screenshot({ path: path.join(OUT, `resposta_${q.id}.png`) });
-  }
-  await painel.close();
+  if (!process.env.SO_PDF) {
+    // Prints das respostas (cartões do painel gerado a partir de resultados.json).
+    const painel = await newPage(browser, 1040);
+    await painel.goto('file://' + path.join(DIR, 'painel_respostas.html'));
+    for (const q of golden.perguntas) {
+      await (await painel.$(`#card-${q.id}`)).screenshot({ path: path.join(OUT, `resposta_${q.id}.png`) });
+    }
+    await painel.close();
 
-  // Prints da tela de busca do app, com a mesma pergunta.
-  for (const q of golden.perguntas) {
-    await printBusca(browser, q);
-    console.log('print', q.id);
+    // Prints da tela de busca do app, com a mesma pergunta.
+    for (const q of golden.perguntas) {
+      await printBusca(browser, q);
+      console.log('print', q.id);
+    }
   }
 
   // PDF do relatório.

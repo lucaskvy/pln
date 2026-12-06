@@ -20,6 +20,7 @@ O ponto de investigação é: **os documentos se organizam por semelhança semâ
 | Agrupamentos documentais | **4** |
 | Concordância descritiva com os temas de coleta | **111/120 (92,5%)** |
 | Silhouette cosseno do K-Means (k=4) | **0,1918** |
+| Golden set do chat RAG (3 perguntas × 5 coleções) | **10/15** certas; MRR 1,00 por documento e 0,66 por trecho |
 
 ### Sequência da demonstração
 
@@ -31,7 +32,8 @@ O ponto de investigação é: **os documentos se organizam por semelhança semâ
 | **4 — Coleções** | Quatro coleções derivadas e contagens de pontos |
 | **5 — Filtros** | Projetos que mudaram de tema predominante no cluster |
 | **6 — Entidades** | GLiNER e resultados reais da busca esparsa |
-| **7 — Conclusões** | Evidências, limitações e trabalho futuro |
+| **7 — Golden set** | 15 perguntas ao chat RAG, Recall@K/MRR e prints de acertos e erros ([relatório](curadoria/golden_set_rag/relatorio_golden_set.pdf)) |
+| **8 — Conclusões** | Evidências, limitações e trabalho futuro |
 
 ---
 
@@ -320,6 +322,7 @@ Nos pilotos, o BERTimbau também apresentou fragmentações em nomes e siglas. H
 - PCA, UMAP, t-SNE e estudo de vizinhos usando 120 vetores documentais.
 - K-Means exploratório com quatro grupos e coleções Qdrant correspondentes, sem novos embeddings.
 - Demonstração pontual de entidades identificadas pelo GLiNER e consulta esparsa lexical.
+- Avaliação do chat RAG com golden set de 15 perguntas, 3 por coleção ([relatório](curadoria/golden_set_rag/relatorio_golden_set.pdf)): 10/15 certas. A busca acha o PL certo (MRR por documento 1,00), mas nem sempre o trecho com a resposta (Recall@3 por trecho 0,70; MRR por trecho 0,66).
 
 ### Limitações e continuidade
 
@@ -327,8 +330,8 @@ Nos pilotos, o BERTimbau também apresentou fragmentações em nomes e siglas. H
 - A silhouette cosseno (**0,1918**) indica separação geométrica limitada.
 - A média de chunks pode ser influenciada por trechos repetidos e linguagem legislativa comum.
 - Visualizações em duas dimensões **não comprovam**, sozinhas, a existência de grupos naturais.
-- A avaliação humana dos 12 pares está em andamento (um par preliminar). O Golden Set de NER foi selecionado, mas ainda não anotado.
-- O NER não foi validado em todo o corpus; a busca densa do backend do template não foi validada nas coleções derivadas, que não possuem o ponto de controle ID `0`.
-- Um RAG completo com geração de respostas e avaliação ponta a ponta **não foi demonstrado neste corpus**.
+- A avaliação humana dos 12 pares está em andamento (um par preliminar). O Golden Set de NER foi selecionado e tem uma [pré-anotação declarada por LLM](curadoria/preanotacao_ner_llm/README.md), que ainda precisa de revisão humana.
+- O NER não foi validado em todo o corpus. As coleções derivadas não têm o ponto de controle ID `0`; para a busca densa funcionar nelas, o backend agora deduz o modelo pela dimensão do vetor.
+- O chat RAG foi avaliado com 15 perguntas, uma amostra pequena (a aula recomenda de 30 a 50 consultas para começar). O LLM usa temperatura 0,7, então as respostas variam entre rodadas.
 
 **Síntese:** o projeto evidencia um processo reproduzível de **curadoria → indexação → representação semântica → agrupamento → análise crítica dos resultados**. A forte associação com os temas de coleta é um achado exploratório; os casos divergentes e as avaliações humanas pendentes orientam o aprofundamento da análise.
