@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Golden set e avaliação de perguntas do RAG legislativo</title>
+<style>
+:root { --ink:#1f2328; --muted:#59636e; --line:#d1d9e0; --soft:#f6f8fa;
+        --ok:#1a7f37; --ok-bg:#dafbe1; --bad:#cf222e; --bad-bg:#ffebe9; --warn:#9a6700; --warn-bg:#fff8c5; }
+* { box-sizing: border-box; }
+body { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--ink);
+       margin: 0; line-height: 1.5; font-size: 13.5px; }
+h1 { font-size: 26px; margin: 0 0 6px; }
+h2 { font-size: 19px; margin: 28px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+h3 { font-size: 15px; margin: 18px 0 6px; }
+p { margin: 6px 0; }
+code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; background: var(--soft);
+       padding: 1px 4px; border-radius: 4px; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 12px; font-size: 12.5px; }
+th, td { border: 1px solid var(--line); padding: 5px 7px; vertical-align: top; text-align: left; }
+th { background: var(--soft); font-weight: 600; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.pill { display: inline-block; padding: 1px 9px; border-radius: 999px; font-weight: 600; font-size: 12px; }
+.ok { color: var(--ok); background: var(--ok-bg); }
+.bad { color: var(--bad); background: var(--bad-bg); }
+.warn { color: var(--warn); background: var(--warn-bg); }
+.card { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin: 0 0 16px;
+        background: #fff; break-inside: avoid; }
+.card-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.card-id { font-weight: 700; font-size: 14px; }
+.chip { border: 1px solid var(--line); border-radius: 6px; padding: 1px 7px; font-size: 12px; color: var(--muted); }
+.card-head .pill { margin-left: auto; }
+.question { font-size: 15px; font-weight: 600; margin: 4px 0 10px; }
+.label { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
+         font-weight: 600; margin: 10px 0 4px; }
+.answer { background: var(--soft); border-left: 3px solid #8c959f; border-radius: 6px; padding: 8px 12px; }
+.answer p, .answer li { margin: 3px 0; }
+.answer ul, .answer ol { margin: 4px 0; padding-left: 20px; }
+.answer h1, .answer h2, .answer h3 { font-size: 13.5px; border: 0; margin: 6px 0 2px; padding: 0; }
+.ref { border-left: 3px solid var(--ok); padding: 4px 12px; color: #24292f; }
+.why { border-left: 3px solid var(--bad); background: var(--bad-bg); padding: 6px 12px; border-radius: 6px; }
+.why.warn { border-left-color: var(--warn); background: var(--warn-bg); }
+.facts span { display: inline-block; margin: 2px 6px 2px 0; }
+.src td { font-size: 12px; }
+.mark-ok { color: var(--ok); font-weight: 700; }
+.mark-bad { color: var(--bad); font-weight: 700; }
+.figure { margin: 10px 0 18px; break-inside: avoid; }
+.figure img { width: 100%; border: 1px solid var(--line); border-radius: 6px; }
+.caption { color: var(--muted); font-size: 12px; margin-top: 4px; }
+.cover { padding: 60px 0 30px; border-bottom: 2px solid var(--ink); margin-bottom: 20px; }
+.cover .sub { font-size: 15px; color: var(--muted); }
+.kpis { display: flex; gap: 12px; margin: 14px 0; }
+.kpi { flex: 1; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.kpi b { display: block; font-size: 22px; }
+.kpi span { color: var(--muted); font-size: 12px; }
+.page-break { break-before: page; }
+table.fixed { table-layout: fixed; }
+table.fixed code { word-break: break-all; font-size: 11px; }
+</style></head><body>
+<div class="cover">
+  <h1>Golden set e avaliação de perguntas do RAG legislativo</h1>
+  <div class="sub">Processamento de Linguagem Natural · Entrega final · Lucas de Souza</div>
+  <p>Corpus: 120 Projetos de Lei da Câmara dos Deputados (2021–2025) indexados no Qdrant, na coleção original e em 4 collections por cluster.
+  Rodada oficial executada em 2026-12-06.</p>
+  <div class="kpis">
+    <div class="kpi"><b>10/15</b><span>perguntas deram certo</span></div>
+    <div class="kpi"><b>15/15</b><span>PL esperado entre os 3 trechos do contexto</span></div>
+    <div class="kpi"><b>10/15</b><span>trecho com a evidência entre os 3 do contexto</span></div>
+    <div class="kpi"><b>5 × 3</b><span>collections × perguntas</span></div>
+  </div>
+</div>
+
+<h2>1. O que foi avaliado</h2>
+<p>O sistema é o RAG-Demo da disciplina, aplicado ao corpus legislativo do projeto. Cada PDF foi dividido em chunks de 1.000 caracteres com 200 de sobreposição, página a página. Os chunks foram transformados em vetores com o <code>text-embedding-3-small</code> (1.536 dimensões) e gravados no Qdrant. A pergunta passa pelo mesmo modelo, a busca densa por cosseno devolve 5 trechos, e o chat envia os 3 primeiros ao <code>gpt-4o-mini</code>, que escreve a resposta.</p>
+<p>O golden set tem <b>3 perguntas para cada uma das 5 collections</b>. Cada pergunta foi escrita a partir do texto de um PDF e tem o PL esperado, uma resposta de referência, os trechos literais que comprovam a resposta e os fatos-chave que a resposta precisa conter. As perguntas variam entre diretas, de detalhe (um número, um prazo, uma pena) e uma multi-documento, que exige juntar dois PLs.</p>
+
+<h3>Collections</h3>
+<table><tr><th>Collection</th><th>Interpretação</th><th>Tamanho</th><th>PL certo no contexto</th><th>Deram certo</th></tr><tr><td><code>pln_legislacao_corpus</code></td><td>Coleção original</td><td>120 PDFs · 1.289 chunks</td><td class='num'>3/3</td><td class='num'>1/3</td></tr><tr><td><code>pln_cluster_0_saude</code></td><td>Cluster 0 · Saúde</td><td>32 PDFs · 308 chunks</td><td class='num'>3/3</td><td class='num'>3/3</td></tr><tr><td><code>pln_cluster_1_seguranca</code></td><td>Cluster 1 · Segurança</td><td>30 PDFs · 308 chunks</td><td class='num'>3/3</td><td class='num'>3/3</td></tr><tr><td><code>pln_cluster_2_meio_ambiente</code></td><td>Cluster 2 · Meio Ambiente</td><td>29 PDFs · 401 chunks</td><td class='num'>3/3</td><td class='num'>2/3</td></tr><tr><td><code>pln_cluster_3_educacao</code></td><td>Cluster 3 · Educação</td><td>29 PDFs · 272 chunks</td><td class='num'>3/3</td><td class='num'>1/3</td></tr></table>
+<p>As collections de cluster vêm do K-Means exploratório (k=4) sobre os vetores dos documentos. Os nomes dos temas são interpretação, não classificação oficial.</p>
+
+<h3>Critérios</h3>
+<table>
+<tr><th>Critério</th><th>Quando conta como acerto</th></tr>
+<tr><td>Recuperação</td><td>O PL esperado aparece entre os 3 primeiros trechos, que são os enviados ao LLM. Na pergunta multi-documento, os dois PLs precisam aparecer.</td></tr>
+<tr><td>Resposta</td><td>A resposta gerada contém todos os fatos-chave da pergunta, sem diferenciar acento ou maiúsculas.</td></tr>
+<tr><td><b>Pergunta deu certo</b></td><td>Recuperação e resposta corretas.</td></tr>
+<tr><td>Diagnóstico (fora do veredito)</td><td>O trecho literal com a evidência está entre os 3 enviados ao LLM.</td></tr>
+</table>
+<p>Todas as respostas foram revisadas à mão contra os PDFs. A revisão manteve os vereditos automáticos e registrou a causa de cada erro.</p>
+
+<h2>2. Golden set</h2>
+<table class="fixed"><colgroup><col style="width:9%"><col style="width:15%"><col style="width:30%"><col style="width:10%"><col style="width:36%"></colgroup>
+<tr><th>ID</th><th>Collection</th><th>Pergunta</th><th>PL esperado</th><th>Resposta de referência</th></tr><tr><td>ORIG-01</td><td><code>pln_legislacao_corpus</code></td><td>Qual projeto de lei torna obrigatória a exibição do filme &quot;Ainda Estou Aqui&quot; nas escolas e com que frequência o filme deve ser exibido?</td><td>PL 338/2025</td><td>É o PL 338/2025, da Deputada Delegada Adriana Accorsi. Ele obriga escolas de ensino médio públicas e privadas a exibir o filme pelo menos uma vez ao ano, durante o ano letivo, com atividades pedagógicas complementares.</td></tr><tr><td>ORIG-02</td><td><code>pln_legislacao_corpus</code></td><td>Qual seria o valor da bolsa permanência para estudantes indígenas e quilombolas e como esse valor seria reajustado?</td><td>PL 4237/2021</td><td>Pelo PL 4237/2021, a Bolsa de Permanência para indígenas e quilombolas seria de R$ 1.000,00, reajustada anualmente pelo índice oficial de inflação. Para os demais estudantes em vulnerabilidade, o valor nunca seria inferior a 80% desse valor.</td></tr><tr><td>ORIG-03</td><td><code>pln_legislacao_corpus</code></td><td>Quais projetos de lei propõem aumentar a pena do crime de esbulho possessório e quais penas cada um propõe?</td><td>PL 3589/2021, PL 6566/2025</td><td>São dois projetos. O PL 3589/2021 muda o art. 161 do Código Penal para pena de reclusão de um a quatro anos e multa, dobrada se houver violência. O PL 6566/2025 propõe reclusão de 4 a 8 anos e multa para o esbulho possessório do inciso II do § 1º.</td></tr><tr><td>SAUDE-01</td><td><code>pln_cluster_0_saude</code></td><td>Qual medicamento para TDAH um projeto de lei propõe incluir no SUS e quem fica responsável por garantir o acesso a ele?</td><td>PL 3642/2023</td><td>O PL 3642/2023 inclui o metilfenidato no rol de medicamentos do SUS. O Ministério da Saúde garante o acesso, comprando e distribuindo o medicamento ou repassando incentivo a estados e municípios. O remédio seria gratuito para quem tiver prescrição médica e cadastro no SUS.</td></tr><tr><td>SAUDE-02</td><td><code>pln_cluster_0_saude</code></td><td>Para onde iria o dinheiro arrecadado com o Imposto Seletivo sobre cigarros e bebidas alcoólicas e para que ele seria usado?</td><td>PL 4353/2025</td><td>Pelo PL 4353/2025 (projeto de lei complementar), toda a arrecadação do Imposto Seletivo sobre produtos fumígenos e bebidas alcoólicas iria para o Fundo Nacional de Saúde. O dinheiro financiaria, no SUS, a prevenção e o tratamento do câncer e de outras doenças ligadas ao uso dessas substâncias.</td></tr><tr><td>SAUDE-03</td><td><code>pln_cluster_0_saude</code></td><td>Em caso de suspeita de câncer, em quanto tempo os resultados dos exames devem ser entregues ao paciente, segundo o projeto que altera a Lei 12.732/2012?</td><td>PL 3063/2022</td><td>O PL 3063/2022 fixa o prazo máximo de 30 dias para entregar ao paciente os resultados dos exames feitos em caso de suspeita de neoplasia maligna.</td></tr><tr><td>SEG-01</td><td><code>pln_cluster_1_seguranca</code></td><td>Qual projeto permite que o delegado de polícia recorra quando medidas cautelares são negadas durante a investigação, e em quais hipóteses do Código de Processo Penal?</td><td>PL 4689/2024</td><td>O PL 4689/2024 altera a Lei 12.830/2013 para que o delegado possa interpor recurso, durante a investigação, nos casos do art. 581, incisos V, VIII, X e XIII, do Código de Processo Penal.</td></tr><tr><td>SEG-02</td><td><code>pln_cluster_1_seguranca</code></td><td>O que é o Protocolo Mulher Segura e em quais tipos de estabelecimento ele deve ser adotado?</td><td>PL 366/2023</td><td>É um protocolo de atuação e prevenção contra a violência sexual contra mulheres, criado pelo PL 366/2023. Deve ser adotado por hotéis, casas de espetáculos, bares, boates, motéis, restaurantes e eventos públicos ou privados.</td></tr><tr><td>SEG-03</td><td><code>pln_cluster_1_seguranca</code></td><td>O que o projeto do aplicativo de denúncia de abuso sexual contra crianças exige dos fabricantes de smartphones e tablets?</td><td>PL 2427/2024</td><td>O PL 2427/2024 obriga os fabricantes e desenvolvedores de sistemas operacionais de smartphones e tablets vendidos no Brasil a incluir o aplicativo de denúncia como aplicativo nativo nos aparelhos.</td></tr><tr><td>AMB-01</td><td><code>pln_cluster_2_meio_ambiente</code></td><td>Em quais municípios ficaria a Área de Proteção Ambiental de Canavieiras e qual seria a sua área aproximada?</td><td>PL 2381/2021</td><td>Pelo PL 2381/2021, a APA ficaria nos municípios de Canavieiras, Belmonte e Una, na Bahia, com área aproximada de 100.645,85 hectares.</td></tr><tr><td>AMB-02</td><td><code>pln_cluster_2_meio_ambiente</code></td><td>Qual pena um projeto propõe para quem provocar incêndio em Unidade de Conservação, e qual seria a pena se o crime fosse culposo?</td><td>PL 5809/2023</td><td>O PL 5809/2023 cria o art. 40-B na Lei de Crimes Ambientais, com pena de reclusão de dois a seis anos e multa. Se o crime for culposo, a pena é de detenção de um a três anos e multa. O responsável também paga a recuperação da área.</td></tr><tr><td>AMB-03</td><td><code>pln_cluster_2_meio_ambiente</code></td><td>Quais critérios o projeto sobre o pau-brasil impõe para a exploração de florestas plantadas e o comércio de artefatos da espécie?</td><td>PL 3284/2024</td><td>O PL 3284/2024 exige: uso só de árvores de sistemas agroflorestais ou de plantios comerciais registrados e licenciados; comprovação de replantio e manutenção das novas árvores; proibição de usar madeira de árvores com menos de 30 anos; e rastreabilidade da madeira da extração até o produto final.</td></tr><tr><td>EDU-01</td><td><code>pln_cluster_3_educacao</code></td><td>Por qual índice e em que momento o valor per capita do Programa Nacional de Alimentação Escolar (PNAE) seria reajustado?</td><td>PL 1638/2022</td><td>Pelo PL 1638/2022, os valores per capita do PNAE seriam reajustados todo ano, no primeiro mês de cada exercício, pelo IPCA acumulado dos doze meses anteriores.</td></tr><tr><td>EDU-02</td><td><code>pln_cluster_3_educacao</code></td><td>Como funcionaria o Programa Frequência Escolar Digital e quem poderia aderir a ele?</td><td>PL 2539/2024</td><td>O PL 2539/2024 cria o programa, que usa reconhecimento facial dos alunos nas entradas e saídas das escolas públicas de educação básica. Estados e municípios aderem de forma voluntária, pelas secretarias de educação, e a União garante a infraestrutura de internet e energia.</td></tr><tr><td>EDU-03</td><td><code>pln_cluster_3_educacao</code></td><td>Que adaptações nas provas do Enem são propostas para candidatos com Transtorno do Espectro Autista?</td><td>PL 4780/2024</td><td>O PL 4780/2024 propõe: tirar ou simplificar figuras de linguagem e metáforas; trocar gráficos e figuras complexas por representações mais claras; reformular questões de abstração complexa para o raciocínio concreto; oferecer prova digital interativa com recursos de acessibilidade; contextualizar a redação em linguagem literal; e dar flexibilidade de tempo.</td></tr></table>
+
+<h2 class="page-break">3. Resultados</h2>
+<table><tr><th>ID</th><th>Resultado</th><th>PL no contexto</th><th>Evidência no contexto</th><th>Fatos-chave</th><th>Causa do erro / ressalva</th></tr><tr><td>ORIG-01</td><td><span class="pill bad">DEU ERRADO</span></td><td>✓ (posição 1)</td><td>✓</td><td>1/2</td><td>Identificação do documento</td></tr><tr><td>ORIG-02</td><td><span class="pill ok">DEU CERTO</span></td><td>✓ (posição 1)</td><td>✓</td><td>2/2</td><td>—</td></tr><tr><td>ORIG-03</td><td><span class="pill bad">DEU ERRADO</span></td><td>✓ (posição 1, 2)</td><td>✗</td><td>1/4</td><td>Trecho certo fora do contexto e mistura de documentos</td></tr><tr><td>SAUDE-01</td><td><span class="pill ok">DEU CERTO</span></td><td>✓ (posição 1)</td><td>✓</td><td>2/2</td><td>—</td></tr><tr><td>SAUDE-02</td><td><span class="pill ok">DEU CERTO</span></td><td>✓ (posição 1)</td><td>✓</td><td>2/2</td><td>—</td></tr><tr><td>SAUDE-03</td><td><span class="pill ok">DEU CERTO</span></td><td>✓ (posição 1)</td><td>✓</td><td>1/1</td><td>—</td></tr><tr><td>SEG-01</td><td><span class="pill warn">DEU CERTO (com ressalva)</span></td><td>✓ (posição 1)</td><td>✓</td><td>2/2</td><td>Detalhe inferido</td></tr><tr><td>SEG-02</td><td><span class="pill ok">DEU CERTO</span></td><td>✓ (posição 1)</td><td>✓</td><td>4/4</td><td>—</td></tr><tr><td>SEG-03</td><td><span class="pill ok">DEU CERTO</span></td><td>✓ (posição 1)</td><td>✗</td><td>1/1</td><td>—</td></tr><tr><td>AMB-01</td><td><span class="pill ok">DEU CERTO</span></td><td>✓ (posição 1)</td><td>✓</td><td>3/3</td><td>—</td></tr><tr><td>AMB-02</td><td><span class="pill ok">DEU CERTO</span></td><td>✓ (posição 1)</td><td>✓</td><td>2/2</td><td>—</td></tr><tr><td>AMB-03</td><td><span class="pill bad">DEU ERRADO</span></td><td>✓ (posição 1)</td><td>✗</td><td>0/3</td><td>Chunking por página</td></tr><tr><td>EDU-01</td><td><span class="pill ok">DEU CERTO</span></td><td>✓ (posição 1)</td><td>✗</td><td>2/2</td><td>—</td></tr><tr><td>EDU-02</td><td><span class="pill bad">DEU ERRADO</span></td><td>✓ (posição 1)</td><td>✗</td><td>1/4</td><td>Trecho certo fora do contexto</td></tr><tr><td>EDU-03</td><td><span class="pill bad">DEU ERRADO</span></td><td>✓ (posição 1)</td><td>✓</td><td>1/2</td><td>Lista dividida em vários chunks</td></tr></table>
+
+<h3>O que os resultados mostram</h3>
+<p><b>A busca acha o documento certo, mas nem sempre o trecho certo.</b> Em todas as 15 perguntas o PL esperado veio em 1º ou 2º lugar. Ainda assim, em 5 delas o trecho com a evidência literal ficou fora dos 3 enviados ao LLM. Três dessas erraram (ORIG-03, AMB-03, EDU-02). As outras duas acertaram porque a mesma informação veio de outro trecho: a justificação no EDU-01 e a sobreposição entre chunks no SEG-03. O LLM só responde com o que recebe.</p>
+<p><b>O chunking corta artigos e listas.</b> No AMB-03 (quebra de página) e no EDU-03 (limite de 1.000 caracteres), os incisos de um mesmo artigo ficaram em chunks diferentes, e o LLM recebeu só o começo da lista. No EDU-03 o primeiro inciso estava no contexto, mas os outros cinco não.</p>
+<p><b>Os PDFs não trazem o número do PL no cabeçalho.</b> Eles dizem "Projeto de Lei nº , de 2021" e o número só aparece no rodapé da assinatura eletrônica. Por isso o ORIG-01 e o ORIG-03 não identificam o PL, mesmo com o conteúdo certo. O payload tem o campo <code>proposicao</code>, mas o chat não o envia ao LLM.</p>
+<p><b>Com dois documentos, o modelo misturou as fontes.</b> No ORIG-03, uma regra do PL 3589/2021 foi atribuída ao PL 6566/2025.</p>
+
+<h3>Melhorias sugeridas</h3>
+<ul>
+<li>Enviar ao LLM a proposição e a página de cada trecho (campos que já estão no payload).</li>
+<li>Aumentar o contexto de 3 para 5 trechos, ou incluir os chunks vizinhos do trecho mais relevante.</li>
+<li>Dividir os chunks por artigo, em vez de por página, para não separar incisos.</li>
+<li>Testar a busca híbrida (densa + léxica), que o backend já oferece, em perguntas com números e siglas.</li>
+</ul>
+
+<h2 class="page-break">4. Prints — perguntas que deram certo</h2>
+<p>Cada print mostra a pergunta, a resposta do chat, os 3 trechos enviados ao LLM e a comparação com a referência.</p>
+<div class='figure'><img src='prints/resposta_ORIG-02.png'><div class='caption'>Print ORIG-02: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/resposta_SAUDE-01.png'><div class='caption'>Print SAUDE-01: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/resposta_SAUDE-02.png'><div class='caption'>Print SAUDE-02: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/resposta_SAUDE-03.png'><div class='caption'>Print SAUDE-03: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/resposta_SEG-01.png'><div class='caption'>Print SEG-01: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/resposta_SEG-02.png'><div class='caption'>Print SEG-02: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/resposta_SEG-03.png'><div class='caption'>Print SEG-03: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/resposta_AMB-01.png'><div class='caption'>Print AMB-01: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/resposta_AMB-02.png'><div class='caption'>Print AMB-02: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/resposta_EDU-01.png'><div class='caption'>Print EDU-01: resposta do chat e trechos usados como contexto.</div></div>
+
+<h2 class="page-break">5. Prints — perguntas que deram errado</h2>
+<p>Para cada erro, o primeiro print mostra a resposta e o motivo. O segundo é a tela de busca do RAG-Demo com a mesma pergunta e mostra quais trechos a busca trouxe.</p>
+<div class='figure'><img src='prints/resposta_ORIG-01.png'><div class='caption'>Print ORIG-01: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/busca_ORIG-01.png'><div class='caption'>Print ORIG-01: tela Busca Semântica do RAG-Demo, collection <code>pln_legislacao_corpus</code>, com a mesma pergunta. Mostra os trechos recuperados, em ordem. O rótulo “unknown” aparece porque as collections de cluster não têm o ponto de metadados ID 0. O número com # é o índice do chunk; no chunk 0 a tela mostra a posição na lista, porque o template usa <code>chunk_index || (index + 1)</code>.</div></div><div class='figure'><img src='prints/resposta_ORIG-03.png'><div class='caption'>Print ORIG-03: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/busca_ORIG-03.png'><div class='caption'>Print ORIG-03: tela Busca Semântica do RAG-Demo, collection <code>pln_legislacao_corpus</code>, com a mesma pergunta. Mostra os trechos recuperados, em ordem. O rótulo “unknown” aparece porque as collections de cluster não têm o ponto de metadados ID 0. O número com # é o índice do chunk; no chunk 0 a tela mostra a posição na lista, porque o template usa <code>chunk_index || (index + 1)</code>.</div></div><div class='figure'><img src='prints/resposta_AMB-03.png'><div class='caption'>Print AMB-03: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/busca_AMB-03.png'><div class='caption'>Print AMB-03: tela Busca Semântica do RAG-Demo, collection <code>pln_cluster_2_meio_ambiente</code>, com a mesma pergunta. Mostra os trechos recuperados, em ordem. O rótulo “unknown” aparece porque as collections de cluster não têm o ponto de metadados ID 0. O número com # é o índice do chunk; no chunk 0 a tela mostra a posição na lista, porque o template usa <code>chunk_index || (index + 1)</code>.</div></div><div class='figure'><img src='prints/resposta_EDU-02.png'><div class='caption'>Print EDU-02: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/busca_EDU-02.png'><div class='caption'>Print EDU-02: tela Busca Semântica do RAG-Demo, collection <code>pln_cluster_3_educacao</code>, com a mesma pergunta. Mostra os trechos recuperados, em ordem. O rótulo “unknown” aparece porque as collections de cluster não têm o ponto de metadados ID 0. O número com # é o índice do chunk; no chunk 0 a tela mostra a posição na lista, porque o template usa <code>chunk_index || (index + 1)</code>.</div></div><div class='figure'><img src='prints/resposta_EDU-03.png'><div class='caption'>Print EDU-03: resposta do chat e trechos usados como contexto.</div></div><div class='figure'><img src='prints/busca_EDU-03.png'><div class='caption'>Print EDU-03: tela Busca Semântica do RAG-Demo, collection <code>pln_cluster_3_educacao</code>, com a mesma pergunta. Mostra os trechos recuperados, em ordem. O rótulo “unknown” aparece porque as collections de cluster não têm o ponto de metadados ID 0. O número com # é o índice do chunk; no chunk 0 a tela mostra a posição na lista, porque o template usa <code>chunk_index || (index + 1)</code>.</div></div>
+
+<h2 class="page-break">6. Reprodução</h2>
+<ol>
+<li>Subir o Qdrant e indexar o corpus: <code>python scripts/ingerir_corpus.py --ingest --all</code>.</li>
+<li>Criar as collections de cluster: <code>python scripts/materializar_clusters_qdrant.py --apply</code>.</li>
+<li>Subir o app (<code>python app.py</code> ou <code>docker compose up -d rag-demo-app</code>).</li>
+<li>Rodar o golden set: <code>python scripts/avaliar_golden_set_rag.py</code>. A saída vai para <code>curadoria/golden_set_rag/resultados.json</code> e <code>resultados.csv</code>.</li>
+<li>Gerar o relatório: <code>python scripts/gerar_relatorio_golden_set.py</code> e <code>node scripts/prints_golden_set.js</code>.</li>
+</ol>
+<p>O LLM usa temperatura 0,7, então as respostas mudam um pouco a cada rodada. Este relatório usa a rodada oficial gravada em <code>resultados.json</code>; uma rodada anterior, feita só para testar o script, teve os mesmos vereditos. As collections de cluster não têm o ponto de metadados ID 0. Para a busca densa funcionar nelas, o backend agora deduz o modelo pela dimensão do vetor (1.536 corresponde ao modelo da OpenAI), com teste em <code>tests/test_infer_embedding_model.py</code>.</p>
+</body></html>

@@ -1,0 +1,45 @@
+{
+  "descricao": "Revisão manual das respostas da rodada oficial (resultados.json), comparadas ao texto dos PDFs. O veredito automático foi mantido; aqui fica a explicação de cada erro e as ressalvas.",
+  "notas": {
+    "ORIG-01": {
+      "veredito_manual": "erro parcial",
+      "causa": "Identificação do documento",
+      "explicacao": "O conteúdo está certo (uma vez ao ano, ensino médio, redes pública e privada), mas a resposta não diz qual é o PL. O cabeçalho do PDF traz 'PROJETO DE LEI Nº XX, DE 2025' e o LLM repetiu isso. O número 338/2025 aparece só no rodapé da assinatura eletrônica ('PL n.338/2025'), num trecho que estava no contexto. O campo proposicao do payload não é enviado ao LLM."
+    },
+    "ORIG-03": {
+      "veredito_manual": "erro",
+      "causa": "Trecho certo fora do contexto e mistura de documentos",
+      "explicacao": "Os dois PLs foram recuperados, mas o trecho com a pena do PL 6566/2025 (reclusão de 4 a 8 anos, chunk 1) ficou fora dos 3 trechos enviados ao LLM. O terceiro trecho era do PL 3589/2021 (aumento de um terço à metade), e o LLM atribuiu essa regra ao PL 6566/2025. Os números dos PLs também não aparecem, porque os cabeçalhos dos PDFs vêm sem número."
+    },
+    "AMB-03": {
+      "veredito_manual": "erro",
+      "causa": "Chunking por página",
+      "explicacao": "Os critérios do art. 3º ficam divididos entre a página 1 (inciso I) e a página 2 (incisos II a IV). Como o chunking é feito página a página, os incisos II a IV estão no chunk 2, que não entrou no contexto. A resposta trouxe só o inciso I, sem inventar os demais."
+    },
+    "EDU-02": {
+      "veredito_manual": "erro",
+      "causa": "Trecho certo fora do contexto",
+      "explicacao": "O PL certo foi recuperado, mas os trechos enviados (chunks 3, 2 e 5) tratam do aplicativo, da formação de professores e da prestação de contas. O chunk 0, que diz que estados e municípios aderem de forma voluntária, não foi recuperado, e o chunk 1, com a continuação dessa regra, veio em 4º lugar, fora do contexto. A resposta diz que podem aderir 'estabelecimentos de ensino' e 'entidades privadas, nacionais e internacionais', o que não está no PL: o texto só prevê convênios com essas entidades."
+    },
+    "EDU-03": {
+      "veredito_manual": "erro",
+      "causa": "Lista dividida em vários chunks",
+      "explicacao": "As adaptações do art. 2º (incisos I a VI) começam no chunk 0 e continuam nos chunks 1 e 2. O contexto recebeu o chunk 0 e dois trechos da justificativa (5 e 6). A resposta cita só o inciso I e uma frase genérica, sem as outras cinco adaptações, como a flexibilidade de tempo."
+    },
+    "SEG-01": {
+      "veredito_manual": "acerto com ressalva",
+      "causa": "Detalhe inferido",
+      "explicacao": "O PL e os incisos estão certos. Porém, a resposta associa cada inciso a um tipo de decisão (V = prisão temporária, VIII = preventiva, X = busca e apreensão). A justificação do PL cita esses exemplos, mas não faz essa associação inciso por inciso."
+    },
+    "SEG-03": {
+      "veredito_manual": "acerto",
+      "causa": "",
+      "explicacao": "O diagnóstico de evidência deu falso porque a frase completa do art. 4º ficou dividida entre dois chunks. A informação chegou ao LLM pelo chunk 1 ('aplicativo nativo') e pelo chunk 3 ('pré-instalado')."
+    },
+    "EDU-01": {
+      "veredito_manual": "acerto",
+      "causa": "",
+      "explicacao": "O diagnóstico de evidência deu falso porque o trecho do art. 2º não estava entre os 3 enviados. A mesma regra (IPCA, primeiro mês do exercício) aparece na justificação (chunk 2), que estava no contexto."
+    }
+  }
+}

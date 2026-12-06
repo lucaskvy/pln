@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Painel de respostas do golden set</title>
+<style>
+:root { --ink:#1f2328; --muted:#59636e; --line:#d1d9e0; --soft:#f6f8fa;
+        --ok:#1a7f37; --ok-bg:#dafbe1; --bad:#cf222e; --bad-bg:#ffebe9; --warn:#9a6700; --warn-bg:#fff8c5; }
+* { box-sizing: border-box; }
+body { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--ink);
+       margin: 0; line-height: 1.5; font-size: 13.5px; }
+h1 { font-size: 26px; margin: 0 0 6px; }
+h2 { font-size: 19px; margin: 28px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+h3 { font-size: 15px; margin: 18px 0 6px; }
+p { margin: 6px 0; }
+code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; background: var(--soft);
+       padding: 1px 4px; border-radius: 4px; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 12px; font-size: 12.5px; }
+th, td { border: 1px solid var(--line); padding: 5px 7px; vertical-align: top; text-align: left; }
+th { background: var(--soft); font-weight: 600; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.pill { display: inline-block; padding: 1px 9px; border-radius: 999px; font-weight: 600; font-size: 12px; }
+.ok { color: var(--ok); background: var(--ok-bg); }
+.bad { color: var(--bad); background: var(--bad-bg); }
+.warn { color: var(--warn); background: var(--warn-bg); }
+.card { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin: 0 0 16px;
+        background: #fff; break-inside: avoid; }
+.card-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.card-id { font-weight: 700; font-size: 14px; }
+.chip { border: 1px solid var(--line); border-radius: 6px; padding: 1px 7px; font-size: 12px; color: var(--muted); }
+.card-head .pill { margin-left: auto; }
+.question { font-size: 15px; font-weight: 600; margin: 4px 0 10px; }
+.label { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
+         font-weight: 600; margin: 10px 0 4px; }
+.answer { background: var(--soft); border-left: 3px solid #8c959f; border-radius: 6px; padding: 8px 12px; }
+.answer p, .answer li { margin: 3px 0; }
+.answer ul, .answer ol { margin: 4px 0; padding-left: 20px; }
+.answer h1, .answer h2, .answer h3 { font-size: 13.5px; border: 0; margin: 6px 0 2px; padding: 0; }
+.ref { border-left: 3px solid var(--ok); padding: 4px 12px; color: #24292f; }
+.why { border-left: 3px solid var(--bad); background: var(--bad-bg); padding: 6px 12px; border-radius: 6px; }
+.why.warn { border-left-color: var(--warn); background: var(--warn-bg); }
+.facts span { display: inline-block; margin: 2px 6px 2px 0; }
+.src td { font-size: 12px; }
+.mark-ok { color: var(--ok); font-weight: 700; }
+.mark-bad { color: var(--bad); font-weight: 700; }
+.figure { margin: 10px 0 18px; break-inside: avoid; }
+.figure img { width: 100%; border: 1px solid var(--line); border-radius: 6px; }
+.caption { color: var(--muted); font-size: 12px; margin-top: 4px; }
+.cover { padding: 60px 0 30px; border-bottom: 2px solid var(--ink); margin-bottom: 20px; }
+.cover .sub { font-size: 15px; color: var(--muted); }
+.kpis { display: flex; gap: 12px; margin: 14px 0; }
+.kpi { flex: 1; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.kpi b { display: block; font-size: 22px; }
+.kpi span { color: var(--muted); font-size: 12px; }
+.page-break { break-before: page; }
+table.fixed { table-layout: fixed; }
+table.fixed code { word-break: break-all; font-size: 11px; }
+body { width: 1000px; padding: 16px; background: #fff; }</style></head><body>
+<div class="card" id="card-ORIG-01">
+  <div class="card-head">
+    <span class="card-id">ORIG-01</span>
+    <span class="chip">collection: <code>pln_legislacao_corpus</code></span>
+    <span class="chip">Coleção original</span>
+    <span class="chip">tipo: direta</span>
+    <span class="pill bad">DEU ERRADO</span>
+  </div>
+  <div class="question">❓ Qual projeto de lei torna obrigatória a exibição do filme &quot;Ainda Estou Aqui&quot; nas escolas e com que frequência o filme deve ser exibido?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>O projeto de lei que torna obrigatória a exibição do filme "Ainda Estou Aqui" nas escolas é o <strong>PROJETO DE LEI Nº XX, DE 2025</strong>, da Deputada Delegada Adriana Accorsi. De acordo com o artigo 2º do projeto, o filme deve ser exibido pelo menos <strong>uma vez ao ano</strong>, durante o ano letivo, nas escolas de ensino médio da rede pública e privada. Além da exibição, devem ser realizadas atividades pedagógicas complementares que incentivem o debate e a reflexão entre os estudantes.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 338/2025</td><td class='num'>0</td><td class='num'>82.2%</td><td><span class="mark-ok">✓ esperado</span></td><td>CÂMARA DOS DEPUTADOS Gabinete da Deputada Delegada Adriana Accorsi - PT/GO PROJETO DE LEI Nº XX, DE 2025 (Da Sra. Delegada Adriana Accorsi) Dispõe sob…</td></tr><tr><td class='num'>2</td><td>PL 338/2025</td><td class='num'>1</td><td class='num'>70.2%</td><td><span class="mark-ok">✓ esperado</span></td><td>debate e a reflexão entre os estudantes, incluindo: I - Discussões orientadas por professores das disciplinas correlatas; II - Elaboração de redações …</td></tr><tr><td class='num'>3</td><td>PL 256/2023</td><td class='num'>0</td><td class='num'>60.3%</td><td><span class="mark-bad">outro PL</span></td><td>PROJETO DE LEI Nº , DE 2023 (Do Sr. Delegado Bruno Lima) Dispõe sobre a veiculação de propagandas de combate à violência contra a mulher e contra o ab…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-bad'>✗ 338/2025</span><span class='mark-ok'>✓ uma vez ao ano</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 338/2025</div>
+  <div class="ref">É o PL 338/2025, da Deputada Delegada Adriana Accorsi. Ele obriga escolas de ensino médio públicas e privadas a exibir o filme pelo menos uma vez ao ano, durante o ano letivo, com atividades pedagógicas complementares.</div>
+  <div class='label'>Por que deu errado: Identificação do documento</div><div class='why'>O conteúdo está certo (uma vez ao ano, ensino médio, redes pública e privada), mas a resposta não diz qual é o PL. O cabeçalho do PDF traz &#x27;PROJETO DE LEI Nº XX, DE 2025&#x27; e o LLM repetiu isso. O número 338/2025 aparece só no rodapé da assinatura eletrônica (&#x27;PL n.338/2025&#x27;), num trecho que estava no contexto. O campo proposicao do payload não é enviado ao LLM.</div>
+</div>
+<div class="card" id="card-ORIG-02">
+  <div class="card-head">
+    <span class="card-id">ORIG-02</span>
+    <span class="chip">collection: <code>pln_legislacao_corpus</code></span>
+    <span class="chip">Coleção original</span>
+    <span class="chip">tipo: detalhe</span>
+    <span class="pill ok">DEU CERTO</span>
+  </div>
+  <div class="question">❓ Qual seria o valor da bolsa permanência para estudantes indígenas e quilombolas e como esse valor seria reajustado?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>O valor da Bolsa de Permanência para estudantes indígenas e quilombolas será de R$ 1.000,00 (mil reais). Este valor será reajustado anualmente pelo índice oficial de inflação do País. Essa informação é importante, pois busca garantir que os estudantes recebam um apoio financeiro que se mantenha relevante em relação ao custo de vida e às necessidades financeiras que podem surgir ao longo do tempo.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 4237/2021</td><td class='num'>1</td><td class='num'>71.5%</td><td><span class="mark-ok">✓ esperado</span></td><td>§ 9º O valor da Bolsa de Permanência de que trata o parágrafo anterior, concedida a estudantes indígenas e quilombolas será de R$ 1.000,00 (mil reais)…</td></tr><tr><td class='num'>2</td><td>PL 4237/2021</td><td class='num'>0</td><td class='num'>69.0%</td><td><span class="mark-ok">✓ esperado</span></td><td>PROJETO DE LEI Nº , DE 2021 (Do Sr. Hugo Motta) Fixa o valor da bolsa permanência destinada a garantir o acesso e a permanência do estudante no ensino…</td></tr><tr><td class='num'>3</td><td>PL 4237/2021</td><td class='num'>2</td><td class='num'>66.0%</td><td><span class="mark-ok">✓ esperado</span></td><td>Art. 4º Esta lei entra em vigor na data de sua publicação. JUSTIFICAÇÃO O valor do Bolsa Permanência, criado em 2013, destinado a garantir aos estudan…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ 1.000</span><span class='mark-ok'>✓ inflacao</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 4237/2021</div>
+  <div class="ref">Pelo PL 4237/2021, a Bolsa de Permanência para indígenas e quilombolas seria de R$ 1.000,00, reajustada anualmente pelo índice oficial de inflação. Para os demais estudantes em vulnerabilidade, o valor nunca seria inferior a 80% desse valor.</div>
+  
+</div>
+<div class="card" id="card-ORIG-03">
+  <div class="card-head">
+    <span class="card-id">ORIG-03</span>
+    <span class="chip">collection: <code>pln_legislacao_corpus</code></span>
+    <span class="chip">Coleção original</span>
+    <span class="chip">tipo: multi-documento</span>
+    <span class="pill bad">DEU ERRADO</span>
+  </div>
+  <div class="question">❓ Quais projetos de lei propõem aumentar a pena do crime de esbulho possessório e quais penas cada um propõe?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>Dois projetos de lei foram apresentados com o objetivo de aumentar a pena do crime de esbulho possessório, conforme o contexto fornecido:</p>
+<ol>
+<li><strong>Projeto de Lei nº de 2021 (Do Sr. Delegado Éder Mauro)</strong>:</li>
+<li>Este projeto propõe que, ao alterar o art. 161 do Código Penal, a pena para o crime de esbulho possessório seja elevada para reclusão de <strong>um a quatro anos</strong>, além de multa. </li>
+<li>
+<p>O projeto inclui a punição para quem invade, com violência à pessoa ou grave ameaça, ou com o concurso de mais de duas pessoas.</p>
+</li>
+<li>
+<p><strong>Projeto de Lei nº de 2025 (Do Sr. André Fernandes)</strong>:</p>
+</li>
+<li>Este projeto também visa agravar a pena do crime de esbulho possessório, mas não especifica as novas penas no trecho disponível. No entanto, menciona que a pena deve ser aumentada de <strong>um terço à metade</strong> em determinadas circunstâncias, além de tipificar a invasão coletiva de propriedade.</li>
+</ol>
+<p>Em resumo, o primeiro projeto fixa uma pena de reclusão de um a quatro anos, enquanto o segundo projeto sugere um aumento da pena de um terço à metade, embora os detalhes precisos da nova pena não estejam claramente especificados no texto disponível.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 3589/2021</td><td class='num'>0</td><td class='num'>76.4%</td><td><span class="mark-ok">✓ esperado</span></td><td>PROJETO DE LEI Nº , DE 2021 (Do Sr. DELEGADO ÉDER MAURO ) Altera o art. 161 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal- aumentan…</td></tr><tr><td class='num'>2</td><td>PL 6566/2025</td><td class='num'>0</td><td class='num'>73.3%</td><td><span class="mark-ok">✓ esperado</span></td><td>PROJETO DE LEI N° , DE 2025 (Do Sr. ANDRÉ FERNANDES) Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para agravar a pena do cr…</td></tr><tr><td class='num'>3</td><td>PL 3589/2021</td><td class='num'>2</td><td class='num'>68.9%</td><td><span class="mark-ok">✓ esperado</span></td><td>autoridades, a pena deverá ser aumentada de um terço à metade . (NR)” Art. 2º Esta Lei entra em vigor na data de sua publicação. JUSTIFICAÇÃO O esbulh…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-bad'>✗ 3589/2021</span><span class='mark-bad'>✗ 6566/2025</span><span class='mark-ok'>✓ um a quatro anos</span><span class='mark-bad'>✗ 4 a 8 anos</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 3589/2021, PL 6566/2025</div>
+  <div class="ref">São dois projetos. O PL 3589/2021 muda o art. 161 do Código Penal para pena de reclusão de um a quatro anos e multa, dobrada se houver violência. O PL 6566/2025 propõe reclusão de 4 a 8 anos e multa para o esbulho possessório do inciso II do § 1º.</div>
+  <div class='label'>Por que deu errado: Trecho certo fora do contexto e mistura de documentos</div><div class='why'>Os dois PLs foram recuperados, mas o trecho com a pena do PL 6566/2025 (reclusão de 4 a 8 anos, chunk 1) ficou fora dos 3 trechos enviados ao LLM. O terceiro trecho era do PL 3589/2021 (aumento de um terço à metade), e o LLM atribuiu essa regra ao PL 6566/2025. Os números dos PLs também não aparecem, porque os cabeçalhos dos PDFs vêm sem número.</div>
+</div>
+<div class="card" id="card-SAUDE-01">
+  <div class="card-head">
+    <span class="card-id">SAUDE-01</span>
+    <span class="chip">collection: <code>pln_cluster_0_saude</code></span>
+    <span class="chip">Cluster 0 · Saúde</span>
+    <span class="chip">tipo: direta</span>
+    <span class="pill ok">DEU CERTO</span>
+  </div>
+  <div class="question">❓ Qual medicamento para TDAH um projeto de lei propõe incluir no SUS e quem fica responsável por garantir o acesso a ele?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>O projeto de lei propõe incluir o medicamento metilfenidato no Sistema Único de Saúde (SUS) para o tratamento do Transtorno do Déficit de Atenção e Hiperatividade (TDAH). A responsabilidade por garantir o acesso ao metilfenidato será do Ministério da Saúde, que deverá adquirir e distribuir o medicamento ou repassar incentivos aos Estados e municípios para essa finalidade.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 3642/2023</td><td class='num'>0</td><td class='num'>79.7%</td><td><span class="mark-ok">✓ esperado</span></td><td>PROJETO DE LEI Nº de 2023 (DA SRA. DANIELA REINEHR) Dispõe sobre a incorporação obrigatória do medicamento metilfenidato para o tratamento do Transtor…</td></tr><tr><td class='num'>2</td><td>PL 3642/2023</td><td class='num'>5</td><td class='num'>77.7%</td><td><span class="mark-ok">✓ esperado</span></td><td>Nesse sentido, a incorporação obrigatória do medicamento metilfenidato é uma medida crucial para alcançar esse objetivo e garantir o acesso ao tratame…</td></tr><tr><td class='num'>3</td><td>PL 3642/2023</td><td class='num'>1</td><td class='num'>77.3%</td><td><span class="mark-ok">✓ esperado</span></td><td>gratuitamente aos pacientes que apresentarem prescrição médica e estiverem cadastrados no SUS. Art. 4º O Ministério da Saúde deverá implementar campan…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ metilfenidato</span><span class='mark-ok'>✓ ministerio da saude</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 3642/2023</div>
+  <div class="ref">O PL 3642/2023 inclui o metilfenidato no rol de medicamentos do SUS. O Ministério da Saúde garante o acesso, comprando e distribuindo o medicamento ou repassando incentivo a estados e municípios. O remédio seria gratuito para quem tiver prescrição médica e cadastro no SUS.</div>
+  
+</div>
+<div class="card" id="card-SAUDE-02">
+  <div class="card-head">
+    <span class="card-id">SAUDE-02</span>
+    <span class="chip">collection: <code>pln_cluster_0_saude</code></span>
+    <span class="chip">Cluster 0 · Saúde</span>
+    <span class="chip">tipo: direta</span>
+    <span class="pill ok">DEU CERTO</span>
+  </div>
+  <div class="question">❓ Para onde iria o dinheiro arrecadado com o Imposto Seletivo sobre cigarros e bebidas alcoólicas e para que ele seria usado?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>O dinheiro arrecadado com o Imposto Seletivo sobre cigarros e bebidas alcoólicas será integralmente destinado ao Fundo Nacional de Saúde. Essa arrecadação será utilizada para o financiamento de ações e serviços públicos de saúde voltados à prevenção e ao tratamento do câncer, assim como ao enfrentamento de outras doenças relacionadas ao uso dessas substâncias. O objetivo é melhorar a saúde pública e reduzir os impactos negativos que o consumo de produtos fumígenos e bebidas alcoólicas pode causar à população.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 4353/2025</td><td class='num'>1</td><td class='num'>64.0%</td><td><span class="mark-ok">✓ esperado</span></td><td>prevenção e ao tratamento do câncer, bem como de outras doenças relacionadas ao uso dessas substâncias. Art. 2º. A arrecadação com o Imposto Seletivo,…</td></tr><tr><td class='num'>2</td><td>PL 4353/2025</td><td class='num'>0</td><td class='num'>60.2%</td><td><span class="mark-ok">✓ esperado</span></td><td>CÂMARA DOS DEPUTADOS Gabinete do Deputado Eduardo da Fonte PROJETO DE LEI COMPLEMENTAR Nº , DE 2025. (Do Senhor Eduardo da Fonte) Estabelece que a arr…</td></tr><tr><td class='num'>3</td><td>PL 4353/2025</td><td class='num'>4</td><td class='num'>56.0%</td><td><span class="mark-ok">✓ esperado</span></td><td>será vinculado ao Fundo Nacional de Saúde para custeio de ações e serviços públicos de saúde voltados à prevenção e ao enfrentamento do câncer, bem co…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ fundo nacional de saude</span><span class='mark-ok'>✓ cancer</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 4353/2025</div>
+  <div class="ref">Pelo PL 4353/2025 (projeto de lei complementar), toda a arrecadação do Imposto Seletivo sobre produtos fumígenos e bebidas alcoólicas iria para o Fundo Nacional de Saúde. O dinheiro financiaria, no SUS, a prevenção e o tratamento do câncer e de outras doenças ligadas ao uso dessas substâncias.</div>
+  
+</div>
+<div class="card" id="card-SAUDE-03">
+  <div class="card-head">
+    <span class="card-id">SAUDE-03</span>
+    <span class="chip">collection: <code>pln_cluster_0_saude</code></span>
+    <span class="chip">Cluster 0 · Saúde</span>
+    <span class="chip">tipo: detalhe</span>
+    <span class="pill ok">DEU CERTO</span>
+  </div>
+  <div class="question">❓ Em caso de suspeita de câncer, em quanto tempo os resultados dos exames devem ser entregues ao paciente, segundo o projeto que altera a Lei 12.732/2012?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>Segundo o projeto que altera a Lei nº 12.732/2012, os resultados dos exames realizados em caso de suspeita de câncer devem ser entregues ao paciente no prazo máximo de 30 dias. Essa proposta visa garantir que os pacientes recebam seus resultados de forma mais rápida, evitando a grande variação de tempo que atualmente pode ocorrer, onde alguns pacientes recebem os resultados em apenas dois dias enquanto outros podem esperar até oito meses.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 3063/2022</td><td class='num'>6</td><td class='num'>79.0%</td><td><span class="mark-ok">✓ esperado</span></td><td>a exigência do Ministério da Saúde de que todos dos registros de novos casos de câncer sejam feitos pelo sistema de Informação do Câncer – Siscan. Nes…</td></tr><tr><td class='num'>2</td><td>PL 3063/2022</td><td class='num'>2</td><td class='num'>75.2%</td><td><span class="mark-ok">✓ esperado</span></td><td>§ 5º No caso do § 3º, os resultados dos exames realizados deverão ser entregues ao paciente no prazo máximo de 30 (trinta) dias. § 6º Durante os atend…</td></tr><tr><td class='num'>3</td><td>PL 3063/2022</td><td class='num'>3</td><td class='num'>73.8%</td><td><span class="mark-ok">✓ esperado</span></td><td>Sistema Único de Saúde (SUS) tenha seu tratamento oncológico iniciado em até, no máximo, 60 dias após o diagnóstico. Esse prazo foi determinado porque…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ 30 dias</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 3063/2022</div>
+  <div class="ref">O PL 3063/2022 fixa o prazo máximo de 30 dias para entregar ao paciente os resultados dos exames feitos em caso de suspeita de neoplasia maligna.</div>
+  
+</div>
+<div class="card" id="card-SEG-01">
+  <div class="card-head">
+    <span class="card-id">SEG-01</span>
+    <span class="chip">collection: <code>pln_cluster_1_seguranca</code></span>
+    <span class="chip">Cluster 1 · Segurança</span>
+    <span class="chip">tipo: detalhe</span>
+    <span class="pill warn">DEU CERTO (com ressalva)</span>
+  </div>
+  <div class="question">❓ Qual projeto permite que o delegado de polícia recorra quando medidas cautelares são negadas durante a investigação, e em quais hipóteses do Código de Processo Penal?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>O projeto que permite que o delegado de polícia recorra do indeferimento de medidas cautelares durante a investigação criminal é o Projeto de Lei nº 4689/2024, apresentado pelo Deputado Delegado Marcelo Freitas. Esse projeto altera a Lei nº 12.830, de 20 de junho de 2013, para conceder ao delegado a prerrogativa de interpor recurso em situações específicas.</p>
+<p>As hipóteses em que o delegado pode recorrer estão previstas no artigo 581 do Código de Processo Penal (Decreto-Lei nº 3.689, de 3 de outubro de 1941). As situações mencionadas no projeto incluem os incisos V, VIII, X e XIII desse artigo, que tratam de:</p>
+<ul>
+<li>V: decisões que versam sobre a prisão temporária</li>
+<li>VIII: decisões que versam sobre a prisão preventiva</li>
+<li>X: decisões que versam sobre a busca e apreensão domiciliar</li>
+<li>XIII: decisões que versam sobre outras medidas cautelares que possam ser solicitadas.</li>
+</ul>
+<p>Assim, o projeto visa garantir que o delegado, como responsável pela investigação, tenha a possibilidade de contestar decisões que possam impactar a eficácia da persecução criminal.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 4689/2024</td><td class='num'>0</td><td class='num'>69.3%</td><td><span class="mark-ok">✓ esperado</span></td><td>CÂMARA DOS DEPUTADOS Gabinete do Deputado DELEGADO MARCELO FREITAS – União/MG PROJETO DE LEI Nº , DE 2024 (Do Sr. DELEGADO MARCELO FREITAS) Altera a L…</td></tr><tr><td class='num'>2</td><td>PL 4689/2024</td><td class='num'>2</td><td class='num'>67.2%</td><td><span class="mark-ok">✓ esperado</span></td><td>CÂMARA DOS DEPUTADOS Gabinete do Deputado DELEGADO MARCELO FREITAS – União/MG 2 Considerando que o delegado de polícia está à frente das investigações…</td></tr><tr><td class='num'>3</td><td>PL 4689/2024</td><td class='num'>1</td><td class='num'>64.0%</td><td><span class="mark-ok">✓ esperado</span></td><td>curso da investigação criminal de sua competência, nos casos do art. 581, V, VIII, X e XIII, do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código …</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ 4689/2024</span><span class='mark-ok'>✓ 581</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 4689/2024</div>
+  <div class="ref">O PL 4689/2024 altera a Lei 12.830/2013 para que o delegado possa interpor recurso, durante a investigação, nos casos do art. 581, incisos V, VIII, X e XIII, do Código de Processo Penal.</div>
+  <div class='label'>Ressalva: Detalhe inferido</div><div class='why warn'>O PL e os incisos estão certos. Porém, a resposta associa cada inciso a um tipo de decisão (V = prisão temporária, VIII = preventiva, X = busca e apreensão). A justificação do PL cita esses exemplos, mas não faz essa associação inciso por inciso.</div>
+</div>
+<div class="card" id="card-SEG-02">
+  <div class="card-head">
+    <span class="card-id">SEG-02</span>
+    <span class="chip">collection: <code>pln_cluster_1_seguranca</code></span>
+    <span class="chip">Cluster 1 · Segurança</span>
+    <span class="chip">tipo: direta</span>
+    <span class="pill ok">DEU CERTO</span>
+  </div>
+  <div class="question">❓ O que é o Protocolo Mulher Segura e em quais tipos de estabelecimento ele deve ser adotado?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>O Protocolo Mulher Segura é uma legislação proposta que estabelece diretrizes para a atuação e prevenção da violência sexual contra mulheres em ambientes de entretenimento, hospedagem e lazer, tanto públicos quanto privados. O objetivo é garantir a segurança das mulheres nesses locais e assegurar que haja procedimentos adequados para lidar com situações de violência sexual.</p>
+<p>Este protocolo deve ser adotado em diversos tipos de estabelecimentos, incluindo:</p>
+<ul>
+<li>Hotéis</li>
+<li>Casas de espetáculos de qualquer natureza</li>
+<li>Bares</li>
+<li>Boates</li>
+<li>Motéis</li>
+<li>Restaurantes</li>
+<li>Eventos públicos ou privados</li>
+</ul>
+<p>Esses locais devem implementar as medidas previstas no protocolo para garantir a proteção e o suporte às vítimas de violência sexual, além de serem responsáveis pela capacitação de seus funcionários para prestar o auxílio necessário.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 366/2023</td><td class='num'>0</td><td class='num'>68.4%</td><td><span class="mark-ok">✓ esperado</span></td><td>PROJETO DE LEI Nº , DE 2023 (Da Deputada Delegada Ione) Dispõe sobre o Protocolo Mulher Segura de atuação e de prevenção a ser adotado em ambientes de…</td></tr><tr><td class='num'>2</td><td>PL 366/2023</td><td class='num'>3</td><td class='num'>67.7%</td><td><span class="mark-ok">✓ esperado</span></td><td>VI – Proceder de imediato à abordagem do agressor, se possível, separando -o do local onde estiver a vítima, possibilitan do a necessária abordagem pe…</td></tr><tr><td class='num'>3</td><td>PL 366/2023</td><td class='num'>4</td><td class='num'>65.3%</td><td><span class="mark-ok">✓ esperado</span></td><td>inclusive terceirizados, para socorrer e encaminhar adequadamente as vítimas de violência sexual, receberão o Selo Mulher Segura . Parágrafo único . P…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ hotel</span><span class='mark-ok'>✓ bares</span><span class='mark-ok'>✓ boates</span><span class='mark-ok'>✓ restaurantes</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 366/2023</div>
+  <div class="ref">É um protocolo de atuação e prevenção contra a violência sexual contra mulheres, criado pelo PL 366/2023. Deve ser adotado por hotéis, casas de espetáculos, bares, boates, motéis, restaurantes e eventos públicos ou privados.</div>
+  
+</div>
+<div class="card" id="card-SEG-03">
+  <div class="card-head">
+    <span class="card-id">SEG-03</span>
+    <span class="chip">collection: <code>pln_cluster_1_seguranca</code></span>
+    <span class="chip">Cluster 1 · Segurança</span>
+    <span class="chip">tipo: detalhe</span>
+    <span class="pill ok">DEU CERTO</span>
+  </div>
+  <div class="question">❓ O que o projeto do aplicativo de denúncia de abuso sexual contra crianças exige dos fabricantes de smartphones e tablets?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>O projeto do aplicativo de denúncia de abuso sexual contra crianças e adolescentes estabelece algumas exigências para os fabricantes e desenvolvedores de smartphones e tablets. Essas exigências incluem:</p>
+<ol>
+<li>
+<p><strong>Pré-instalação do aplicativo</strong>: Os fabricantes devem garantir que o aplicativo de denúncia esteja pré-instalado nos dispositivos vendidos no território nacional, e ele não pode ser removido pelo usuário final.</p>
+</li>
+<li>
+<p><strong>Atualizações regulares</strong>: É necessário que os fabricantes assegurem que o aplicativo seja atualizado regularmente, de acordo com as versões disponibilizadas pela União.</p>
+</li>
+</ol>
+<p>Essas medidas visam garantir que o aplicativo esteja amplamente disponível e acessível a todas as crianças e adolescentes, permitindo que possam denunciar casos de violência e abusos de forma rápida e discreta.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 2427/2024</td><td class='num'>1</td><td class='num'>78.3%</td><td><span class="mark-ok">✓ esperado</span></td><td>aplicativo para denúncia de casos de abusos e violência sexual contra crianças e adolescentes, contendo: I - telefones e meios de contatos necessários…</td></tr><tr><td class='num'>2</td><td>PL 2427/2024</td><td class='num'>3</td><td class='num'>71.6%</td><td><span class="mark-ok">✓ esperado</span></td><td>CÂMARA DOS DEPUTADOS Deputado Dr. Victor Linhalis § 1º Os fabricantes e desenvolvedores deverão garantir que o aplicativo esteja pré-instalado e não p…</td></tr><tr><td class='num'>3</td><td>PL 2427/2024</td><td class='num'>4</td><td class='num'>68.2%</td><td><span class="mark-ok">✓ esperado</span></td><td>eficaz para a população denunciar casos de violência e abusos, promovendo a celeridade na apuração dos fatos e a proteção das vítimas. O modelo do apl…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ nativo</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 2427/2024</div>
+  <div class="ref">O PL 2427/2024 obriga os fabricantes e desenvolvedores de sistemas operacionais de smartphones e tablets vendidos no Brasil a incluir o aplicativo de denúncia como aplicativo nativo nos aparelhos.</div>
+  
+</div>
+<div class="card" id="card-AMB-01">
+  <div class="card-head">
+    <span class="card-id">AMB-01</span>
+    <span class="chip">collection: <code>pln_cluster_2_meio_ambiente</code></span>
+    <span class="chip">Cluster 2 · Meio Ambiente</span>
+    <span class="chip">tipo: direta</span>
+    <span class="pill ok">DEU CERTO</span>
+  </div>
+  <div class="question">❓ Em quais municípios ficaria a Área de Proteção Ambiental de Canavieiras e qual seria a sua área aproximada?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>A Área de Proteção Ambiental de Canavieiras ficaria localizada nos Municípios de Canavieiras, Belmonte e Una, no Estado da Bahia. A área aproximada dessa proteção ambiental seria de 100.645,85 hectares, o que corresponde a cem mil, seiscentos e quarenta e cinco hectares e oitenta e cinco centiares.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 2381/2021</td><td class='num'>0</td><td class='num'>69.6%</td><td><span class="mark-ok">✓ esperado</span></td><td>PROJETO DE LEI Nº , DE 2021 (Do Sr. Uldurico Junior ) Dispõe sobre a criação da Área de Proteção Ambiental de Canavieiras, localizada nos Municípios d…</td></tr><tr><td class='num'>2</td><td>PL 2381/2021</td><td class='num'>6</td><td class='num'>62.5%</td><td><span class="mark-ok">✓ esperado</span></td><td>segue por uma reta de azimute 305°47&#x27;20” e distância aproximada de 2.864m até o ponto 18, de coordenadas geográficas aproximadas 38°56&#x27;32,17&#x27;&#x27;Wgr e 15…</td></tr><tr><td class='num'>3</td><td>PL 2381/2021</td><td class='num'>18</td><td class='num'>61.6%</td><td><span class="mark-ok">✓ esperado</span></td><td>Art. 4º Esta Lei entra em vigor na data de sua publicação. JUSTIFICAÇÃO Este projeto de lei tem como objetivo criar Área de Proteção Ambiental – APA -…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ belmonte</span><span class='mark-ok'>✓ una</span><span class='mark-ok'>✓ 100.645</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 2381/2021</div>
+  <div class="ref">Pelo PL 2381/2021, a APA ficaria nos municípios de Canavieiras, Belmonte e Una, na Bahia, com área aproximada de 100.645,85 hectares.</div>
+  
+</div>
+<div class="card" id="card-AMB-02">
+  <div class="card-head">
+    <span class="card-id">AMB-02</span>
+    <span class="chip">collection: <code>pln_cluster_2_meio_ambiente</code></span>
+    <span class="chip">Cluster 2 · Meio Ambiente</span>
+    <span class="chip">tipo: detalhe</span>
+    <span class="pill ok">DEU CERTO</span>
+  </div>
+  <div class="question">❓ Qual pena um projeto propõe para quem provocar incêndio em Unidade de Conservação, e qual seria a pena se o crime fosse culposo?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>O projeto de lei proposto pelo Dep. Pedro Aihara estabelece as seguintes penas para quem provocar incêndio em uma Unidade de Conservação de Proteção Integral ou em uma Unidade de Conservação de Uso Sustentável:</p>
+<ol>
+<li>
+<p><strong>Se o crime for doloso (intencional)</strong>: A pena prevista é de reclusão, de dois a seis anos, e multa.</p>
+</li>
+<li>
+<p><strong>Se o crime for culposo (sem intenção)</strong>: A pena é de detenção, de um a três anos, e multa.</p>
+</li>
+</ol>
+<p>Além disso, o responsável pelo dano é obrigado a arcar com os custos de recuperação da área afetada. Essa proposta visa endurecer as penalidades para proteger o meio ambiente e as unidades de conservação.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 5809/2023</td><td class='num'>0</td><td class='num'>69.3%</td><td><span class="mark-ok">✓ esperado</span></td><td>CÂMARA DOS DEPUTADOS Gabinete Dep. Federal PEDRO AIHARA - MG PROJETO DE LEI Nº , DE 2023 (Do Sr. PEDRO AIHARA) Cria o tipo penal de incêndio em Unidad…</td></tr><tr><td class='num'>2</td><td>PL 5809/2023</td><td class='num'>2</td><td class='num'>67.8%</td><td><span class="mark-ok">✓ esperado</span></td><td>2 CÂMARA DOS DEPUTADOS Gabinete Dep. Federal PEDRO AIHARA - MG Unidade de Conservação de Proteção Integral ou em Unidade de Conservação de Uso Sustent…</td></tr><tr><td class='num'>3</td><td>PL 5809/2023</td><td class='num'>1</td><td class='num'>64.7%</td><td><span class="mark-ok">✓ esperado</span></td><td>anos, e multa. § 2º O responsável pelo dano deverá arcar com os custos de recuperação da área afetada.” Art. 3º Esta lei entra em vigor na data de sua…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ dois a seis anos</span><span class='mark-ok'>✓ um a tres anos</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 5809/2023</div>
+  <div class="ref">O PL 5809/2023 cria o art. 40-B na Lei de Crimes Ambientais, com pena de reclusão de dois a seis anos e multa. Se o crime for culposo, a pena é de detenção de um a três anos e multa. O responsável também paga a recuperação da área.</div>
+  
+</div>
+<div class="card" id="card-AMB-03">
+  <div class="card-head">
+    <span class="card-id">AMB-03</span>
+    <span class="chip">collection: <code>pln_cluster_2_meio_ambiente</code></span>
+    <span class="chip">Cluster 2 · Meio Ambiente</span>
+    <span class="chip">tipo: detalhe</span>
+    <span class="pill bad">DEU ERRADO</span>
+  </div>
+  <div class="question">❓ Quais critérios o projeto sobre o pau-brasil impõe para a exploração de florestas plantadas e o comércio de artefatos da espécie?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>O projeto de lei sobre o pau-brasil (Paubrasilia echinata) impõe critérios específicos para a exploração de florestas plantadas e o comércio de artefatos produzidos a partir dessa espécie. De acordo com o Art. 3º do projeto, os principais critérios são:</p>
+<ol>
+<li><strong>Utilização Exclusiva de Árvores Cultivadas</strong>: A exploração deve ser realizada exclusivamente com árvores que foram cultivadas em sistemas agroflorestais ou que tenham se originado de plantios comerciais devidamente registrados e licenciados.</li>
+</ol>
+<p>Esses critérios visam garantir a preservação da espécie, promover o manejo sustentável e assegurar que a exploração e o comércio ocorram de forma controlada e legal. Além disso, o projeto enfatiza a importância de respeitar as disposições legais e regulamentares aplicáveis.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 3284/2024</td><td class='num'>1</td><td class='num'>78.0%</td><td><span class="mark-ok">✓ esperado</span></td><td>quaisquer artefatos produzidos a partir da espécie deverão observar o disposto no art. 35 da Lei nº 12.651, de 25 de maio de 2012. Art. 3º Sem prejuíz…</td></tr><tr><td class='num'>2</td><td>PL 3284/2024</td><td class='num'>10</td><td class='num'>69.9%</td><td><span class="mark-ok">✓ esperado</span></td><td>sérios do país, que atuam de acordo com as regras. Para que se garanta a permanência da espécie e de seus usos tradicionais, é necessário, sobretudo, …</td></tr><tr><td class='num'>3</td><td>PL 3284/2024</td><td class='num'>0</td><td class='num'>69.7%</td><td><span class="mark-ok">✓ esperado</span></td><td>C Â M A R A D O S D E P U T A D O S PROJETO DE LEI Nº , DE 2024 (Do Sr. EVAIR VIEIRA DE MELO) Dispõe sobre a proteção, o manejo sustentável e a utiliz…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-bad'>✗ 30 anos</span><span class='mark-bad'>✗ rastreabilidade</span><span class='mark-bad'>✗ replantio</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 3284/2024</div>
+  <div class="ref">O PL 3284/2024 exige: uso só de árvores de sistemas agroflorestais ou de plantios comerciais registrados e licenciados; comprovação de replantio e manutenção das novas árvores; proibição de usar madeira de árvores com menos de 30 anos; e rastreabilidade da madeira da extração até o produto final.</div>
+  <div class='label'>Por que deu errado: Chunking por página</div><div class='why'>Os critérios do art. 3º ficam divididos entre a página 1 (inciso I) e a página 2 (incisos II a IV). Como o chunking é feito página a página, os incisos II a IV estão no chunk 2, que não entrou no contexto. A resposta trouxe só o inciso I, sem inventar os demais.</div>
+</div>
+<div class="card" id="card-EDU-01">
+  <div class="card-head">
+    <span class="card-id">EDU-01</span>
+    <span class="chip">collection: <code>pln_cluster_3_educacao</code></span>
+    <span class="chip">Cluster 3 · Educação</span>
+    <span class="chip">tipo: detalhe</span>
+    <span class="pill ok">DEU CERTO</span>
+  </div>
+  <div class="question">❓ Por qual índice e em que momento o valor per capita do Programa Nacional de Alimentação Escolar (PNAE) seria reajustado?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>O valor per capita do Programa Nacional de Alimentação Escolar (PNAE) seria reajustado anualmente, no primeiro mês de cada exercício, com base no Índice Nacional de Preços ao Consumidor Amplo (IPCA). Essa proposta está detalhada no projeto de lei que altera a Lei nº 11.947, de 16 de junho de 2009. O objetivo é garantir que os valores repassados para a alimentação escolar acompanhem a inflação e os custos de alimentação atuais.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 1638/2022</td><td class='num'>2</td><td class='num'>75.3%</td><td><span class="mark-ok">✓ esperado</span></td><td>CÂMARA DOS DEPUTADOS JUSTIFICAÇÃO O projeto de lei vem dispor sobre o reajuste anual, no primeiro mês de cada exercício, do valor per capita do Progra…</td></tr><tr><td class='num'>2</td><td>PL 1638/2022</td><td class='num'>3</td><td class='num'>69.6%</td><td><span class="mark-ok">✓ esperado</span></td><td>financeiros de caráter suplementar efetuados em 10 parcelas mensais para a cobertura de 200 dias letivos, conforme o número de matriculados em cada re…</td></tr><tr><td class='num'>3</td><td>PL 1638/2022</td><td class='num'>0</td><td class='num'>69.1%</td><td><span class="mark-ok">✓ esperado</span></td><td>CÂMARA DOS DEPUTADOS PROJETO DE LEI Nº , DE 2022. (Do Sr. Aureo Ribeiro) Altera a Lei nº 11.947, de 16 de junho de 2009, para dispor sobre o reajuste …</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ ipca</span><span class='mark-ok'>✓ primeiro mes</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 1638/2022</div>
+  <div class="ref">Pelo PL 1638/2022, os valores per capita do PNAE seriam reajustados todo ano, no primeiro mês de cada exercício, pelo IPCA acumulado dos doze meses anteriores.</div>
+  
+</div>
+<div class="card" id="card-EDU-02">
+  <div class="card-head">
+    <span class="card-id">EDU-02</span>
+    <span class="chip">collection: <code>pln_cluster_3_educacao</code></span>
+    <span class="chip">Cluster 3 · Educação</span>
+    <span class="chip">tipo: direta</span>
+    <span class="pill bad">DEU ERRADO</span>
+  </div>
+  <div class="question">❓ Como funcionaria o Programa Frequência Escolar Digital e quem poderia aderir a ele?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>O Programa Frequência Escolar Digital tem como objetivo implementar uma abordagem moderna para monitorar a frequência dos alunos nas escolas de educação básica em todo o Brasil. Ele se baseia no uso de tecnologia de reconhecimento facial para registrar a entrada e a saída dos alunos, proporcionando um sistema mais eficiente e seguro de controle de frequência.</p>
+<h3>Funcionamento do Programa:</h3>
+<ol>
+<li><strong>Aplicativo ou Ferramenta Digital</strong>: O programa incluirá um aplicativo que permitirá a interação entre os alunos, suas famílias e os estabelecimentos de ensino. Entre as funcionalidades, estão:</li>
+<li>Notificações em tempo real sobre o acesso e a saída dos alunos da escola.</li>
+<li>Mensagens informativas de professores e outros profissionais da escola.</li>
+<li>
+<p>Acompanhamento da agenda dos alunos, notas, atividades realizadas e outros assuntos relevantes.</p>
+</li>
+<li>
+<p><strong>Treinamento e Capacitação</strong>: Será promovida a formação e o treinamento de professores, alunos e demais profissionais sobre as políticas e procedimentos relacionados à frequência digital.</p>
+</li>
+<li>
+<p><strong>Segurança dos Dados</strong>: Os estabelecimentos de ensino que aderirem ao programa devem garantir a segurança dos dados pessoais dos alunos, pais, responsáveis e professores, seguindo as diretrizes estabelecidas.</p>
+</li>
+<li>
+<p><strong>Relatórios</strong>: As escolas deverão emitir relatórios descrevendo as ocorrências de frequência e outros aspectos escolares relevantes.</p>
+</li>
+</ol>
+<h3>Quem pode aderir:</h3>
+<p>O programa é destinado a todos os estabelecimentos de ensino da educação básica, incluindo escolas públicas federais, estaduais, distritais e municipais. Além disso, entidades privadas, nacionais e internacionais também poderão se envolver, desde que respeitando as diretrizes do programa.</p>
+<p>Em resumo, o Programa Frequência Escolar Digital visa modernizar a gestão da frequência escolar, utilizando tecnologia, e está aberto à adesão de diversas instituições de ensino, garantindo a segurança e privacidade dos dados envolvidos.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 2539/2024</td><td class='num'>3</td><td class='num'>70.7%</td><td><span class="mark-ok">✓ esperado</span></td><td>II - identidade estudantil; III - formação e treinamento dos professores, alunos e demais profissionais que atuam na escola sobre as políticas e os pr…</td></tr><tr><td class='num'>2</td><td>PL 2539/2024</td><td class='num'>2</td><td class='num'>69.6%</td><td><span class="mark-ok">✓ esperado</span></td><td>CÂMARA DOS DEPUTADOS Gabinete da Deputada Dayany Bittencourt – União/CE pública federal, estadual, distrital e municipal, bem como com entidades priva…</td></tr><tr><td class='num'>3</td><td>PL 2539/2024</td><td class='num'>5</td><td class='num'>68.3%</td><td><span class="mark-ok">✓ esperado</span></td><td>Ministério da Educação. Parágrafo único. Os Estados e Municípios deverão prestar contas anualmente de eventuais recursos públicos recebidos para a imp…</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ reconhecimento facial</span><span class='mark-bad'>✗ voluntaria</span><span class='mark-bad'>✗ estados</span><span class='mark-bad'>✗ municipios</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 2539/2024</div>
+  <div class="ref">O PL 2539/2024 cria o programa, que usa reconhecimento facial dos alunos nas entradas e saídas das escolas públicas de educação básica. Estados e municípios aderem de forma voluntária, pelas secretarias de educação, e a União garante a infraestrutura de internet e energia.</div>
+  <div class='label'>Por que deu errado: Trecho certo fora do contexto</div><div class='why'>O PL certo foi recuperado, mas os trechos enviados (chunks 3, 2 e 5) tratam do aplicativo, da formação de professores e da prestação de contas. O chunk 0, que diz que estados e municípios aderem de forma voluntária, não foi recuperado, e o chunk 1, com a continuação dessa regra, veio em 4º lugar, fora do contexto. A resposta diz que podem aderir &#x27;estabelecimentos de ensino&#x27; e &#x27;entidades privadas, nacionais e internacionais&#x27;, o que não está no PL: o texto só prevê convênios com essas entidades.</div>
+</div>
+<div class="card" id="card-EDU-03">
+  <div class="card-head">
+    <span class="card-id">EDU-03</span>
+    <span class="chip">collection: <code>pln_cluster_3_educacao</code></span>
+    <span class="chip">Cluster 3 · Educação</span>
+    <span class="chip">tipo: direta</span>
+    <span class="pill bad">DEU ERRADO</span>
+  </div>
+  <div class="question">❓ Que adaptações nas provas do Enem são propostas para candidatos com Transtorno do Espectro Autista?</div>
+  <div class="label">Resposta do chat RAG (POST /api/chat · gpt-4o-mini · processed_by=local)</div>
+  <div class="answer"><p>As propostas de adaptações nas provas do Exame Nacional do Ensino Médio (Enem) para candidatos com Transtorno do Espectro Autista (TEA) incluem:</p>
+<ol>
+<li>
+<p><strong>Eliminação e simplificação de figuras de linguagem e metáforas</strong>: Isso visa facilitar a interpretação de texto, já que pessoas com TEA podem ter dificuldades em compreender expressões figurativas.</p>
+</li>
+<li>
+<p><strong>Adaptações no conteúdo, linguagem e apresentação gráfica</strong>: O objetivo é garantir que a avaliação seja mais acessível, levando em consideração as especificidades cognitivas e sensoriais dos candidatos com TEA.</p>
+</li>
+</ol>
+<p>Essas adaptações são fundamentais para promover a equidade e a acessibilidade educacional, garantindo que todos os estudantes tenham oportunidades justas de demonstrar seus conhecimentos.</p></div>
+  <div class="label">Trechos enviados ao LLM (top 3 da busca densa)</div>
+  <table class="src"><tr><th>#</th><th>PL</th><th>chunk</th><th>cosseno</th><th>PL esperado?</th><th>início do trecho</th></tr><tr><td class='num'>1</td><td>PL 4780/2024</td><td class='num'>5</td><td class='num'>75.2%</td><td><span class="mark-ok">✓ esperado</span></td><td>JUSTIFICATIVA A presente proposta visa assegurar o direito à educação inclusiva para pessoas com Transtorno do Espectro Autista (TEA), em conformidade…</td></tr><tr><td class='num'>2</td><td>PL 4780/2024</td><td class='num'>6</td><td class='num'>73.8%</td><td><span class="mark-ok">✓ esperado</span></td><td>de pessoas com Transtorno do Espectro Autista (TEA). Pessoas com TEA enfrentam barreiras específicas no ambiente educacional, incluindo dificuldades n…</td></tr><tr><td class='num'>3</td><td>PL 4780/2024</td><td class='num'>0</td><td class='num'>72.7%</td><td><span class="mark-ok">✓ esperado</span></td><td>Câmara dos Deputados Gabinete do Deputado Jadyel Alencar PROJETO DE LEI Nº , DE 2024 (Do Sr. JADYEL ALENCAR) Dispõe sobre a adaptação do conteúdo das …</td></tr></table>
+  <div class="label">Fatos-chave na resposta</div>
+  <div class="facts"><span class='mark-ok'>✓ figuras de linguagem</span><span class='mark-bad'>✗ tempo</span></div>
+  <div class="label">Resposta de referência (golden set) · PL 4780/2024</div>
+  <div class="ref">O PL 4780/2024 propõe: tirar ou simplificar figuras de linguagem e metáforas; trocar gráficos e figuras complexas por representações mais claras; reformular questões de abstração complexa para o raciocínio concreto; oferecer prova digital interativa com recursos de acessibilidade; contextualizar a redação em linguagem literal; e dar flexibilidade de tempo.</div>
+  <div class='label'>Por que deu errado: Lista dividida em vários chunks</div><div class='why'>As adaptações do art. 2º (incisos I a VI) começam no chunk 0 e continuam nos chunks 1 e 2. O contexto recebeu o chunk 0 e dois trechos da justificativa (5 e 6). A resposta cita só o inciso I e uma frase genérica, sem as outras cinco adaptações, como a flexibilidade de tempo.</div>
+</div></body></html>

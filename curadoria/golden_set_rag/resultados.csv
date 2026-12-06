@@ -1,0 +1,16 @@
+id,collection,tipo,resultado,recuperacao_ok,resposta_ok,evidencia_no_contexto,posicao_pl_esperado,fatos_ausentes,pergunta
+ORIG-01,pln_legislacao_corpus,direta,erro,True,False,True,"{""2483297"": 1}",338/2025,"Qual projeto de lei torna obrigatória a exibição do filme ""Ainda Estou Aqui"" nas escolas e com que frequência o filme deve ser exibido?"
+ORIG-02,pln_legislacao_corpus,detalhe,acerto,True,True,True,"{""2309856"": 1}",,Qual seria o valor da bolsa permanência para estudantes indígenas e quilombolas e como esse valor seria reajustado?
+ORIG-03,pln_legislacao_corpus,multi-documento,erro,True,False,False,"{""2302964"": 1, ""2598571"": 2}",3589/2021; 6566/2025; 4 a 8 anos|quatro a oito anos|4 (quatro) a 8 (oito),Quais projetos de lei propõem aumentar a pena do crime de esbulho possessório e quais penas cada um propõe?
+SAUDE-01,pln_cluster_0_saude,direta,acerto,True,True,True,"{""2374559"": 1}",,Qual medicamento para TDAH um projeto de lei propõe incluir no SUS e quem fica responsável por garantir o acesso a ele?
+SAUDE-02,pln_cluster_0_saude,direta,acerto,True,True,True,"{""2555423"": 1}",,Para onde iria o dinheiro arrecadado com o Imposto Seletivo sobre cigarros e bebidas alcoólicas e para que ele seria usado?
+SAUDE-03,pln_cluster_0_saude,detalhe,acerto,True,True,True,"{""2345177"": 1}",,"Em caso de suspeita de câncer, em quanto tempo os resultados dos exames devem ser entregues ao paciente, segundo o projeto que altera a Lei 12.732/2012?"
+SEG-01,pln_cluster_1_seguranca,detalhe,acerto,True,True,True,"{""2475830"": 1}",,"Qual projeto permite que o delegado de polícia recorra quando medidas cautelares são negadas durante a investigação, e em quais hipóteses do Código de Processo Penal?"
+SEG-02,pln_cluster_1_seguranca,direta,acerto,True,True,True,"{""2347288"": 1}",,O que é o Protocolo Mulher Segura e em quais tipos de estabelecimento ele deve ser adotado?
+SEG-03,pln_cluster_1_seguranca,detalhe,acerto,True,True,False,"{""2441318"": 1}",,O que o projeto do aplicativo de denúncia de abuso sexual contra crianças exige dos fabricantes de smartphones e tablets?
+AMB-01,pln_cluster_2_meio_ambiente,direta,acerto,True,True,True,"{""2288806"": 1}",,Em quais municípios ficaria a Área de Proteção Ambiental de Canavieiras e qual seria a sua área aproximada?
+AMB-02,pln_cluster_2_meio_ambiente,detalhe,acerto,True,True,True,"{""2408689"": 1}",,"Qual pena um projeto propõe para quem provocar incêndio em Unidade de Conservação, e qual seria a pena se o crime fosse culposo?"
+AMB-03,pln_cluster_2_meio_ambiente,detalhe,erro,True,False,False,"{""2454666"": 1}",30 anos|30 (trinta) anos|trinta anos; rastreabilidade; replantio,Quais critérios o projeto sobre o pau-brasil impõe para a exploração de florestas plantadas e o comércio de artefatos da espécie?
+EDU-01,pln_cluster_3_educacao,detalhe,acerto,True,True,False,"{""2327811"": 1}",,Por qual índice e em que momento o valor per capita do Programa Nacional de Alimentação Escolar (PNAE) seria reajustado?
+EDU-02,pln_cluster_3_educacao,direta,erro,True,False,False,"{""2442884"": 1}",voluntaria; estados; municipios,Como funcionaria o Programa Frequência Escolar Digital e quem poderia aderir a ele?
+EDU-03,pln_cluster_3_educacao,direta,erro,True,False,True,"{""2477351"": 1}",tempo,Que adaptações nas provas do Enem são propostas para candidatos com Transtorno do Espectro Autista?
