@@ -20,6 +20,7 @@ O ponto de investigação é: **os documentos se organizam por semelhança semâ
 | Agrupamentos documentais | **4** |
 | Concordância descritiva com os temas de coleta | **111/120 (92,5%)** |
 | Silhouette cosseno do K-Means (k=4) | **0,1918** |
+| Golden set ampliado, só busca (45 perguntas) | MRR por trecho: densa 0,62, léxica 0,74, híbrida 0,70 |
 | Golden set do chat RAG (3 perguntas × 5 coleções) | **10/15** certas; MRR 1,00 por documento e 0,66 por trecho |
 
 ### Sequência da demonstração
@@ -323,6 +324,7 @@ Nos pilotos, o BERTimbau também apresentou fragmentações em nomes e siglas. H
 - K-Means exploratório com quatro grupos e coleções Qdrant correspondentes, sem novos embeddings.
 - Demonstração pontual de entidades identificadas pelo GLiNER e consulta esparsa lexical.
 - Avaliação do chat RAG com golden set de 15 perguntas, 3 por coleção ([relatório](curadoria/golden_set_rag/relatorio_golden_set.pdf)): 10/15 certas. A busca acha o PL certo (MRR por documento 1,00), mas nem sempre o trecho com a resposta (Recall@3 por trecho 0,70; MRR por trecho 0,66).
+- Golden set ampliado para 45 perguntas (9 por coleção) para comparar as buscas densa, léxica e híbrida. A léxica foi melhor com números de lei (MRR por documento 0,92 contra 0,62), e a densa e a híbrida foram melhores com paráfrases (1,00 contra 0,76). A híbrida foi a mais equilibrada por documento (MRR 0,96) e superou a densa por trecho (0,70 contra 0,62).
 
 ### Limitações e continuidade
 
@@ -332,6 +334,6 @@ Nos pilotos, o BERTimbau também apresentou fragmentações em nomes e siglas. H
 - Visualizações em duas dimensões **não comprovam**, sozinhas, a existência de grupos naturais.
 - A avaliação humana dos 12 pares está em andamento (um par preliminar). O Golden Set de NER foi selecionado e tem uma [pré-anotação declarada por LLM](curadoria/preanotacao_ner_llm/README.md), que ainda precisa de revisão humana.
 - O NER não foi validado em todo o corpus. As coleções derivadas não têm o ponto de controle ID `0`; para a busca densa funcionar nelas, o backend agora deduz o modelo pela dimensão do vetor.
-- O chat RAG foi avaliado com 15 perguntas, uma amostra pequena (a aula recomenda de 30 a 50 consultas para começar). O LLM usa temperatura 0,7, então as respostas variam entre rodadas.
+- As respostas do chat RAG foram avaliadas em 15 perguntas, e a busca em 45, dentro da faixa de 30 a 50 consultas que a aula recomenda para começar. Com 6 a 12 perguntas por categoria, as diferenças por categoria são indicativas. O LLM usa temperatura 0,7, então as respostas variam entre rodadas.
 
 **Síntese:** o projeto evidencia um processo reproduzível de **curadoria → indexação → representação semântica → agrupamento → análise crítica dos resultados**. A forte associação com os temas de coleta é um achado exploratório; os casos divergentes e as avaliações humanas pendentes orientam o aprofundamento da análise.

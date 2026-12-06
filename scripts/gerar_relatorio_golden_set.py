@@ -184,6 +184,39 @@ def report(golden: dict, results: dict, notes: dict, props: dict) -> str:
         f"<tr><td><code>{esc(c)}</code></td>{metric_cells(s, 'doc')}{metric_cells(s, 'trecho')}</tr>"
         for c, s in met["por_collection"].items()
     )
+    # Golden set ampliado (só busca): scripts/avaliar_busca_golden_set_ampliado.py
+    amp_golden = json.loads((DIR / "ampliado/golden_set_ampliado.json").read_text(encoding="utf-8"))
+    amp = json.loads((DIR / "ampliado/resultados_busca.json").read_text(encoding="utf-8"))
+    modes = {"densa": "Densa", "lexica": "Léxica (esparsa)", "hibrida": "Híbrida (RRF)"}
+    cats = {"semantica": "Semântica (paráfrase)", "lexical": "Lexical", "codigo": "Número de lei/artigo",
+            "sigla": "Sigla", "linguagem_natural": "Linguagem natural", "dificil": "Difícil/ambígua"}
+    ag = amp["geral"]
+    amp_overall = "".join(
+        f"<tr><td>{label}</td>" + "".join(f"<td class='num'>{n(ag[m][k])}</td>" for k in (
+            "doc_recall@1", "doc_recall@3", "doc_recall@10", "doc_mrr",
+            "trecho_recall@1", "trecho_recall@3", "trecho_recall@10", "trecho_mrr")) + "</tr>"
+        for m, label in modes.items())
+    amp_cat = "".join(
+        f"<tr><td>{cats[c]}</td><td class='num'>{v['densa']['perguntas']}</td>"
+        + "".join(f"<td class='num'>{n(v[m]['doc_mrr'])}</td>" for m in modes)
+        + "".join(f"<td class='num'>{n(v[m]['trecho_mrr'])}</td>" for m in modes) + "</tr>"
+        for c, v in amp["por_categoria"].items())
+    amp_coll = "".join(
+        f"<tr><td><code>{esc(c)}</code></td>"
+        + "".join(f"<td class='num'>{n(v[m]['doc_mrr'])}</td>" for m in modes)
+        + "".join(f"<td class='num'>{n(v[m]['trecho_mrr'])}</td>" for m in modes) + "</tr>"
+        for c, v in amp["por_collection"].items())
+    novas = [q for q in amp_golden["perguntas"] if q["origem"] == "ampliacao"]
+    amp_questions = "".join(
+        f"<tr><td>{esc(q['id'])}</td><td>{esc(cats[q['categoria']])}</td><td>{esc(q['pergunta'])}</td>"
+        f"<td>{esc(', '.join(q['proposicoes_esperadas']))}</td></tr>" for q in novas)
+    oficiais_ranking = json.loads((DIR / "resultados.json").read_text(encoding="utf-8"))["resultados"]
+    same_rank = sum(
+        [f"{t['document_id']}#{t['chunk_index']}" for t in r["trechos_recuperados"]]
+        == next(p["ranking"][:5] for p in amp["por_pergunta"] if p["id"] == r["id"] and p["modo"] == "densa")
+        for r in oficiais_ranking)
+    pc = amp["por_categoria"]
+
     # Trechos com evidência que ficaram fora dos 3 do contexto: são vizinhos de algum dos 3?
     missing = neighbor = 0
     for q in met["por_pergunta"]:
@@ -237,7 +270,8 @@ def report(golden: dict, results: dict, notes: dict, props: dict) -> str:
   <h1>Golden set e avaliação de perguntas do RAG legislativo</h1>
   <div class="sub">Processamento de Linguagem Natural · Entrega final · Lucas de Souza</div>
   <p>Corpus: 120 Projetos de Lei da Câmara dos Deputados (2021–2025) indexados no Qdrant, na coleção original e em 4 collections por cluster.
-  Rodada oficial executada em {esc(meta['executado_em'][:10])}.</p>
+  Rodada oficial executada em {esc(meta['executado_em'][:10])}. A seção 4 amplia o golden set para {amp['meta']['perguntas']} perguntas
+  e compara as buscas densa, léxica e híbrida.</p>
   <div class="kpis">
     <div class="kpi"><b>{meta['acertos']}/{meta['total']}</b><span>perguntas deram certo</span></div>
     <div class="kpi"><b>{rec}/{len(res)}</b><span>PL esperado entre os 3 trechos do contexto</span></div>
@@ -296,18 +330,56 @@ def report(golden: dict, results: dict, notes: dict, props: dict) -> str:
 <li>Enviar ao LLM a proposição e a página de cada trecho (campos que já estão no payload).</li>
 <li>Enviar também os chunks vizinhos (anterior e seguinte) dos trechos recuperados. Em {neighbor} dos {missing} casos em que a evidência ficou fora do contexto, ela estava no chunk ao lado de um dos 3 enviados. Só aumentar de 3 para 5 trechos não resolveria estas perguntas, porque o Recall@5 por trecho ({n(g['trecho_recall@5'])}) é igual ao Recall@3 ({n(g['trecho_recall@3'])}).</li>
 <li>Dividir os chunks por artigo, em vez de por página, para não separar incisos.</li>
-<li>Testar a busca híbrida (densa + léxica), que o backend já oferece, em perguntas com números e siglas.</li>
+<li>Usar no chat a busca híbrida, que o backend já oferece. No golden set ampliado (seção 4), ela subiu o MRR por trecho de {n(ag['densa']['trecho_mrr'])} (densa) para {n(ag['hibrida']['trecho_mrr'])} e o Recall@3 por trecho de {n(ag['densa']['trecho_recall@3'])} para {n(ag['hibrida']['trecho_recall@3'])}.</li>
 </ul>
 
-<h2 class="page-break">4. Prints — perguntas que deram certo</h2>
+<h2 class="page-break">4. Golden set ampliado: busca densa, léxica e híbrida</h2>
+<p>Para ter uma amostra maior, como a seção 29.30 da aula recomenda, o golden set foi ampliado para <b>{amp['meta']['perguntas']} perguntas, 9 por collection</b>: as 15 oficiais e 30 novas.</p>
+<ul>
+<li><b>Categorias:</b> as perguntas novas cobrem, em cada collection, as categorias da seção 29.29: semântica (paráfrase), lexical, número de lei ou artigo, sigla, linguagem natural e difícil/ambígua.</li>
+<li><b>Relevância:</b> cada pergunta tem o PL esperado e uma evidência literal. O script confere no texto indexado quais chunks contêm essa evidência; esses são os trechos relevantes.</li>
+<li><b>Escopo:</b> esta parte avalia só a recuperação, sem gerar respostas.</li>
+</ul>
+<p>Cada pergunta passou pelos três modos de busca do backend (<code>search_by_mode</code>), com top 10:</p>
+<ul>
+<li><b>Densa:</b> cosseno sobre o vetor <code>dense</code>.</li>
+<li><b>Léxica:</b> vetor <code>sparse</code>, com IDF calculado pelo Qdrant.</li>
+<li><b>Híbrida:</b> fusão das duas por RRF.</li>
+</ul>
+<p>Para conferir a avaliação, a busca densa deste script foi comparada com a rodada oficial do chat. Ela reproduziu exatamente o ranking em {same_rank} das 15 perguntas oficiais.</p>
+<table><tr><th rowspan="2">Modo</th><th colspan="4">Documento</th><th colspan="4">Trecho</th></tr>
+<tr><th>R@1</th><th>R@3</th><th>R@10</th><th>MRR</th><th>R@1</th><th>R@3</th><th>R@10</th><th>MRR</th></tr>{amp_overall}</table>
+<table><tr><th rowspan="2">Categoria</th><th rowspan="2">Perguntas</th><th colspan="3">MRR por documento</th><th colspan="3">MRR por trecho</th></tr>
+<tr><th>Densa</th><th>Léxica</th><th>Híbrida</th><th>Densa</th><th>Léxica</th><th>Híbrida</th></tr>{amp_cat}</table>
+<table><tr><th rowspan="2">Collection</th><th colspan="3">MRR por documento</th><th colspan="3">MRR por trecho</th></tr>
+<tr><th>Densa</th><th>Léxica</th><th>Híbrida</th><th>Densa</th><th>Léxica</th><th>Híbrida</th></tr>{amp_coll}</table>
+
+<h3>O que a comparação mostra</h3>
+<p><b>O documento quase sempre vem em primeiro; o trecho, não.</b> Nos três modos, o MRR por documento fica entre {n(min(ag[m]['doc_mrr'] for m in modes))} e {n(max(ag[m]['doc_mrr'] for m in modes))}, e o MRR por trecho fica entre {n(min(ag[m]['trecho_mrr'] for m in modes))} e {n(max(ag[m]['trecho_mrr'] for m in modes))}. O Recall@10 por trecho (até {n(max(ag[m]['trecho_recall@10'] for m in modes))}) é bem maior que o Recall@3. A evidência costuma estar entre os 10 primeiros trechos, mas não entre os 3 que o chat envia ao LLM.</p>
+<p><b>Número de lei e de artigo favorece a busca léxica.</b> Nessas perguntas, o MRR por documento foi {n(pc['codigo']['densa']['doc_mrr'])} na densa e {n(pc['codigo']['lexica']['doc_mrr'])} na léxica. No ORIG-06 ("art. 2º-A à Lei nº 13.895"), a densa e a híbrida nem trazem o PL entre os 10 primeiros, e a léxica o põe em 1º. Números como "13.895" quase não pesam no embedding, mas são termos raros para o IDF.</p>
+<p><b>Paráfrase favorece a busca densa.</b> Nas perguntas semânticas, a léxica caiu para MRR por documento de {n(pc['semantica']['lexica']['doc_mrr'])}, enquanto a densa e a híbrida ficaram em {n(pc['semantica']['densa']['doc_mrr'])}. No AMB-07 ("catástrofes causadas pelo clima" para "desastres climáticos"), a léxica não encontrou o PL entre os 10 primeiros.</p>
+<p><b>A híbrida é a mais equilibrada, mas não vence sempre.</b> Ela teve o melhor resultado por documento (R@1 {n(ag['hibrida']['doc_recall@1'])}, MRR {n(ag['hibrida']['doc_mrr'])}) e o maior Recall@10 por trecho ({n(ag['hibrida']['trecho_recall@10'])}). Por trecho, porém, a léxica teve MRR maior ({n(ag['lexica']['trecho_mrr'])} contra {n(ag['hibrida']['trecho_mrr'])}). Nos números de lei, a fusão RRF diluiu o acerto da léxica com o erro da densa.</p>
+<p><b>Ressalvas.</b></p>
+<ul>
+<li>São {amp['meta']['perguntas']} perguntas, de 6 a 12 por categoria. Uma pergunta muda a média de uma categoria em até 0,17, então as diferenças por categoria são indicativas.</li>
+<li>As perguntas foram redigidas depois da leitura dos trechos, o que pode favorecer a busca léxica.</li>
+<li>Aqui o MRR por trecho conta até a 10ª posição. Na seção 3, ele usa só os 5 trechos que o chat devolveu, por isso os valores das perguntas oficiais diferem um pouco.</li>
+</ul>
+
+<h3>Perguntas novas do golden set ampliado</h3>
+<table class="fixed"><colgroup><col style="width:10%"><col style="width:18%"><col style="width:58%"><col style="width:14%"></colgroup>
+<tr><th>ID</th><th>Categoria</th><th>Pergunta</th><th>PL esperado</th></tr>{amp_questions}</table>
+<p>O golden set completo, com as evidências, está em <code>ampliado/golden_set_ampliado.json</code>. O resultado por pergunta e por modo está em <code>ampliado/resultados_busca.csv</code>.</p>
+
+<h2 class="page-break">5. Prints — perguntas que deram certo</h2>
 <p>Cada print mostra a pergunta, a resposta do chat, os 3 trechos enviados ao LLM e a comparação com a referência.</p>
 {figures([r['id'] for r in ok], 'resposta')}
 
-<h2 class="page-break">5. Prints — perguntas que deram errado</h2>
+<h2 class="page-break">6. Prints — perguntas que deram errado</h2>
 <p>Para cada erro, o primeiro print mostra a resposta e o motivo. O segundo é a tela de busca do RAG-Demo com a mesma pergunta e mostra quais trechos a busca trouxe.</p>
 {''.join(figures([r['id']], 'resposta') + figures([r['id']], 'busca') for r in bad)}
 
-<h2 class="page-break">6. Reprodução</h2>
+<h2 class="page-break">7. Reprodução</h2>
 <ol>
 <li>Baixar os 120 PDFs do manifesto, conferindo o SHA-256: <code>python scripts/baixar_corpus_manifesto.py</code>.</li>
 <li>Subir o Qdrant e indexar o corpus: <code>python scripts/ingerir_corpus.py --ingest --all</code>.</li>
@@ -315,6 +387,7 @@ def report(golden: dict, results: dict, notes: dict, props: dict) -> str:
 <li>Subir o app (<code>python app.py</code> ou <code>docker compose up -d rag-demo-app</code>).</li>
 <li>Rodar o golden set: <code>python scripts/avaliar_golden_set_rag.py</code>. A saída vai para <code>curadoria/golden_set_rag/resultados.json</code> e <code>resultados.csv</code>.</li>
 <li>Calcular Recall@K e MRR a partir da rodada gravada, com o Qdrant no ar: <code>python scripts/metricas_golden_set_rag.py</code>.</li>
+<li>Rodar o golden set ampliado nos três modos de busca: <code>python scripts/avaliar_busca_golden_set_ampliado.py</code>.</li>
 <li>Gerar o relatório: <code>python scripts/gerar_relatorio_golden_set.py</code> e <code>node scripts/prints_golden_set.js</code>.</li>
 </ol>
 <p>O LLM usa temperatura 0,7, então as respostas mudam um pouco a cada rodada. Este relatório usa a rodada oficial gravada em <code>resultados.json</code>; uma rodada anterior, feita só para testar o script, teve os mesmos vereditos. As collections de cluster não têm o ponto de metadados ID 0. Para a busca densa funcionar nelas, o backend agora deduz o modelo pela dimensão do vetor (1.536 corresponde ao modelo da OpenAI), com teste em <code>tests/test_infer_embedding_model.py</code>.</p>

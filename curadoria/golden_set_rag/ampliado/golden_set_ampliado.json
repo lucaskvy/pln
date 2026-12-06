@@ -1,0 +1,737 @@
+{
+  "descricao": "Golden set ampliado, só de recuperação: as 15 perguntas oficiais (com prints e veredito de resposta) mais 30 perguntas novas, 9 por collection. Cada pergunta tem o PL esperado e a evidência literal, conferida no texto indexado. Avalia a busca densa, a léxica (esparsa) e a híbrida (RRF) do backend, com Recall@K e MRR por documento e por trecho, como na seção 29 da aula.",
+  "categorias": {
+    "semantica": "Paráfrase: a pergunta usa palavras diferentes das do PL.",
+    "lexical": "A pergunta repete termos ou nomes que estão no texto.",
+    "codigo": "A pergunta cita número de lei ou artigo.",
+    "sigla": "A pergunta usa uma sigla (às vezes ausente do texto, como LGPD).",
+    "linguagem_natural": "Pergunta de cidadão, coloquial.",
+    "dificil": "Ambígua, com vários PLs parecidos na collection, PL de outro tema de coleta no cluster ou várias respostas."
+  },
+  "perguntas": [
+    {
+      "id": "ORIG-01",
+      "origem": "oficial",
+      "collection": "pln_legislacao_corpus",
+      "categoria": "lexical",
+      "pergunta": "Qual projeto de lei torna obrigatória a exibição do filme \"Ainda Estou Aqui\" nas escolas e com que frequência o filme deve ser exibido?",
+      "documentos_esperados": [
+        "2483297"
+      ],
+      "proposicoes_esperadas": [
+        "PL 338/2025"
+      ],
+      "evidencias": [
+        "A exibição do filme ocorrerá pelo menos uma vez ao ano, durante o ano letivo"
+      ]
+    },
+    {
+      "id": "ORIG-02",
+      "origem": "oficial",
+      "collection": "pln_legislacao_corpus",
+      "categoria": "lexical",
+      "pergunta": "Qual seria o valor da bolsa permanência para estudantes indígenas e quilombolas e como esse valor seria reajustado?",
+      "documentos_esperados": [
+        "2309856"
+      ],
+      "proposicoes_esperadas": [
+        "PL 4237/2021"
+      ],
+      "evidencias": [
+        "concedida a estudantes indígenas e quilombolas será de R$ 1.000,00 (mil reais), reajustado anualmente pelo índice oficial de inflação do País"
+      ]
+    },
+    {
+      "id": "ORIG-03",
+      "origem": "oficial",
+      "collection": "pln_legislacao_corpus",
+      "categoria": "dificil",
+      "pergunta": "Quais projetos de lei propõem aumentar a pena do crime de esbulho possessório e quais penas cada um propõe?",
+      "documentos_esperados": [
+        "2302964",
+        "2598571"
+      ],
+      "proposicoes_esperadas": [
+        "PL 3589/2021",
+        "PL 6566/2025"
+      ],
+      "evidencias": [
+        "Pena - reclusão, de um a quatro anos , e multa",
+        "Pena – reclusão, de 4 (quatro) a 8 (oito) anos, e multa"
+      ]
+    },
+    {
+      "id": "ORIG-04",
+      "origem": "ampliacao",
+      "collection": "pln_legislacao_corpus",
+      "categoria": "semantica",
+      "pergunta": "Em quanto tempo a vítima de estupro deve receber a medicação para evitar gravidez e doenças sexualmente transmissíveis?",
+      "documentos_esperados": [
+        "2364859"
+      ],
+      "proposicoes_esperadas": [
+        "PL 2782/2023"
+      ],
+      "evidencias": [
+        "nas primeiras 72 horas após a violência sexual"
+      ]
+    },
+    {
+      "id": "ORIG-05",
+      "origem": "ampliacao",
+      "collection": "pln_legislacao_corpus",
+      "categoria": "sigla",
+      "pergunta": "O que um projeto propõe mudar na LGPD sobre a divulgação de imagens de crimes cometidos dentro de lojas?",
+      "documentos_esperados": [
+        "2538782"
+      ],
+      "proposicoes_esperadas": [
+        "PL 3630/2025"
+      ],
+      "evidencias": [
+        "em flagrante de crime cometido dentro de estabelecimento comercial"
+      ]
+    },
+    {
+      "id": "ORIG-06",
+      "origem": "ampliacao",
+      "collection": "pln_legislacao_corpus",
+      "categoria": "codigo",
+      "pergunta": "Qual projeto acrescenta o art. 2º-A à Lei nº 13.895, de 2019, e o que esse artigo garante?",
+      "documentos_esperados": [
+        "2282237"
+      ],
+      "proposicoes_esperadas": [
+        "PL 1761/2021"
+      ],
+      "evidencias": [
+        "É garantido atendimento prioritário de pessoas com diabetes"
+      ]
+    },
+    {
+      "id": "ORIG-07",
+      "origem": "ampliacao",
+      "collection": "pln_legislacao_corpus",
+      "categoria": "lexical",
+      "pergunta": "O que é o PROCORREDOR e quais corredores ecológicos ele quer estimular nos imóveis rurais?",
+      "documentos_esperados": [
+        "2531583"
+      ],
+      "proposicoes_esperadas": [
+        "PL 3218/2025"
+      ],
+      "evidencias": [
+        "estimular a formação de corredores ecológicos entre Áreas de Preservação Permanente (APP) e Reservas Legais (RL)"
+      ]
+    },
+    {
+      "id": "ORIG-08",
+      "origem": "ampliacao",
+      "collection": "pln_legislacao_corpus",
+      "categoria": "linguagem_natural",
+      "pergunta": "Tem algum projeto para perdoar quem participou dos atos de 8 de janeiro?",
+      "documentos_esperados": [
+        "2470951"
+      ],
+      "proposicoes_esperadas": [
+        "PL 4485/2024"
+      ],
+      "evidencias": [
+        "Ficam revogadas, para todos os efeitos legais, as sanções aplicadas aos indivíduos acusados e condenados pelos atos ocorridos nos dias 8 e 9 de janeiro de 2023"
+      ]
+    },
+    {
+      "id": "ORIG-09",
+      "origem": "ampliacao",
+      "collection": "pln_legislacao_corpus",
+      "categoria": "dificil",
+      "pergunta": "Existe proposta de quebra de patentes de vacinas e remédios durante a pandemia?",
+      "documentos_esperados": [
+        "2279931"
+      ],
+      "proposicoes_esperadas": [
+        "PL 1650/2021"
+      ],
+      "evidencias": [
+        "Enquanto no mínimo 80% da população não estiver imunizada"
+      ]
+    },
+    {
+      "id": "SAUDE-01",
+      "origem": "oficial",
+      "collection": "pln_cluster_0_saude",
+      "categoria": "sigla",
+      "pergunta": "Qual medicamento para TDAH um projeto de lei propõe incluir no SUS e quem fica responsável por garantir o acesso a ele?",
+      "documentos_esperados": [
+        "2374559"
+      ],
+      "proposicoes_esperadas": [
+        "PL 3642/2023"
+      ],
+      "evidencias": [
+        "A garantia de acesso será de responsabilidade do Ministério da Saúde"
+      ]
+    },
+    {
+      "id": "SAUDE-02",
+      "origem": "oficial",
+      "collection": "pln_cluster_0_saude",
+      "categoria": "semantica",
+      "pergunta": "Para onde iria o dinheiro arrecadado com o Imposto Seletivo sobre cigarros e bebidas alcoólicas e para que ele seria usado?",
+      "documentos_esperados": [
+        "2555423"
+      ],
+      "proposicoes_esperadas": [
+        "PL 4353/2025"
+      ],
+      "evidencias": [
+        "será integralmente destinado ao Fundo Nacional de Saúde"
+      ]
+    },
+    {
+      "id": "SAUDE-03",
+      "origem": "oficial",
+      "collection": "pln_cluster_0_saude",
+      "categoria": "codigo",
+      "pergunta": "Em caso de suspeita de câncer, em quanto tempo os resultados dos exames devem ser entregues ao paciente, segundo o projeto que altera a Lei 12.732/2012?",
+      "documentos_esperados": [
+        "2345177"
+      ],
+      "proposicoes_esperadas": [
+        "PL 3063/2022"
+      ],
+      "evidencias": [
+        "os resultados dos exames realizados deverão ser entregues ao paciente no prazo máximo de 30 (trinta) dias"
+      ]
+    },
+    {
+      "id": "SAUDE-04",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_0_saude",
+      "categoria": "semantica",
+      "pergunta": "Que proposta quer erradicar a tuberculose no país, com notificação compulsória dos casos?",
+      "documentos_esperados": [
+        "2449728"
+      ],
+      "proposicoes_esperadas": [
+        "PL 2930/2024"
+      ],
+      "evidencias": [
+        "Notificação obrigatória e imediata de todos os casos de tuberculose"
+      ]
+    },
+    {
+      "id": "SAUDE-05",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_0_saude",
+      "categoria": "sigla",
+      "pergunta": "O que é o PCTS e em qual política de saúde ele se insere?",
+      "documentos_esperados": [
+        "2477208"
+      ],
+      "proposicoes_esperadas": [
+        "PL 4772/2024"
+      ],
+      "evidencias": [
+        "no âmbito da Política Nacional de Atenção Básica (PNAB)"
+      ]
+    },
+    {
+      "id": "SAUDE-06",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_0_saude",
+      "categoria": "lexical",
+      "pergunta": "Qual projeto inclui a pregabalina na Relação Nacional de Medicamentos Essenciais?",
+      "documentos_esperados": [
+        "2406477"
+      ],
+      "proposicoes_esperadas": [
+        "PL 5690/2023"
+      ],
+      "evidencias": [
+        "pregabalina na Relação Nacional de Medicamentos Essenciais"
+      ]
+    },
+    {
+      "id": "SAUDE-07",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_0_saude",
+      "categoria": "codigo",
+      "pergunta": "Que mudança um projeto propõe no art. 32 da Lei nº 9.656, de 1998?",
+      "documentos_esperados": [
+        "2370027"
+      ],
+      "proposicoes_esperadas": [
+        "PL 3134/2023"
+      ],
+      "evidencias": [
+        "serão identificados pela Agência Nacional de Saúde Suplementar e ressarcidos pelas respectivas operadoras"
+      ]
+    },
+    {
+      "id": "SAUDE-08",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_0_saude",
+      "categoria": "linguagem_natural",
+      "pergunta": "Se o paciente morre durante o processo, o plano de saúde pode continuar cobrando a dívida dos herdeiros?",
+      "documentos_esperados": [
+        "2310352"
+      ],
+      "proposicoes_esperadas": [
+        "PL 4284/2021"
+      ],
+      "evidencias": [
+        "A ação de plano de saúde contra beneficiário para cobrança de valores é intransmissível aos herdeiros"
+      ]
+    },
+    {
+      "id": "SAUDE-09",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_0_saude",
+      "categoria": "dificil",
+      "pergunta": "Os planos de saúde vão ter que manter um telefone de atendimento funcionando 24 horas?",
+      "documentos_esperados": [
+        "2599456"
+      ],
+      "proposicoes_esperadas": [
+        "PL 6853/2025"
+      ],
+      "evidencias": [
+        "número telefônico de atendimento ininterrupto (24 horas por dia, 7 dias por semana)"
+      ]
+    },
+    {
+      "id": "SEG-01",
+      "origem": "oficial",
+      "collection": "pln_cluster_1_seguranca",
+      "categoria": "lexical",
+      "pergunta": "Qual projeto permite que o delegado de polícia recorra quando medidas cautelares são negadas durante a investigação, e em quais hipóteses do Código de Processo Penal?",
+      "documentos_esperados": [
+        "2475830"
+      ],
+      "proposicoes_esperadas": [
+        "PL 4689/2024"
+      ],
+      "evidencias": [
+        "nos casos do art. 581, V, VIII, X e XIII, do Decreto-Lei nº 3.689"
+      ]
+    },
+    {
+      "id": "SEG-02",
+      "origem": "oficial",
+      "collection": "pln_cluster_1_seguranca",
+      "categoria": "lexical",
+      "pergunta": "O que é o Protocolo Mulher Segura e em quais tipos de estabelecimento ele deve ser adotado?",
+      "documentos_esperados": [
+        "2347288"
+      ],
+      "proposicoes_esperadas": [
+        "PL 366/2023"
+      ],
+      "evidencias": [
+        "a ser adotado por hotéis, casas de espetáculos de qualqu er natureza, bares, boates, motéis, restaurantes"
+      ]
+    },
+    {
+      "id": "SEG-03",
+      "origem": "oficial",
+      "collection": "pln_cluster_1_seguranca",
+      "categoria": "linguagem_natural",
+      "pergunta": "O que o projeto do aplicativo de denúncia de abuso sexual contra crianças exige dos fabricantes de smartphones e tablets?",
+      "documentos_esperados": [
+        "2441318"
+      ],
+      "proposicoes_esperadas": [
+        "PL 2427/2024"
+      ],
+      "evidencias": [
+        "deverão, obrigatoriamente, incluir o aplicativo de denúncia mencionado no Art. 2º como um aplicativo nativo em seus dispositivos"
+      ]
+    },
+    {
+      "id": "SEG-04",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_1_seguranca",
+      "categoria": "linguagem_natural",
+      "pergunta": "Quem passar trote para o telefone de emergência pode levar multa?",
+      "documentos_esperados": [
+        "2316731"
+      ],
+      "proposicoes_esperadas": [
+        "PL 428/2022"
+      ],
+      "evidencias": [
+        "Fica instituída a aplicação de multa ao proprietário de linha telefônica"
+      ]
+    },
+    {
+      "id": "SEG-05",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_1_seguranca",
+      "categoria": "codigo",
+      "pergunta": "O que um projeto muda no § 1º do art. 19 da Lei das Contravenções Penais?",
+      "documentos_esperados": [
+        "2410514"
+      ],
+      "proposicoes_esperadas": [
+        "PL 5910/2023"
+      ],
+      "evidencias": [
+        "porte de arma em instituição de ensino, sem licença da autoridade, seja condição para aumento da pena"
+      ]
+    },
+    {
+      "id": "SEG-06",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_1_seguranca",
+      "categoria": "lexical",
+      "pergunta": "Conselhos tutelares e entidades privadas poderão usar bens apreendidos do tráfico de drogas?",
+      "documentos_esperados": [
+        "2318458"
+      ],
+      "proposicoes_esperadas": [
+        "PL 668/2022"
+      ],
+      "evidencias": [
+        "conselhos tutelares, e quaisquer outros órgãos públicos, ou entidades privadas"
+      ]
+    },
+    {
+      "id": "SEG-07",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_1_seguranca",
+      "categoria": "semantica",
+      "pergunta": "Sites de vídeo como o YouTube terão de exibir campanhas contra a violência nas escolas e dentro de casa?",
+      "documentos_esperados": [
+        "2365150"
+      ],
+      "proposicoes_esperadas": [
+        "PL 2791/2023"
+      ],
+      "evidencias": [
+        "obrigatoriedade das plataformas de streaming de vídeos na internet de veicular campanhas educacionais de combate à violência escolar"
+      ]
+    },
+    {
+      "id": "SEG-08",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_1_seguranca",
+      "categoria": "sigla",
+      "pergunta": "No programa de ronda escolar para PCD, a governança fica no âmbito de qual sistema? É o SUSP?",
+      "documentos_esperados": [
+        "2471756"
+      ],
+      "proposicoes_esperadas": [
+        "PL 4514/2024"
+      ],
+      "evidencias": [
+        "governança se dará no âmbito do Sistema Único de Segurança Pública (SUSP)"
+      ]
+    },
+    {
+      "id": "SEG-09",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_1_seguranca",
+      "categoria": "dificil",
+      "pergunta": "Qual projeto proíbe a progressão de regime para condenados por crimes hediondos e tráfico de drogas?",
+      "documentos_esperados": [
+        "2548412"
+      ],
+      "proposicoes_esperadas": [
+        "PL 4047/2025"
+      ],
+      "evidencias": [
+        "cumprida integralmente no regime inicialmente fixado, vedada a progressão de regime"
+      ]
+    },
+    {
+      "id": "AMB-01",
+      "origem": "oficial",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "categoria": "lexical",
+      "pergunta": "Em quais municípios ficaria a Área de Proteção Ambiental de Canavieiras e qual seria a sua área aproximada?",
+      "documentos_esperados": [
+        "2288806"
+      ],
+      "proposicoes_esperadas": [
+        "PL 2381/2021"
+      ],
+      "evidencias": [
+        "com uma área aproximada de 100.645,85 ha"
+      ]
+    },
+    {
+      "id": "AMB-02",
+      "origem": "oficial",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "categoria": "semantica",
+      "pergunta": "Qual pena um projeto propõe para quem provocar incêndio em Unidade de Conservação, e qual seria a pena se o crime fosse culposo?",
+      "documentos_esperados": [
+        "2408689"
+      ],
+      "proposicoes_esperadas": [
+        "PL 5809/2023"
+      ],
+      "evidencias": [
+        "Pena: reclusão, de dois a seis anos, e multa. § 1º Se o crime é culposo, a pena é de detenção, de um a três anos, e multa."
+      ]
+    },
+    {
+      "id": "AMB-03",
+      "origem": "oficial",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "categoria": "lexical",
+      "pergunta": "Quais critérios o projeto sobre o pau-brasil impõe para a exploração de florestas plantadas e o comércio de artefatos da espécie?",
+      "documentos_esperados": [
+        "2454666"
+      ],
+      "proposicoes_esperadas": [
+        "PL 3284/2024"
+      ],
+      "evidencias": [
+        "vedação da extração ou utilização de madeira de árvores com idade inferior a 30 (trinta) anos"
+      ]
+    },
+    {
+      "id": "AMB-04",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "categoria": "lexical",
+      "pergunta": "Para que finalidades será usada a Taxonomia Ambiental e Social de atividades econômicas?",
+      "documentos_esperados": [
+        "2339036"
+      ],
+      "proposicoes_esperadas": [
+        "PL 2838/2022"
+      ],
+      "evidencias": [
+        "direcionamento de benefícios fiscais e creditícios para atividades com impactos positivos"
+      ]
+    },
+    {
+      "id": "AMB-05",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "categoria": "sigla",
+      "pergunta": "Quais são as ferramentas de gestão previstas na PNGATI?",
+      "documentos_esperados": [
+        "2311272"
+      ],
+      "proposicoes_esperadas": [
+        "PL 4347/2021"
+      ],
+      "evidencias": [
+        "etnomapeamento, o etnozoneamento e os planos de gestão territorial e ambiental"
+      ]
+    },
+    {
+      "id": "AMB-06",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "categoria": "codigo",
+      "pergunta": "Qual projeto altera os arts. 25 e 72 da Lei nº 9.605, de 1998?",
+      "documentos_esperados": [
+        "2399780"
+      ],
+      "proposicoes_esperadas": [
+        "PL 5239/2023"
+      ],
+      "evidencias": [
+        "Os arts. 25 e 72 da Lei no 9.605, de 12 de fevereiro de"
+      ]
+    },
+    {
+      "id": "AMB-07",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "categoria": "semantica",
+      "pergunta": "Que projeto cria uma linha de financiamento para prevenir e reconstruir áreas atingidas por catástrofes causadas pelo clima?",
+      "documentos_esperados": [
+        "2443054"
+      ],
+      "proposicoes_esperadas": [
+        "PL 2557/2024"
+      ],
+      "evidencias": [
+        "relativas à prevenção, à preparação, à resposta e à recuperação de desastres climáticos"
+      ]
+    },
+    {
+      "id": "AMB-08",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "categoria": "linguagem_natural",
+      "pergunta": "Rádio e TV vão ter que passar propaganda sobre preservação ambiental? Com que frequência?",
+      "documentos_esperados": [
+        "2345740"
+      ],
+      "proposicoes_esperadas": [
+        "PL 64/2023"
+      ],
+      "evidencias": [
+        "inserções de um minuto a cada duas horas de programação"
+      ]
+    },
+    {
+      "id": "AMB-09",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_2_meio_ambiente",
+      "categoria": "dificil",
+      "pergunta": "Há proposta para ensinar nas escolas o descarte correto de aparelhos eletrônicos velhos?",
+      "documentos_esperados": [
+        "2296044"
+      ],
+      "proposicoes_esperadas": [
+        "PL 2949/2021"
+      ],
+      "evidencias": [
+        "uma semana de orientação, conscientização e prática de descarte de lixo eletrônico"
+      ]
+    },
+    {
+      "id": "EDU-01",
+      "origem": "oficial",
+      "collection": "pln_cluster_3_educacao",
+      "categoria": "sigla",
+      "pergunta": "Por qual índice e em que momento o valor per capita do Programa Nacional de Alimentação Escolar (PNAE) seria reajustado?",
+      "documentos_esperados": [
+        "2327811"
+      ],
+      "proposicoes_esperadas": [
+        "PL 1638/2022"
+      ],
+      "evidencias": [
+        "reajustados, anualmente, no primeiro mês de cada exercício, com base no Índice Nacional de Preços ao Consumidor Amplo (IPCA)"
+      ]
+    },
+    {
+      "id": "EDU-02",
+      "origem": "oficial",
+      "collection": "pln_cluster_3_educacao",
+      "categoria": "lexical",
+      "pergunta": "Como funcionaria o Programa Frequência Escolar Digital e quem poderia aderir a ele?",
+      "documentos_esperados": [
+        "2442884"
+      ],
+      "proposicoes_esperadas": [
+        "PL 2539/2024"
+      ],
+      "evidencias": [
+        "inserção de tecnologia de reconhecimento facial dos alunos nas entradas e saídas dos estabelecimentos de ensino",
+        "Os Estados e os Municípios poderão aderir ao Programa Frequência Escolar Digital, de forma voluntária"
+      ]
+    },
+    {
+      "id": "EDU-03",
+      "origem": "oficial",
+      "collection": "pln_cluster_3_educacao",
+      "categoria": "sigla",
+      "pergunta": "Que adaptações nas provas do Enem são propostas para candidatos com Transtorno do Espectro Autista?",
+      "documentos_esperados": [
+        "2477351"
+      ],
+      "proposicoes_esperadas": [
+        "PL 4780/2024"
+      ],
+      "evidencias": [
+        "eliminação e simplificação de figuras de linguagem e metáforas que possam dificultar a interpretação de texto"
+      ]
+    },
+    {
+      "id": "EDU-04",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_3_educacao",
+      "categoria": "lexical",
+      "pergunta": "Qual é a validade do Selo Empresa Amiga da Escola Pública?",
+      "documentos_esperados": [
+        "2366562"
+      ],
+      "proposicoes_esperadas": [
+        "PL 2878/2023"
+      ],
+      "evidencias": [
+        "com validade de 1 (um) ano"
+      ]
+    },
+    {
+      "id": "EDU-05",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_3_educacao",
+      "categoria": "sigla",
+      "pergunta": "O que um projeto muda na avaliação da responsabilidade social das instituições pelo SINAES?",
+      "documentos_esperados": [
+        "2413307"
+      ],
+      "proposicoes_esperadas": [
+        "PL 6026/2023"
+      ],
+      "evidencias": [
+        "ao desenvolvimento econômico, social e esportivo"
+      ]
+    },
+    {
+      "id": "EDU-06",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_3_educacao",
+      "categoria": "linguagem_natural",
+      "pergunta": "Adolescente que trabalha como aprendiz tem direito a vaga na escola à noite?",
+      "documentos_esperados": [
+        "2365595"
+      ],
+      "proposicoes_esperadas": [
+        "PL 2813/2023"
+      ],
+      "evidencias": [
+        "garantir vaga no ensino noturno aos trabalhadores, inclusive na condição de aprendiz"
+      ]
+    },
+    {
+      "id": "EDU-07",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_3_educacao",
+      "categoria": "semantica",
+      "pergunta": "Que programa busca recuperar a alfabetização das crianças prejudicadas pelo fechamento das escolas na pandemia?",
+      "documentos_esperados": [
+        "2318047"
+      ],
+      "proposicoes_esperadas": [
+        "PL 597/2022"
+      ],
+      "evidencias": [
+        "Programa Emergencial de Apoio à Recomposição das Aprendizagens de Alfabetização"
+      ]
+    },
+    {
+      "id": "EDU-08",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_3_educacao",
+      "categoria": "codigo",
+      "pergunta": "Qual projeto altera a Lei nº 9.998, de 2000 (Fust), para levar energia às escolas sem rede elétrica, e com qual fonte preferencial?",
+      "documentos_esperados": [
+        "2472872"
+      ],
+      "proposicoes_esperadas": [
+        "PL 4574/2024"
+      ],
+      "evidencias": [
+        "fontes de energia renovável, preferencialmente fotovoltaica"
+      ]
+    },
+    {
+      "id": "EDU-09",
+      "origem": "ampliacao",
+      "collection": "pln_cluster_3_educacao",
+      "categoria": "dificil",
+      "pergunta": "Óculos para alunos da rede pública podem ser pagos com a verba de manutenção e desenvolvimento do ensino?",
+      "documentos_esperados": [
+        "2545792"
+      ],
+      "proposicoes_esperadas": [
+        "PL 3998/2025"
+      ],
+      "evidencias": [
+        "fornecimento de óculos corretivos"
+      ]
+    }
+  ]
+}

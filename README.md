@@ -1,6 +1,6 @@
 # RAG-Demo - Plataforma Educacional de PLN
 
-> **Entrega final do projeto de PLN (Lucas de Souza).** Visão geral e resultados em [DEMO_PROJETO.md](DEMO_PROJETO.md) e [DEMO_PROJETO_APRESENTACAO.md](DEMO_PROJETO_APRESENTACAO.md). Golden set do chat RAG (3 perguntas por collection, relatório PDF, Recall@K/MRR e prints das perguntas que deram certo e errado) em [curadoria/golden_set_rag/](curadoria/golden_set_rag/README.md). O restante deste README é a documentação do template RAG-Demo da disciplina.
+> **Entrega final do projeto de PLN (Lucas de Souza).** Visão geral e resultados em [DEMO_PROJETO.md](DEMO_PROJETO.md) e [DEMO_PROJETO_APRESENTACAO.md](DEMO_PROJETO_APRESENTACAO.md). Golden set do chat RAG (3 perguntas por collection, relatório PDF, Recall@K/MRR, prints das perguntas que deram certo e errado e golden set ampliado de 45 perguntas comparando busca densa, léxica e híbrida) em [curadoria/golden_set_rag/](curadoria/golden_set_rag/README.md). O restante deste README é a documentação do template RAG-Demo da disciplina.
 
 Uma aplicação educacional completa desenvolvida para demonstrar o funcionamento integrado de uma arquitetura baseada em **Recuperação Aumentada por Geração (RAG)**, utilizando tecnologias modernas e APIs de LLMs.
 
