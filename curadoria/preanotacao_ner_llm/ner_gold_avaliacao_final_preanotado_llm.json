@@ -1,0 +1,1162 @@
+[
+  {
+    "annotation_id": "FINAL-01",
+    "split": "avaliacao_final",
+    "document_id": "2342116",
+    "tema_coleta": "educacao",
+    "ano": 2022,
+    "primeiro_autor": "Jerônimo Goergen",
+    "proposicao": "PL 2965/2022",
+    "file_path": "data/corpus_legislativo_definitivo/educacao/PL_2965_2022_2342116.pdf",
+    "pdf_sha256": "2be86e0a66034985396f5655250d5ebcd38a128a295e5385dad34b4ec01507b0",
+    "point_id": "785aad6b-cfd8-530c-a33a-a76d419bdf16",
+    "page_number": 1,
+    "chunk_index": 1,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "cf902a54cfb4de86e897be454088a4c854de296118b135130a374043efd19db4",
+    "text": "econômico-financeira  a  mantenedora  de  IES  que,  em  31  de\noutubro de 2022, apresentava montante de dívidas tributárias\nfederais vencidas que, dividido pelo número de matrículas total,\nresulte  em  valor  igual  ou  superior  a  R$  1.500,00  (mil  e\nquinhentos reais), observadas as seguintes regras:\nI - o montante de dívidas tributárias federais vencidas engloba as\ninscritas ou não em Dívida Ativa da União (DAU), as ajuizadas\nou  não  e  as com  exigibilidade  suspensa  ou  não,  em  31  de\noutubro de 2022; e\nII - o número de matrículas total da mantenedora corresponderá\nao  número  de  alunos  matriculados  nas  IES  vinculadas  à\nmantenedora, de acordo com os dados disponíveis do Censo da\nEducação Superior, em 31 de outubro de 2022.\n........................................................................................\nArt. 6º ..............................................................................\nParágrafo  Único.  A  moratória  abrangerá  todas  as  dívidas",
+    "entities": [],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. \"Dívida Ativa da União (DAU)\" não anotada: cadastro de créditos sem tipo correspondente na taxonomia — adjudicar. \"Censo da Educação Superior\" não anotado: levantamento estatístico; EXAME_PUBLICO seria a aproximação mais próxima — adjudicar. \"IES\" é classe genérica."
+  },
+  {
+    "annotation_id": "FINAL-02",
+    "split": "avaliacao_final",
+    "document_id": "2477351",
+    "tema_coleta": "educacao",
+    "ano": 2024,
+    "primeiro_autor": "Jadyel Alencar",
+    "proposicao": "PL 4780/2024",
+    "file_path": "data/corpus_legislativo_definitivo/educacao/PL_4780_2024_2477351.pdf",
+    "pdf_sha256": "1e2e48f8623414970d3c7d3cea7fa58e56be84d090995a9a727666b85b6e8701",
+    "point_id": "3f66a159-b1c1-5d60-8cf1-494a7ab6ca5f",
+    "page_number": 2,
+    "chunk_index": 4,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "103430895e5c3149e932535d292694e7add28a1859ff36c518f5feb1e4f8235d",
+    "text": "Câmara dos Deputados\n   Gabinete do Deputado Jadyel Alencar\n                   III - disponibilizar um canal direto de comunicação para que candidatos com\nTEA possam relatar dificuldades antes, durante e após o exame, com retorno célere para os\ncasos reportados.\n                  Art. 4º  O INEP, em articulação com especialistas em neurodiversidade,\ninstituições de ensino inclusivo e associações de pessoas com TEA, deverá realizar estudos\npara ampliar continuamente as práticas inclusivas no Enem.\n                 Art. 5º O Poder Executivo regulamentará esta Lei, definindo prazos e diretrizes\ncomplementares para sua implementação.\n                Art. 6º Esta Lei entra em vigor na data de sua publicação.\nJUSTIFICATIVA\n                A presente proposta visa assegurar o direito à educação inclusiva para pessoas\ncom  Transtorno  do  Espectro  Autista  (TEA),  em  conformidade  com  o  disposto  na",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Câmara dos Deputados",
+        "type": "ORGAO_PUBLICO",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 45,
+        "end": 59,
+        "text": "Jadyel Alencar",
+        "type": "PESSOA",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 292,
+        "end": 296,
+        "text": "INEP",
+        "type": "ORGAO_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 496,
+        "end": 500,
+        "text": "Enem",
+        "type": "EXAME_PUBLICO",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. \"Poder Executivo\" não anotado (referente institucional genérico) — adjudicar."
+  },
+  {
+    "annotation_id": "FINAL-03",
+    "split": "avaliacao_final",
+    "document_id": "2483297",
+    "tema_coleta": "educacao",
+    "ano": 2025,
+    "primeiro_autor": "Delegada Adriana Accorsi",
+    "proposicao": "PL 338/2025",
+    "file_path": "data/corpus_legislativo_definitivo/educacao/PL_338_2025_2483297.pdf",
+    "pdf_sha256": "4f43af508aa1a309e746b03e5add87396211215e16e88538f806648404bc07b2",
+    "point_id": "694afc97-c6fe-511b-8b2d-3741f67dd4e6",
+    "page_number": 1,
+    "chunk_index": 0,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "b40d201dfee7be81fdcea8ceb99612c0b7c1762a4bf3d4dffeadbf9b4a812b36",
+    "text": "CÂMARA DOS DEPUTADOS\nGabinete da Deputada Delegada Adriana Accorsi - PT/GO\nPROJETO DE LEI Nº XX, DE 2025\n(Da Sra. Delegada Adriana Accorsi)\nDispõe  sobre  a  obrigatoriedade  da\nexibição  do  filme  \"Ainda  Estou\nAqui\" nas escolas de ensino médio da\nrede  pública  e  privada  em  todo  o\nterritório  nacional,  com  atividades\npedagógicas complementares.\nO Congresso Nacional  decreta:\nArt. 1º Fica instituída  a obrigatoriedade  da exibição do filme \"Ainda Estou Aqui\"  nas \nescolas de ensino médio, da rede pública e privada, como parte integrante  do \nprograma  pedagógico  voltado à conscientização  sobre temas sociais, históricos  e de\ndireitos humanos.\nArt. 2º A exibição do filme ocorrerá  pelo menos uma vez ao ano, durante o ano\nletivo, e deverá ser acompanhada  de atividades  pedagógicas  que incentivem  o\ndebate e a reflexão entre os estudantes,  incluindo:\nI - Discussões  orientadas  por professores  das disciplinas  correlatas;",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "CÂMARA DOS DEPUTADOS",
+        "type": "ORGAO_PUBLICO",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 42,
+        "end": 66,
+        "text": "Delegada Adriana Accorsi",
+        "type": "PESSOA",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 69,
+        "end": 71,
+        "text": "PT",
+        "type": "ORGANIZACAO",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 72,
+        "end": 74,
+        "text": "GO",
+        "type": "LOCALIDADE",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 114,
+        "end": 138,
+        "text": "Delegada Adriana Accorsi",
+        "type": "PESSOA",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 358,
+        "end": 376,
+        "text": "Congresso Nacional",
+        "type": "ORGAO_PUBLICO",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. Nome parlamentar com prefixo (Delegada) incluído no span de PESSOA por ser o nome registrado; a regra 3 manda omitir títulos — adjudicar o limite. \"PROJETO DE LEI Nº XX\" não tem número real; não anotado. Filme \"Ainda Estou Aqui\" não anotado: obra audiovisual fora da taxonomia."
+  },
+  {
+    "annotation_id": "FINAL-04",
+    "split": "avaliacao_final",
+    "document_id": "2336519",
+    "tema_coleta": "saude",
+    "ano": 2022,
+    "primeiro_autor": "Célio Silveira",
+    "proposicao": "PL 2715/2022",
+    "file_path": "data/corpus_legislativo_candidato/saude/PL_2715_2022_2336519.pdf",
+    "pdf_sha256": "72f33e9de544368c45aa7e9ff18f6abf23e8f488aeacafa32bcf8062d23c0f2e",
+    "point_id": "089f0f44-79a4-5af7-b7bf-c6837a482041",
+    "page_number": 1,
+    "chunk_index": 0,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "eb03b8e298c138d360c539a745025a03f5957f38858beed519659ac9621492fb",
+    "text": "PROJETO DE LEI Nº          , DE 2022  \n(Do Sr. CÉLIO SILVEIRA ) \nDispõe sobre os  cuidados  paliativos  no \nperíodo pré -natal  e neonatal , após o \ndiagnóstico de m alformação fetal grave  nos \nserviços de  saúde  do Sis tema Único de \nSaúde .  \n  \nO Congresso Nacional decreta : \nArt. 1º Esta Lei dispõe sobre os  cuidados  paliativos  no período \npré-natal  e neonatal , após o diagnóstico de m alformação fetal grave  nos \nserviços de  saúde  do Sis tema Único de Saúde . \nArt. 2º O Siste ma Único de Saúde deve ofertar  cuidados \npaliativos n o período pré -natal e neonatal , após o diagnósti co de malformação \nfetal grave . \nArt.  3º Para os fins desta Lei, consideram -se: \nI – Cuidados Paliativos  como aqueles definidos pela Organização M undial da \nSaúde, ou seja , a assistência  promovida por equipe multidisciplinar , que \nobjetiva a melho ria da qualidade d e vida do paciente e seus familiares, diante \nde uma doença que ameace a vida, por meio d a prevenção e alívio do",
+    "entities": [
+      {
+        "start": 47,
+        "end": 61,
+        "text": "CÉLIO SILVEIRA",
+        "type": "PESSOA",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 218,
+        "end": 242,
+        "text": "Sis tema Único de \nSaúde",
+        "type": "SISTEMA_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 252,
+        "end": 270,
+        "text": "Congresso Nacional",
+        "type": "ORGAO_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 450,
+        "end": 473,
+        "text": "Sis tema Único de Saúde",
+        "type": "SISTEMA_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 487,
+        "end": 510,
+        "text": "Siste ma Único de Saúde",
+        "type": "SISTEMA_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 736,
+        "end": 766,
+        "text": "Organização M undial da \nSaúde",
+        "type": "ORGANIZACAO",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. Erros de extração (\"Sis tema\", \"Siste ma\", \"M undial\") preservados nos spans. Organização Mundial da Saúde é organismo internacional: a taxonomia não tem tipo próprio; proposto ORGANIZACAO — adjudicar (alternativa: ORGAO_PUBLICO)."
+  },
+  {
+    "annotation_id": "FINAL-05",
+    "split": "avaliacao_final",
+    "document_id": "2444639",
+    "tema_coleta": "saude",
+    "ano": 2024,
+    "primeiro_autor": "Ana Paula Lima",
+    "proposicao": "PL 2658/2024",
+    "file_path": "data/corpus_legislativo_definitivo/saude/PL_2658_2024_2444639.pdf",
+    "pdf_sha256": "1c5875d671541741e8aad71c765b0d0e86c9b81fe97e4feec7f082d5447178f8",
+    "point_id": "d41ca9d1-90f7-5561-94f7-23804d2ed79f",
+    "page_number": 1,
+    "chunk_index": 0,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "ced26763412f03f464e21d4c027c81e5b6821f5a6cab9f6a50c45b368f645b92",
+    "text": "CÂMARA DOS DEPUTADOS\nGabinete da Deputada Federal Ana Paula Lima (PT/SC)\n \nPROJETO DE LEI Nº          , DE 2024\n(Da Sra. ANA PAULA LIMA)\nAltera o Decreto-Lei nº 2.848, de 7 de\ndezembro  de  1940  (Código  Penal),  para\ntornar crime a apologia contra a vacinação\nobrigatória,  conforme  classificação  do\nMinistério da Saúde .\nO Congresso Nacional decreta:\nArt. 1º Esta Lei altera o Decreto-Lei nº 2.848, de 7 de dezembro de\n1940 (Código Penal), para tornar crime a apologia contra a vacinação obrigatória,\nconforme classificação do Ministério da Saúde .\nArt. 2º O Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código\nPenal), passa a vigorar acrescido do seguinte art. 268-A:\n“Apologia contra a vacinação obrigatória\nArt. 268-A - Fazer, publicamente, apologia contra a \nvacinação obrigatória, conforme classificação do \nMinistério da Saúde:\nPena - detenção, de três a seis meses, ou multa .”\nArt. 3º Esta lei entra em vigor na data da sua publicação.\nJUSTIFICAÇÃO",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "CÂMARA DOS DEPUTADOS",
+        "type": "ORGAO_PUBLICO",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 50,
+        "end": 64,
+        "text": "Ana Paula Lima",
+        "type": "PESSOA",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 66,
+        "end": 68,
+        "text": "PT",
+        "type": "ORGANIZACAO",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 69,
+        "end": 71,
+        "text": "SC",
+        "type": "LOCALIDADE",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 121,
+        "end": 135,
+        "text": "ANA PAULA LIMA",
+        "type": "PESSOA",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 146,
+        "end": 166,
+        "text": "Decreto-Lei nº 2.848",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 197,
+        "end": 210,
+        "text": "Código  Penal",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 304,
+        "end": 323,
+        "text": "Ministério da Saúde",
+        "type": "ORGAO_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 328,
+        "end": 346,
+        "text": "Congresso Nacional",
+        "type": "ORGAO_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 382,
+        "end": 402,
+        "text": "Decreto-Lei nº 2.848",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 430,
+        "end": 442,
+        "text": "Código Penal",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 532,
+        "end": 551,
+        "text": "Ministério da Saúde",
+        "type": "ORGAO_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 564,
+        "end": 584,
+        "text": "Decreto-Lei nº 2.848",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 612,
+        "end": 624,
+        "text": "Código\nPenal",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 821,
+        "end": 840,
+        "text": "Ministério da Saúde",
+        "type": "ORGAO_PUBLICO",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "em_anotacao",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. Número do decreto-lei e \"Código Penal\" entre parênteses anotados como duas menções."
+  },
+  {
+    "annotation_id": "FINAL-06",
+    "split": "avaliacao_final",
+    "document_id": "2483435",
+    "tema_coleta": "saude",
+    "ano": 2025,
+    "primeiro_autor": "Mersinho Lucena",
+    "proposicao": "PL 354/2025",
+    "file_path": "data/corpus_legislativo_definitivo/saude/PL_354_2025_2483435.pdf",
+    "pdf_sha256": "e2dfe2118e9c5108c80cad4fdc4a694c31b2f47023baad048e6c28c243a8d959",
+    "point_id": "a8d38e4f-a7ee-5df1-a740-157dff100bfc",
+    "page_number": 1,
+    "chunk_index": 1,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "550b461eaf4ac319178af5d5745fbb57b7230006927da519028b120a27457427",
+    "text": "I-Monitoramento  médico  regular,  com  consultas\nfrequentes  com  acompanhamento  médico  do  cirurgião  e\nespecialista em pacientes com obesidade;\nII-Consultas  nutricionais  de  acompanhamento\ncontínuo por um nutricionista para que sejam realizados planos\nalimentares individuais;\n*CD250464061200*\nAssinado eletronicamente pelo(a) Dep. Mersinho LucenaPara verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD250464061200\nPL n.354/2025Apresentação: 10/02/2025 16:00:45.263 - Mesa",
+    "entities": [
+      {
+        "start": 339,
+        "end": 354,
+        "text": "Mersinho Lucena",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      },
+      {
+        "start": 460,
+        "end": 473,
+        "text": "PL n.354/2025",
+        "type": "PROPOSICAO_LEGISLATIVA",
+        "zone": "rodape"
+      }
+    ],
+    "annotation_status": "em_anotacao",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas."
+  },
+  {
+    "annotation_id": "FINAL-07",
+    "split": "avaliacao_final",
+    "document_id": "2334222",
+    "tema_coleta": "meio_ambiente",
+    "ano": 2022,
+    "primeiro_autor": "Sargento Alexandre",
+    "proposicao": "PL 2322/2022",
+    "file_path": "data/corpus_legislativo_candidato/meio_ambiente/PL_2322_2022_2334222.pdf",
+    "pdf_sha256": "6e514bc4327c73968c1e09cf776ca0d8b747c6d00cd7477350ad2468f2ae4695",
+    "point_id": "2ca3ba24-bc2d-5750-9bb7-2a13fc600723",
+    "page_number": 1,
+    "chunk_index": 1,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "62fe3d208683a339c2088ed87294ba9952f47f2f3878dfbdaa68e67795967bdf",
+    "text": "I - ao Poder Público, nos termos dos arts. 205 e 225 da \nConstituição Federal, definir políticas públicas que incorporem \na dimensão ambiental, promover a educação ambiental em \ntodos os níveis de  ensino e o engajamento da sociedade na \nconservação, recuperação , melhoria do meio ambiente  e \nproteção aos animais.  \n..............................................................................................(NR)  \nArt. 3º O art. 4º da Lei nº 9.795, de 27 de abril de 1999, passa a \nvigorar acrescido do inciso IX com a seguinte redação:  \nArt. 4º............................................................................................  \n........................................................................... ...........................  \nIX - proteção e respeito aos animais. (NR)  \nArt. 4º O § 2º do art. 13-A da Lei nº 9.795, de 27 de abril de \n1999, passa a vigorar acrescido do inciso XVII com a seguinte redação:  \nArt. 13 -",
+    "entities": [
+      {
+        "start": 57,
+        "end": 77,
+        "text": "Constituição Federal",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 441,
+        "end": 453,
+        "text": "Lei nº 9.795",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 829,
+        "end": 841,
+        "text": "Lei nº 9.795",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "em_anotacao",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas."
+  },
+  {
+    "annotation_id": "FINAL-08",
+    "split": "avaliacao_final",
+    "document_id": "2454666",
+    "tema_coleta": "meio_ambiente",
+    "ano": 2024,
+    "primeiro_autor": "Evair Vieira de Melo",
+    "proposicao": "PL 3284/2024",
+    "file_path": "data/corpus_legislativo_definitivo/meio_ambiente/PL_3284_2024_2454666.pdf",
+    "pdf_sha256": "767900ec3452798f7a9e4619c45b7caf00c750a096721e5b5d69691d970b217c",
+    "point_id": "f9196211-273e-527c-beec-19d2d0d3bbe5",
+    "page_number": 1,
+    "chunk_index": 0,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "3260c194fdfcdd51d074cc5dead8a3d69f79cfcad3e5a89df8d9110886901264",
+    "text": "C Â M A R A D O S D E P U T A D O S\nPROJETO DE LEI Nº          , DE 2024\n(Do Sr. EVAIR VIEIRA DE MELO)\nDispõe sobre a proteção, o manejo\nsustentável e a utilização controlada do\npau-brasil  (Paubrasilia  echinata)  e\ninstitui  a  Política  Nacional  de\nConservação do pau-brasil (PNCPB).\nO Congresso Nacional  decreta:\nArt. 1º Esta Lei estabelece normas para a proteção, o\nmanejo  sustentável  e  a  utilização  controlada  de  pau-brasil\n(Paubrasilia echinata ), visando conciliar a preservação da espécie,\nseus usos tradicionais e o desenvolvimento socioeconômico.\nArt.  2º O  controle  dos  produtos  oriundos  de\nempreendimentos  que  tenham  como  atividade  a  exploração  de\nfloresta plantada de pau-brasil ( Paubrasilia echinata ) e o comércio de\nquaisquer artefatos produzidos a partir da espécie deverão observar o\ndisposto no art. 35 da Lei nº 12.651, de 25 de maio de 2012.\nArt.  3º Sem  prejuízo  das  disposições  legais  e",
+    "entities": [
+      {
+        "start": 0,
+        "end": 35,
+        "text": "C Â M A R A D O S D E P U T A D O S",
+        "type": "ORGAO_PUBLICO",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 81,
+        "end": 101,
+        "text": "EVAIR VIEIRA DE MELO",
+        "type": "PESSOA",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 230,
+        "end": 278,
+        "text": "Política  Nacional  de\nConservação do pau-brasil",
+        "type": "PROGRAMA_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 280,
+        "end": 285,
+        "text": "PNCPB",
+        "type": "PROGRAMA_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 290,
+        "end": 308,
+        "text": "Congresso Nacional",
+        "type": "ORGAO_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 848,
+        "end": 861,
+        "text": "Lei nº 12.651",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. \"Política Nacional de Conservação do pau-brasil (PNCPB)\": política pública nomeada; a taxonomia não tem tipo para política, proposto PROGRAMA_PUBLICO — adjudicar. Cabeçalho com letras espaçadas preservado como no PDF."
+  },
+  {
+    "annotation_id": "FINAL-09",
+    "split": "avaliacao_final",
+    "document_id": "2533861",
+    "tema_coleta": "meio_ambiente",
+    "ano": 2025,
+    "primeiro_autor": "Delegado Caveira",
+    "proposicao": "PL 3313/2025",
+    "file_path": "data/corpus_legislativo_definitivo/meio_ambiente/PL_3313_2025_2533861.pdf",
+    "pdf_sha256": "fbb80b258ea50702fb4957f5b5cf22e7e7156d45562fa0de87daec009aa75b10",
+    "point_id": "eec37bbe-902e-51e2-8bdc-7e8de21eec3f",
+    "page_number": 2,
+    "chunk_index": 4,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "17dc2e0561082251f0d29bfb08b603d0ab9b580cd8a80db039e2fb11a4b52053",
+    "text": "§2º Nenhuma medida poderá ser executada contra produtores  \nou propriedades com base em pretensões fundiárias ou \nambientais não definidas por decisão judicial com trânsito em  \njulgado.”\nArt. 3º A Lei nº 6.938, de 31 de agosto de 1981 (Política Nacional\ndo Meio Ambiente), passa a vigorar acrescida do seguinte artigo:\n“Art. 14-A. São diretrizes obrigatórias da Política Nacional do Meio \nAmbiente:\nI– o respeito ao princípio da presunção de inocência no âmbito\nadministrativo e ambiental;\nII– a vedação à generalização de embargos e sanções a áreas\nque não tenham relação direta com a infração;\nIII– a vedação a qualquer forma de discriminação comercial ou\nfinanceira contra produtores rurais ou seus produtos em razão de\nembargos ou pretensões ainda não definidas em caráter definitivo.\nParágrafo  único.  As  infrações  a  estas  diretrizes  sujeitam  os\nresponsáveis, públicos ou privados, às sanções previstas na Lei da\nReciprocidade Ambiental (Lei nº   /2025).”",
+    "entities": [
+      {
+        "start": 198,
+        "end": 210,
+        "text": "Lei nº 6.938",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 237,
+        "end": 271,
+        "text": "Política Nacional\ndo Meio Ambiente",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 363,
+        "end": 398,
+        "text": "Política Nacional do Meio \nAmbiente",
+        "type": "PROGRAMA_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 919,
+        "end": 949,
+        "text": "Lei da\nReciprocidade Ambiental",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. \"Política Nacional do Meio Ambiente\" entre parênteses após a Lei nº 6.938 foi tratada como nome da lei (NORMA_JURIDICA); no art. 14-A refere-se à política em si e foi proposta como PROGRAMA_PUBLICO — adjudicar os dois tipos. \"Lei nº   /2025\" sem número não anotada."
+  },
+  {
+    "annotation_id": "FINAL-10",
+    "split": "avaliacao_final",
+    "document_id": "2317441",
+    "tema_coleta": "seguranca",
+    "ano": 2022,
+    "primeiro_autor": "Abou Anni",
+    "proposicao": "PL 490/2022",
+    "file_path": "data/corpus_legislativo_definitivo/seguranca/PL_490_2022_2317441.pdf",
+    "pdf_sha256": "bf2ae62d8270c6d6134ef192a21c505a4113e586f32c0f5b69a24127a715c527",
+    "point_id": "f03c1e42-8d9f-5658-ae5b-4b8a9e265c72",
+    "page_number": 1,
+    "chunk_index": 1,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "9cd7ac95487829da9bc281910d3b27e9e0872ba8cbe30f84b77ae35dcdbd2b94",
+    "text": ".....................................................................................................\n.\n§ 11. Quando solicitadas por órgão de segurança pública, as\ninformações de local e data da identificação automatizada de\nveículos feita por equipamentos de fiscalização deverão ser\ndisponibilizadas,  para  fins  exclusivos  de  investigação  em\nocorrências relacionadas a roubo, furto, apropriação indébita e\nestelionato, garantida a privacidade segundo os princípios da\nLei nº 13.709, de 14 de agosto de 2018.” (NR)\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\n*CD225523165700*\nAssinado eletronicamente pelo(a) Dep. Abou Anni\nPara verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD225523165700\nPL n.490/2022Apresentação: 09/03/2022 13:04 - Mesa",
+    "entities": [
+      {
+        "start": 475,
+        "end": 488,
+        "text": "Lei nº 13.709",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 635,
+        "end": 644,
+        "text": "Abou Anni",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      },
+      {
+        "start": 751,
+        "end": 764,
+        "text": "PL n.490/2022",
+        "type": "PROPOSICAO_LEGISLATIVA",
+        "zone": "rodape"
+      }
+    ],
+    "annotation_status": "em_anotacao",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas."
+  },
+  {
+    "annotation_id": "FINAL-11",
+    "split": "avaliacao_final",
+    "document_id": "2416950",
+    "tema_coleta": "seguranca",
+    "ano": 2024,
+    "primeiro_autor": "Alberto Fraga",
+    "proposicao": "PL 58/2024",
+    "file_path": "data/corpus_legislativo_candidato/seguranca/PL_58_2024_2416950.pdf",
+    "pdf_sha256": "358215c668bd5607f0ecaf1977253bea99c72e5c4724edf8752c2f46cc1e3f25",
+    "point_id": "8307155c-d9b7-5490-a7d5-b52942eb02ca",
+    "page_number": 5,
+    "chunk_index": 11,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "8bb42eb5b7637c2e1c9334bfe884d6bf1d9a514a8d13c3a0be21316d1be54038",
+    "text": "autoridades  recebedoras  do  material  compartilhado  assinem  termo  de\nresponsabilidade com compromisso de manutenção do sigilo, nos termos da\nlegislação vigente.\n§ 2º Deverá ser assegurada que qualquer cooperação ou assistência técnica e\ncientífica, em atividade de natureza policial, de inteligência, ou controle, a ser\nprestada eventualmente aos Estados, Distrito Federal e Municípios, respeite as\nregras de sigilo existentes, exigindo-se das autoridades que se beneficiem das\nferramentas que assinem termo de responsabilidade e se comprometam a\nmanter o sigilo.\n§  3º As  normativas  deverão  prever  treinamento  específico  para  seus\ninvestigadores,  analistas,  policiais,  agentes  ou  oficiais  de  inteligência  e\nquaisquer outros agentes públicos que operem tais ferramentas, a fim de que o\nuso  seja  adequado  à  proteção  dos  direitos  fundamentais  dos  alvos,  de\ninvestigados e de terceiros.\n§ 4º A instituição, ou órgão, de inteligência, policial, de controle ou fiscalização",
+    "entities": [
+      {
+        "start": 361,
+        "end": 377,
+        "text": "Distrito Federal",
+        "type": "LOCALIDADE",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. \"Distrito Federal\" aparece como ente federativo em \"Estados, Distrito Federal e Municípios\"; proposto LOCALIDADE (unidade federativa). Estados e Municípios são genéricos — adjudicar."
+  },
+  {
+    "annotation_id": "FINAL-12",
+    "split": "avaliacao_final",
+    "document_id": "2542166",
+    "tema_coleta": "seguranca",
+    "ano": 2025,
+    "primeiro_autor": "Andreia Siqueira",
+    "proposicao": "PL 3863/2025",
+    "file_path": "data/corpus_legislativo_definitivo/seguranca/PL_3863_2025_2542166.pdf",
+    "pdf_sha256": "01afb26d386568515cd8600400c37c1c6217f0e1cc05bfd9f16f32b8dc5804e5",
+    "point_id": "1d6ebf63-e754-5ec5-8f65-1b700fc81fc0",
+    "page_number": 1,
+    "chunk_index": 0,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "8af0a0c0ff1f7ac55aed92b8c300392557d7d904781ae744b72959f561773f46",
+    "text": "PROJETO DE LEI Nº          , DE 2025\n(Da Sra. ANDREIA SIQUEIRA)\nAltera a Lei nº 14.811, de 12 de janeiro\nde 2024, para determinar que os protocolos\nde  medidas  de  proteção  à  criança  e  ao\nadolescente  contra  qualquer  forma  de\nviolência no âmbito escolar incluam canal de\ndenúncia.\nO Congresso Nacional decreta:\nArt. 1º O art. 3º da Lei nº 14.811, de 12 de janeiro de 2024,\npassa a vigorar com a seguinte alteração:\n“Art.  3º  É  de  responsabilidade  do  poder  público  local\ndesenvolver, em conjunto com os órgãos de segurança pública\ne  de  saúde  e  com  a  participação  da  comunidade  escolar,\nprotocolos para estabelecer medidas de proteção à criança e\nao adolescente contra as formas de violência no âmbito escolar\nprevistas no parágrafo único do art. 2º desta Lei, com ações\nespecíficas para cada uma delas, devendo prever, no mínimo:\nI  -  a  formação  continuada  do  corpo  docente,  integrada  à\ninformação da comunidade escolar e da vizinhança em torno",
+    "entities": [
+      {
+        "start": 46,
+        "end": 62,
+        "text": "ANDREIA SIQUEIRA",
+        "type": "PESSOA",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 73,
+        "end": 86,
+        "text": "Lei nº 14.811",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 291,
+        "end": 309,
+        "text": "Congresso Nacional",
+        "type": "ORGAO_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 340,
+        "end": 353,
+        "text": "Lei nº 14.811",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "em_anotacao",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas."
+  },
+  {
+    "annotation_id": "FINAL-13",
+    "split": "avaliacao_final",
+    "document_id": "2342116",
+    "tema_coleta": "educacao",
+    "ano": 2022,
+    "primeiro_autor": "Jerônimo Goergen",
+    "proposicao": "PL 2965/2022",
+    "file_path": "data/corpus_legislativo_definitivo/educacao/PL_2965_2022_2342116.pdf",
+    "pdf_sha256": "2be86e0a66034985396f5655250d5ebcd38a128a295e5385dad34b4ec01507b0",
+    "point_id": "e6647c4c-ab62-5e43-a208-b504f46f6983",
+    "page_number": 3,
+    "chunk_index": 9,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "28b5ec5b9a69cfd46de9b7f57a8f3a95112d0628ef26b8aa4d25f9a498dd87fc",
+    "text": "Educação e ao anseio da sociedade.\nA emenda proposta abre novo prazo para a apresentação do pedido de adesão\ndas instituições de ensino superior ao PROIES. As instituições particulares de ensino\npoderão  renegociar  suas  dívidas  tributárias,  podendo  converter  até  90%  dessas\ndívidas  em  bolsas  de  estudo  para  estudantes  de baixa  renda  e  assim  reduzir  o\npagamento em espécie a 10% o que gera fôlego financeiro. A medida irá ampliar a\noferta de educação superior e, ao mesmo tempo, a recuperação de créditos tributários.\nBusca-se, com isso, assegurar condições para que as entidades de ensino\nsuperior  que  se  encontram  em  grave  situação  econômico-financeira  continuem\ndesenvolvendo suas atividades de forma autônoma, viabilizando a manutenção dos\nníveis de matrículas ativas de alunos, a qualidade do ensino, a ampliação da oferta de\nbolsas de estudo integrais para estudantes, bem como a recuperação dos créditos\ntributários da União.",
+    "entities": [
+      {
+        "start": 148,
+        "end": 154,
+        "text": "PROIES",
+        "type": "PROGRAMA_PUBLICO",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. \"Educação\" na primeira linha é o fim de um nome cortado pelo limite do chunk; não anotado. \"União\" (créditos tributários da União) não anotada: caso de dúvida da regra 7 — adjudicar."
+  },
+  {
+    "annotation_id": "FINAL-14",
+    "split": "avaliacao_final",
+    "document_id": "2477351",
+    "tema_coleta": "educacao",
+    "ano": 2024,
+    "primeiro_autor": "Jadyel Alencar",
+    "proposicao": "PL 4780/2024",
+    "file_path": "data/corpus_legislativo_definitivo/educacao/PL_4780_2024_2477351.pdf",
+    "pdf_sha256": "1e2e48f8623414970d3c7d3cea7fa58e56be84d090995a9a727666b85b6e8701",
+    "point_id": "12eb95ba-8d53-581d-9122-c3c9c0952e6f",
+    "page_number": 3,
+    "chunk_index": 8,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "74ac4d4ca988dcbd974bf5358ef18b0d00afe0869507553888d98f8e793a3418",
+    "text": "Câmara dos Deputados\n   Gabinete do Deputado Jadyel Alencar\nConvenção sobre os Direitos das Pessoas com Deficiência da ONU, ratificada com status\nde emenda constitucional.\n                 Portanto, este projeto de lei busca elevar os padrões de inclusão no Enem,\ngarantindo que pessoas com TEA tenham condições reais de demonstrar suas habilidades\ne competências, sem que barreiras estruturais ou cognitivas prejudiquem seu desempenho.\nTrata-se de  um  passo essencial  para a promoção  de  uma educação  verdadeiramente\ninclusiva, assegurando o acesso à educação superior em igualdade de condições.\nSala das Sessões, em        de                     de 2024.\nDeputado JADYEL ALENCAR\nREPUBLICANOS/PI\nCâmara dos Deputados – Anexo IV – Gabinete 519 – Cep: 70160-900 – Brasília/DF Telefone: (61) 3215 5519 \n– E-mail: dep.jadyelalencar@camara.leg.br\n*CD241304502400*",
+    "entities": [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Câmara dos Deputados",
+        "type": "ORGAO_PUBLICO",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 45,
+        "end": 59,
+        "text": "Jadyel Alencar",
+        "type": "PESSOA",
+        "zone": "cabecalho"
+      },
+      {
+        "start": 60,
+        "end": 115,
+        "text": "Convenção sobre os Direitos das Pessoas com Deficiência",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 119,
+        "end": 122,
+        "text": "ONU",
+        "type": "ORGANIZACAO",
+        "zone": "corpo"
+      },
+      {
+        "start": 258,
+        "end": 262,
+        "text": "Enem",
+        "type": "EXAME_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 670,
+        "end": 684,
+        "text": "JADYEL ALENCAR",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      },
+      {
+        "start": 685,
+        "end": 697,
+        "text": "REPUBLICANOS",
+        "type": "ORGANIZACAO",
+        "zone": "assinatura"
+      },
+      {
+        "start": 698,
+        "end": 700,
+        "text": "PI",
+        "type": "LOCALIDADE",
+        "zone": "assinatura"
+      },
+      {
+        "start": 701,
+        "end": 721,
+        "text": "Câmara dos Deputados",
+        "type": "ORGAO_PUBLICO",
+        "zone": "rodape"
+      },
+      {
+        "start": 767,
+        "end": 775,
+        "text": "Brasília",
+        "type": "LOCALIDADE",
+        "zone": "rodape"
+      },
+      {
+        "start": 776,
+        "end": 778,
+        "text": "DF",
+        "type": "LOCALIDADE",
+        "zone": "rodape"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. ONU é organismo internacional: a taxonomia não tem tipo próprio; proposto ORGANIZACAO — adjudicar (alternativa: ORGAO_PUBLICO)."
+  },
+  {
+    "annotation_id": "FINAL-15",
+    "split": "avaliacao_final",
+    "document_id": "2483297",
+    "tema_coleta": "educacao",
+    "ano": 2025,
+    "primeiro_autor": "Delegada Adriana Accorsi",
+    "proposicao": "PL 338/2025",
+    "file_path": "data/corpus_legislativo_definitivo/educacao/PL_338_2025_2483297.pdf",
+    "pdf_sha256": "4f43af508aa1a309e746b03e5add87396211215e16e88538f806648404bc07b2",
+    "point_id": "7252c3d0-8959-5a45-a4af-7d176daf7d8b",
+    "page_number": 2,
+    "chunk_index": 3,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "6760d71a8089f206bfdcc5d6c3c56c270adad1db8aea2e4b3afde740c4b18a1a",
+    "text": "como censura,  repressão  política e resistência  democrática.  Dessa forma, o filme\ncontribui  significativamente  para a construção  de uma consciência  histórica crítica e\ninformada.\nA exibição  do filme no ambiente  escolar contribuirá  para o fortalecimento  do\npensamento  crítico e da consciência  social dos estudantes,  alinhando-se  às\ndiretrizes  da Base Nacional  Comum Curricular  (BNCC) sobre educação  em direitos\nhumanos,  cidadania  e ética. Além disso, proporcionará  um espaço para o\ndesenvolvimento  de habilidades  socioemocionais  e a valorização  da diversidade\ncultural.\nO caráter pedagógico  da medida assegura  que o aprendizado  não se restrinja à\nexibição  do filme, mas também envolva atividades  que permitam  aos estudantes\naprofundar-se  nos temas abordados,  promovendo  discussões  enriquecedoras  e\nestimulando  a produção  de conhecimento  por meio de diferentes  expressões\nartísticas  e acadêmicas.",
+    "entities": [
+      {
+        "start": 361,
+        "end": 392,
+        "text": "Base Nacional  Comum Curricular",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 395,
+        "end": 399,
+        "text": "BNCC",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. BNCC: documento normativo da educação básica; proposto NORMA_JURIDICA — adjudicar o tipo."
+  },
+  {
+    "annotation_id": "FINAL-16",
+    "split": "avaliacao_final",
+    "document_id": "2336519",
+    "tema_coleta": "saude",
+    "ano": 2022,
+    "primeiro_autor": "Célio Silveira",
+    "proposicao": "PL 2715/2022",
+    "file_path": "data/corpus_legislativo_candidato/saude/PL_2715_2022_2336519.pdf",
+    "pdf_sha256": "72f33e9de544368c45aa7e9ff18f6abf23e8f488aeacafa32bcf8062d23c0f2e",
+    "point_id": "da8e76f3-58ba-551a-8bc2-3bde020e2d41",
+    "page_number": 4,
+    "chunk_index": 9,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "7c7fcd0b3fe0668c220f4be26c44b42ff348b40e38d281a06f16ea7d1e290d50",
+    "text": "para a aprovação de ste Projeto de L ei. \nSala das Sessões , em        de                     de 2022 . \nDeputado CÉLIO SILVEIRA  \n \n                                            \n2  Minh a filha viveu por 25 minutos . E foi o dia mai s feliz da minha vida . Disponível em \nhttps://www.uol.com.br/universa/colunas/marina -rossi/2022/10/05/mi nha-filha-viveu -por-25-minutos -e-foi-\no-dia-mais -feliz-da-minha -vida.htm , acesso em 31.10.2022  \n \n3 Disponível em: https://costurandoobem.ong.br/cuidados -paliativos -pre-e-\nperinatais/#:~:text=%EF%84%85 -\n,Cuidados%20paliativos%20pr%C3%A9%20e%20perinatais%3A%2 0o%20que,e%20qual%20a%20sua\n%20import%C3%A2ncia%3F&text=Os%20cuidados%20paliativo s%20s%C3%A3o%20um,preven%C3%\nA7%C3%A3o%20e%20al%C3%ADvio%20de%20sofrimento . Consultado em 3/11/2022  \n*CD227256513600* LexEdit\nAssinado eletronicamente pelo(a) Dep. Célio Silveira \nPara verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD227256513600",
+    "entities": [
+      {
+        "start": 114,
+        "end": 128,
+        "text": "CÉLIO SILVEIRA",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      },
+      {
+        "start": 856,
+        "end": 870,
+        "text": "Célio Silveira",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      }
+    ],
+    "annotation_status": "em_anotacao",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. URLs e títulos de matérias nas notas de rodapé não anotados."
+  },
+  {
+    "annotation_id": "FINAL-17",
+    "split": "avaliacao_final",
+    "document_id": "2444639",
+    "tema_coleta": "saude",
+    "ano": 2024,
+    "primeiro_autor": "Ana Paula Lima",
+    "proposicao": "PL 2658/2024",
+    "file_path": "data/corpus_legislativo_definitivo/saude/PL_2658_2024_2444639.pdf",
+    "pdf_sha256": "1c5875d671541741e8aad71c765b0d0e86c9b81fe97e4feec7f082d5447178f8",
+    "point_id": "23793b12-3c1e-506b-bd82-ba02e682ec8c",
+    "page_number": 2,
+    "chunk_index": 2,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "1719b829dc59bce575b1d1440a8a055298c7e760dab46985bd8aa8dca8a2d648",
+    "text": "2\nInicialmente é preciso consignar que a vacinação obrigatória é uma\nferramenta  internacionalmente  reconhecida  como  basilar  para  prevenir  a\ndisseminação de doenças infecciosas, bem como para promover a saúde pública.\nCom a imunização em massa cria-se uma barreira protetiva contra doenças que\nacarretam sérios riscos à saúde e à vida das pessoas.\nTodavia, infelizmente a nossa sociedade tem se deparado com a\ndisseminação  de  informações  falsas  e  a  promoção  de  ideologias  contrárias  à\nvacinação obrigatória tem se tornado uma grande preocupação. Isso porque esse\ntipo  de  ação  acaba  minando  a  confiança  da  população  no  sistema  pátrio  de\nimunização,  comprometendo,  sobremaneira,  os  esforços  do  aparato  estatal  de\nsaúde pública em controlar certas doenças.\nDestaque-se,  outrossim,  que  a  liberdade  de  expressão  não  é\nabsoluta  e  encontra  limites,  mormente  quando  colide  com  outros  direitos",
+    "entities": [],
+    "annotation_status": "em_anotacao",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. Nenhuma entidade nomeada encontrada na leitura (\"sistema pátrio de imunização\" é genérico)."
+  },
+  {
+    "annotation_id": "FINAL-18",
+    "split": "avaliacao_final",
+    "document_id": "2483435",
+    "tema_coleta": "saude",
+    "ano": 2025,
+    "primeiro_autor": "Mersinho Lucena",
+    "proposicao": "PL 354/2025",
+    "file_path": "data/corpus_legislativo_definitivo/saude/PL_354_2025_2483435.pdf",
+    "pdf_sha256": "e2dfe2118e9c5108c80cad4fdc4a694c31b2f47023baad048e6c28c243a8d959",
+    "point_id": "1bd7c0b3-1847-57ed-b4b9-daff47e26317",
+    "page_number": 3,
+    "chunk_index": 6,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "3def9190ebbea651c781b6793e7f2004b266e86655b651b5780fd13250566412",
+    "text": "recursos públicos, com menos necessidades de internações e recursos\ncom procedimentos cirúrgicos complexos.\nDessa forma, é claro que a aplicação de um remédio que\njá  possui  estudos  aplicados  e  com  resultados  efetivos  vão  ajudar  a\nsociedade brasileira com a diminuição de comorbidades de pessoas com\nobesidade, uma grande variação de perda de peso de uma forma mais\nsaudável  e uma redução  de gastos sem a redução  de pacientes no\nsistema público de saúde. \nPor meio disso, solicito aos nobres  pares  a aprovação\ndeste projeto.\nSala de sessões,             de fevereiro de 2025.\nDeputado MERSINHO LUCENA\nPP/PB\n*CD250464061200*\nAssinado eletronicamente pelo(a) Dep. Mersinho LucenaPara verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD250464061200\nPL n.354/2025Apresentação: 10/02/2025 16:00:45.263 - Mesa",
+    "entities": [
+      {
+        "start": 599,
+        "end": 614,
+        "text": "MERSINHO LUCENA",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      },
+      {
+        "start": 615,
+        "end": 617,
+        "text": "PP",
+        "type": "ORGANIZACAO",
+        "zone": "assinatura"
+      },
+      {
+        "start": 618,
+        "end": 620,
+        "text": "PB",
+        "type": "LOCALIDADE",
+        "zone": "assinatura"
+      },
+      {
+        "start": 676,
+        "end": 691,
+        "text": "Mersinho Lucena",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      },
+      {
+        "start": 797,
+        "end": 810,
+        "text": "PL n.354/2025",
+        "type": "PROPOSICAO_LEGISLATIVA",
+        "zone": "rodape"
+      }
+    ],
+    "annotation_status": "em_anotacao",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. \"sistema público de saúde\" em minúsculas tratado como descrição genérica, não como SUS."
+  },
+  {
+    "annotation_id": "FINAL-19",
+    "split": "avaliacao_final",
+    "document_id": "2334222",
+    "tema_coleta": "meio_ambiente",
+    "ano": 2022,
+    "primeiro_autor": "Sargento Alexandre",
+    "proposicao": "PL 2322/2022",
+    "file_path": "data/corpus_legislativo_candidato/meio_ambiente/PL_2322_2022_2334222.pdf",
+    "pdf_sha256": "6e514bc4327c73968c1e09cf776ca0d8b747c6d00cd7477350ad2468f2ae4695",
+    "point_id": "6c9f3a55-519e-599f-aede-27dc31a80866",
+    "page_number": 2,
+    "chunk_index": 5,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "9009b212e97993abf83acf1bfa81a74dfa883e647f1e5631fc3e0f5027aab29d",
+    "text": "animais e que esse aspecto seja objeto do processo educativo.  \nA Constituição Federal de 1988 , ao asseverar, em seu art. 225, \nque o meio ambiente equilibrado é um direito e um dever coletivo e que não \npodemos submeter os animais à crueldade, ratifica nosso posicionamento de \nque a proteção animal deve ser integrada ao conteúdo curricular de todos o s \nníveis e modalidades da educação.  \n*CD228463252000* LexEdit\nAssinado eletronicamente pelo(a) Dep. Sargento Alexandre \nPara verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD228463252000 \nPL n.2322/2022 Apresentação: 22/08/2022 12:41 - Mesa",
+    "entities": [
+      {
+        "start": 66,
+        "end": 86,
+        "text": "Constituição Federal",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 457,
+        "end": 475,
+        "text": "Sargento Alexandre",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      },
+      {
+        "start": 584,
+        "end": 598,
+        "text": "PL n.2322/2022",
+        "type": "PROPOSICAO_LEGISLATIVA",
+        "zone": "rodape"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. Nome parlamentar com prefixo (Sargento) incluído no span de PESSOA por ser o nome registrado; a regra 3 manda omitir títulos — adjudicar o limite. \"de 1988\" deixado fora do span de Constituição Federal (data, regra 3)."
+  },
+  {
+    "annotation_id": "FINAL-20",
+    "split": "avaliacao_final",
+    "document_id": "2454666",
+    "tema_coleta": "meio_ambiente",
+    "ano": 2024,
+    "primeiro_autor": "Evair Vieira de Melo",
+    "proposicao": "PL 3284/2024",
+    "file_path": "data/corpus_legislativo_definitivo/meio_ambiente/PL_3284_2024_2454666.pdf",
+    "pdf_sha256": "767900ec3452798f7a9e4619c45b7caf00c750a096721e5b5d69691d970b217c",
+    "point_id": "4a030111-b6e3-5208-8041-e98bae3d7d22",
+    "page_number": 4,
+    "chunk_index": 6,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "a0c698f6f67b162106862d72e6633ef2814f89fa5fdc331537b6cd4351445f2a",
+    "text": "4\nArt.  6º Esta  Lei  entra  em  vigor  na  data  de  sua\npublicação oficial.\nJUSTIFICAÇÃO\nEm virtude de suas características mecânicas únicas e\nperfeitamente  compatíveis  com  as  necessidades  inerentes  aos\ninstrumentos de corda, o pau-brasil tem sido usado, há mais de 200\nanos, na fabricação de violinos, violoncelos e outros instrumentos1.\nNão obstante tenha sido utilizado também na confecção de móveis,\nna  construção  civil  e  no  setor  naval,  sua  principal  utilização,\natualmente, permanece na confecção de instrumentos de corda, haja\nvista sua qualidade singular.\nA  sobreexploração  da  madeira,  no  entanto,  logo\nresultou em uma drástica redução da espécie no país, o que motivou\na instituição de mecanismos e normas de proteção, entre as quais se\ndestacam a proibição de extração de árvores nativas e a inclusão da\nespécie  no  Anexo  II  da  CITES  (Convenção  sobre  o  Comércio\nInternacional das Espécies da Fauna e Flora Selvagens Ameaçadas de",
+    "entities": [
+      {
+        "start": 865,
+        "end": 870,
+        "text": "CITES",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 873,
+        "end": 969,
+        "text": "Convenção  sobre  o  Comércio\nInternacional das Espécies da Fauna e Flora Selvagens Ameaçadas de",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. O nome por extenso da CITES está cortado pelo limite do chunk (termina em \"Ameaçadas de\"); anotado o trecho presente — adjudicar se o span truncado deve ficar."
+  },
+  {
+    "annotation_id": "FINAL-21",
+    "split": "avaliacao_final",
+    "document_id": "2533861",
+    "tema_coleta": "meio_ambiente",
+    "ano": 2025,
+    "primeiro_autor": "Delegado Caveira",
+    "proposicao": "PL 3313/2025",
+    "file_path": "data/corpus_legislativo_definitivo/meio_ambiente/PL_3313_2025_2533861.pdf",
+    "pdf_sha256": "fbb80b258ea50702fb4957f5b5cf22e7e7156d45562fa0de87daec009aa75b10",
+    "point_id": "41866af5-9478-5294-a727-c9632f3d273a",
+    "page_number": 7,
+    "chunk_index": 21,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "bf1dab2259806167da47094d812fa366c0788e27d378a75f7f868cd8970bc903",
+    "text": "respeitoso à Constituição , sem criminalizar o setor produtivo e sem sacrificar o\ndesenvolvimento sustentável da Amazônia.\nO presente projeto também se fundamenta no reconhecimento de\nque  a  legislação infralegal não pode inovar no ordenamento jurídico , criando\nobrigações, sanções ou restrições sem o devido respaldo em lei aprovada pelo\nCongresso Nacional. É imprescindível reforçar o papel do Poder Legislativo como\núnico legitimado a estabelecer limites legais à atividade econômica, à posse e à\npropriedade.\n*CD253219832500* PL n.3313/2025Apresentação: 09/07/2025 12:21:51.417 - Mesa\nAssinado eletronicamente pelo(a) Dep. Delegado CaveiraPara verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD253219832500",
+    "entities": [
+      {
+        "start": 13,
+        "end": 25,
+        "text": "Constituição",
+        "type": "NORMA_JURIDICA",
+        "zone": "corpo"
+      },
+      {
+        "start": 113,
+        "end": 121,
+        "text": "Amazônia",
+        "type": "LOCALIDADE",
+        "zone": "corpo"
+      },
+      {
+        "start": 341,
+        "end": 359,
+        "text": "Congresso Nacional",
+        "type": "ORGAO_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 532,
+        "end": 546,
+        "text": "PL n.3313/2025",
+        "type": "PROPOSICAO_LEGISLATIVA",
+        "zone": "rodape"
+      },
+      {
+        "start": 629,
+        "end": 645,
+        "text": "Delegado Caveira",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. \"Constituição\" sem \"Federal\" anotada como NORMA_JURIDICA (refere-se à Constituição Federal) — adjudicar. \"Poder Legislativo\" não anotado (referente institucional genérico) — adjudicar. Nome parlamentar com prefixo (Delegado) incluído no span de PESSOA por ser o nome registrado; a regra 3 manda omitir títulos — adjudicar o limite."
+  },
+  {
+    "annotation_id": "FINAL-22",
+    "split": "avaliacao_final",
+    "document_id": "2317441",
+    "tema_coleta": "seguranca",
+    "ano": 2022,
+    "primeiro_autor": "Abou Anni",
+    "proposicao": "PL 490/2022",
+    "file_path": "data/corpus_legislativo_definitivo/seguranca/PL_490_2022_2317441.pdf",
+    "pdf_sha256": "bf2ae62d8270c6d6134ef192a21c505a4113e586f32c0f5b69a24127a715c527",
+    "point_id": "51fa5932-8b52-5a58-b277-9c9cab937d2f",
+    "page_number": 2,
+    "chunk_index": 4,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "e0b3e276afc93da15bff4c599f7d75ab24bde38e0e9d4d5ebc95d0af85d73e28",
+    "text": "Deputado ABOU ANNI  \nUnião Brasil/SP\n1 https://dados.gov.br/dataset/sistema-nacional-de-estatisticas-de-seguranca-publica/resource/feeae05e-\nfaba-406c-8a4a-512aec91a9d1 . \n2 https://sindsegprms.org.br/sindseg-pr-ms-apresenta-compilacao-de-dados-sobre-furtos-e-roubos-de-\nveiculos-no-brasil/ \n*CD225523165700*\nAssinado eletronicamente pelo(a) Dep. Abou Anni\nPara verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD225523165700\nPL n.490/2022Apresentação: 09/03/2022 13:04 - Mesa",
+    "entities": [
+      {
+        "start": 9,
+        "end": 18,
+        "text": "ABOU ANNI",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      },
+      {
+        "start": 21,
+        "end": 33,
+        "text": "União Brasil",
+        "type": "ORGANIZACAO",
+        "zone": "assinatura"
+      },
+      {
+        "start": 34,
+        "end": 36,
+        "text": "SP",
+        "type": "LOCALIDADE",
+        "zone": "assinatura"
+      },
+      {
+        "start": 347,
+        "end": 356,
+        "text": "Abou Anni",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      },
+      {
+        "start": 463,
+        "end": 476,
+        "text": "PL n.490/2022",
+        "type": "PROPOSICAO_LEGISLATIVA",
+        "zone": "rodape"
+      }
+    ],
+    "annotation_status": "em_anotacao",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. URLs nas notas de rodapé não anotadas."
+  },
+  {
+    "annotation_id": "FINAL-23",
+    "split": "avaliacao_final",
+    "document_id": "2416950",
+    "tema_coleta": "seguranca",
+    "ano": 2024,
+    "primeiro_autor": "Alberto Fraga",
+    "proposicao": "PL 58/2024",
+    "file_path": "data/corpus_legislativo_candidato/seguranca/PL_58_2024_2416950.pdf",
+    "pdf_sha256": "358215c668bd5607f0ecaf1977253bea99c72e5c4724edf8752c2f46cc1e3f25",
+    "point_id": "0ad76279-34cb-5cfd-88e9-5c302cac4a88",
+    "page_number": 6,
+    "chunk_index": 15,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "2ad7aa308e5029b4d5807046834f1b7adabb09175e501456432a1baa898663bc",
+    "text": "dados ou de informações de que trata esta lei em sistemas de empresas\nprivadas no exterior ou de governos estrangeiros.\n§ 2º A pena será aplicada em dobro ao agente público que descumprir a\ndeterminação de sigilo das investigações ou das operações que envolvam o\nuso de programas informáticos de intrusão virtual remota ou ferramentas de\nmonitoramento  sigiloso  de  aparelhos  digitais  de  comunicação  pessoal  ou\ncorporativa ou revelar o conteúdo dos dados durante o tempo do sigilo ou da\nclassificação.\nArt.  8º Com  relação  ao  juiz  competente,  o  Conselho  Nacional  de  Justic ̧a\npoderá promover:\nI – unicamente para o caso de operações de inteligência estatal da União,\nprevisão de juízo federal específico, em âmbito nacional ou regional;\nII - realização de pesquisas estati ́sticas para avaliar os resultados ;\n*CD240592220200*\nAssinado eletronicamente pelo(a) Dep. Alberto FragaPara verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD240592220200",
+    "entities": [
+      {
+        "start": 557,
+        "end": 590,
+        "text": "Conselho  Nacional  de  Justic ̧a",
+        "type": "ORGAO_PUBLICO",
+        "zone": "corpo"
+      },
+      {
+        "start": 881,
+        "end": 894,
+        "text": "Alberto Fraga",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      }
+    ],
+    "annotation_status": "revisao_necessaria",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas. \"Justic ̧a\" com cedilha combinante separada, preservada como no PDF. \"União\" (inteligência estatal da União) não anotada: caso de dúvida da regra 7 — adjudicar."
+  },
+  {
+    "annotation_id": "FINAL-24",
+    "split": "avaliacao_final",
+    "document_id": "2542166",
+    "tema_coleta": "seguranca",
+    "ano": 2025,
+    "primeiro_autor": "Andreia Siqueira",
+    "proposicao": "PL 3863/2025",
+    "file_path": "data/corpus_legislativo_definitivo/seguranca/PL_3863_2025_2542166.pdf",
+    "pdf_sha256": "01afb26d386568515cd8600400c37c1c6217f0e1cc05bfd9f16f32b8dc5804e5",
+    "point_id": "8a7ed5ed-7509-5bc8-bc2b-5cc5f497e26c",
+    "page_number": 2,
+    "chunk_index": 4,
+    "processing_version": "pln-pdf-page-chunks-v1:6f8a8fed4c12cab8",
+    "text_sha256": "ea5c3ca6143f338a5c658fde2d8b260f66365a647b78bddf799ccc2024414b42",
+    "text": "de um ambiente seguro e inclusivo.\nAo prever essa medida no âmbito dos protocolos de proteção,\nrespeita-se a construção local e participativa da política pública, assegurando,\nno entanto, que toda escola, pública ou privada, esteja comprometida com o\ndevido encaminhamento dos casos de violência. Trata-se de passo importante\npara fortalecer os mecanismos de proteção da infância e da adolescência e\nconsolidar a escola como espaço de convivência democrática e de promoção\ndos direitos humanos.\nSala das Sessões, em        de                     de 2025.\n*CD257647805700* PL n.3863/2025Apresentação: 11/08/2025 14:02:00.563 - Mesa\nAssinado eletronicamente pelo(a) Dep. Andreia SiqueiraPara verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD257647805700",
+    "entities": [
+      {
+        "start": 572,
+        "end": 586,
+        "text": "PL n.3863/2025",
+        "type": "PROPOSICAO_LEGISLATIVA",
+        "zone": "rodape"
+      },
+      {
+        "start": 669,
+        "end": 685,
+        "text": "Andreia Siqueira",
+        "type": "PESSOA",
+        "zone": "assinatura"
+      }
+    ],
+    "annotation_status": "em_anotacao",
+    "notes": "PRÉ-ANOTAÇÃO POR LLM (Claude), NÃO REVISADA POR HUMANO; não usar como referência antes de revisão e adjudicação humanas."
+  }
+]
