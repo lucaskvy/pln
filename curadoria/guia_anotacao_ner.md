@@ -67,6 +67,10 @@ Abra `curadoria/anotar_ner.html` no navegador, carregue `curadoria/ner_gold_dese
 
 Para conferir um download sem rodar modelos: `.venv/bin/python scripts/validar_anotacoes_ner.py CAMINHO/ner_gold_desenvolvimento_anotado.json`. O validador confere texto, metadados, offsets, tipos e zonas; não calcula Precision, Recall ou F1.
 
+## Pré-anotação por LLM (declarada)
+
+A pasta [`preanotacao_ner_llm/`](preanotacao_ner_llm/README.md) tem uma **pré-anotação dos 48 chunks feita por LLM**, em arquivos separados. Os arquivos congelados acima continuam vazios. Ela serve só como ponto de partida para a revisão humana: nenhum chunk está como `concluido`, e cada observação declara a proveniência. Não é referência e não deve entrar em métricas antes da revisão e adjudicação humanas.
+
 ## Depois da anotação
 
 Antes de qualquer Precision/Recall/F1, um humano deve revisar todos os 48 chunks, adjudicar os casos ambíguos e congelar os arquivos anotados. A avaliação futura precisará declarar se exige coincidência exata de span e tipo, como trata os rótulos que cada modelo não emite e se analisa todas as zonas ou somente o corpo. **Nenhuma métrica nem predição de modelo foi calculada nesta preparação.**
